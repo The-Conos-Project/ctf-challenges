@@ -1,0 +1,9 @@
+11 · watch: oʻzgaruvchan holat
+
+/run/radar/state faylidagi qiymat har 2 soniyada oʻzgaradi. Qiymatlardan
+biri kalit soʻz, lekin u qisqa vaqt koʻrinadi.
+
+watch buyruqni har n soniyada qayta bajarib, natijani ekranda
+yangilab turadi. Chiqish: Ctrl+C.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

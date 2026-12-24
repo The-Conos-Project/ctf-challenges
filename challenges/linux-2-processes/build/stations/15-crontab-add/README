@@ -1,0 +1,10 @@
+15 · Oʻz cron vazifangiz
+
+Bu papkada heartbeat.sh bor. U har ishga tushganda heartbeat.log ga vaqt
+yozadi.
+
+Topshiriq: oʻzingizning crontab ingizga yozuv qoʻshing, u heartbeat.sh ni
+har daqiqada toʻliq yoʻl bilan ishga tushirsin. Bir-ikki daqiqadan keyin
+heartbeat.log da yozuvlar paydo boʻladi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

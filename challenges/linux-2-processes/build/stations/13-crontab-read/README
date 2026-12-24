@@ -1,0 +1,8 @@
+13 · /etc/crontab ni oʻqish
+
+/etc/crontab tizim boʻyicha rejalashtirilgan vazifalar jadvali.
+Har kuni soat 03:30 da root nomidan bitta skript ishga tushadi.
+
+Kalit soʻz: oʻsha skriptning toʻliq yoʻli.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

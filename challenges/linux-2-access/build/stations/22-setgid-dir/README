@@ -1,0 +1,8 @@
+22 · Papkada setgid
+
+team/ papkasi jamoaviy ish uchun. Unda yaratilgan har bir yangi fayl
+yaratuvchining emas, papkaning guruhini olishi kerak.
+
+Topshiriq: team/ ga setgid bitini qoʻying.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

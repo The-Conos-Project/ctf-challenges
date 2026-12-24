@@ -1,0 +1,6 @@
+03 · /var/log dagi jurnal
+
+radar xizmati oʻz jurnalini jurnallar saqlanadigan standart joyga
+yozadi. Jurnaldagi yagona ERROR qatorida kalit soʻz bor.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

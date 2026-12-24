@@ -1,0 +1,10 @@
+07 · /proc: jarayon haqida
+
+/proc dagi har bir raqamli papka bitta jarayon. /proc/self esa joriy
+jarayonning oʻzi.
+
+Bu papkadagi "whoami-proc" dasturi bitta argument kutadi: oʻzining
+ishga tushirilgan buyruq qatori nimaligini /proc/self/cmdline dan
+oʻqib, shuni tekshiradi. Dasturni ishga tushiring va koʻrsatmaga amal qiling.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,8 @@
+13 · Aniq vaqtdagi soʻrov
+
+Monitoring 2026-yil 11-noyabr soat 03:14:07 da shubhali soʻrov
+qayd etdi. /var/log/lab/access.log dan oʻsha soniyadagi soʻrovni toping.
+
+Kalit soʻz: soʻralgan yoʻl (masalan /index.html).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

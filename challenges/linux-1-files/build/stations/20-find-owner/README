@@ -1,0 +1,6 @@
+20 · find: egasi boʻyicha
+
+Tizimda "deploy" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli
+bitta fayl qoldirgan. Kalit soʻz oʻsha faylda.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

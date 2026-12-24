@@ -1,0 +1,8 @@
+10 · Kirgandan keyin nima qildi?
+
+Kirgandan keyin hujumchi sudo orqali bitta dastur ishga tushirgan. sudo
+har bir buyruqni auth.log ga yozadi (COMMAND=).
+
+Kalit soʻz: oʻsha hisobdan ishga tushirilgan dasturning toʻliq yoʻli.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

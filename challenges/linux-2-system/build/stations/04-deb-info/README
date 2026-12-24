@@ -1,0 +1,8 @@
+04 · .deb ichiga qarash
+
+/opt/lab/debs/ da hali oʻrnatilmagan radar-agent paketi bor. Oʻrnatishdan
+oldin uni kim tayyorlaganini tekshiring.
+
+Kalit soʻz: paket saqlovchisining (Maintainer) elektron pochtasi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

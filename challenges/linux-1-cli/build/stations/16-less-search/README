@@ -1,0 +1,8 @@
+16 · less ichida qidirish
+
+manual.txt ni less bilan oching. Qayerdadir "MARKER" soʻzi bor, kalit
+soʻz uning yonida.
+
+less ichida / bosib soʻz yozsangiz, qidiradi. n keyingisiga oʻtadi, q chiqadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

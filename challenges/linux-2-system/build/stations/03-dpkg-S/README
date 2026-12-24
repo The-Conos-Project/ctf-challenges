@@ -1,0 +1,8 @@
+03 · Bu fayl qaysi paketdan?
+
+/usr/share/radar-legacy/notes.txt qayerdan paydo boʻldi? dpkg har bir
+faylning qaysi paketga tegishli ekanini biladi.
+
+Kalit soʻz: paket nomi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

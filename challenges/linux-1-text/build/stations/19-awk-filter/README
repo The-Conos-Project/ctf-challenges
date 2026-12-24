@@ -1,0 +1,8 @@
+19 · awk: shart boʻyicha
+
+passwd.copy /etc/passwd formatida (ajratkich ":"). UID si 1000 dan
+katta yoki teng VA qobigʻi /bin/zsh boʻlgan yagona foydalanuvchi kim?
+
+awk -F: bilan 3-ustun (UID) va 7-ustun (qobiq) ni tekshiring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

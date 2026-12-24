@@ -1,0 +1,8 @@
+01 · /etc/passwd: uy katalogi
+
+/etc/passwd da har bir hisob bitta qator, maydonlar ":" bilan ajratilgan:
+  nom:x:UID:GID:izoh:uy_katalogi:qobiq
+
+Kalit soʻz: svc-radar hisobining uy katalogi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

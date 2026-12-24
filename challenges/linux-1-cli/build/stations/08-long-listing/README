@@ -1,0 +1,8 @@
+08 · Uzun roʻyxat: egasi
+
+files/ ichida 30 ta fayl bor. Ularning hammasi sizga (user) tegishli,
+faqat bittasi root ga tegishli.
+
+Kalit soʻz: oʻsha faylning nomi. Fayl egasini koʻrsatadigan roʻyxat kerak.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,11 @@
+05 · /proc/PID/environ
+
+radar-env-agent sizning nomingizdan ishlayapti. Uning buyruq qatorida
+sir yoʻq, lekin u muhit oʻzgaruvchisi orqali parol olgan.
+
+Har bir jarayonning muhiti /proc/<PID>/environ faylida. Oʻzgaruvchilar
+u yerda \0 belgisi bilan ajratilgan.
+
+Kalit soʻz: RADAR_DB_PASS qiymati.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

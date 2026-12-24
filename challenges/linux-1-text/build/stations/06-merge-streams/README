@@ -1,0 +1,6 @@
+06 · Ikkala oqim bitta faylga
+
+Endi scan ning hamma chiqishini (natija ham, xato ham) all.log ga
+yozing. 2>&1 stderr ni stdout ketayotgan joyga yuboradi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

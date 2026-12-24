@@ -1,0 +1,11 @@
+05 · /etc/shadow: qulflangan hisob
+
+/etc/shadow ni faqat root oʻqiy oladi, shuning uchun admin uning
+nusxasini shadow.copy ga qoʻydi (xeshlar oʻzgartirilgan).
+
+Ikkinchi maydon parol xeshi. U "!" bilan boshlansa, hisob qulflangan.
+"*" esa umuman parol qoʻyilmaganini bildiradi.
+
+Kalit soʻz: qulflangan, lekin ichida xesh bor yagona hisob nomi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

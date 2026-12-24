@@ -1,0 +1,8 @@
+03 · Dasturni ./ bilan ishga tushirish
+
+Bu papkada "opener" degan dastur bor. Uni shunchaki "opener" deb yozsangiz,
+qobiq topa olmaydi, chunki Linux joriy papkani PATH da qidirmaydi.
+
+Joriy papkadagi dasturni toʻgʻri ishga tushiring: u kalit soʻzni chiqaradi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

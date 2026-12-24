@@ -1,0 +1,9 @@
+15 · Belgilar sinfi
+
+inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha
+fayllarni (masalan 7-invoice.pdf) archive/ papkasiga koʻchiring.
+Harf bilan boshlanadiganlar joyida qolsin.
+
+[0-9] bitta raqamga mos keladi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

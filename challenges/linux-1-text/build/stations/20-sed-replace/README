@@ -1,0 +1,7 @@
+20 · sed: almashtirish
+
+links.txt dagi barcha "http://" larni "https://" ga almashtiring.
+Faylning oʻzini oʻzgartiring (sed -i). Bir qatorda bir nechta havola
+boʻlishi mumkin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

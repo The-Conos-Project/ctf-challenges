@@ -1,0 +1,31 @@
+Linux Basics I · 2. Fayl tizimi va muhit
+
+Linux fayllarni qayerda saqlaydi va qobiq qanday sozlanadi: /etc, /var,
+/opt, /srv, /tmp, /proc kataloglari, muhit oʻzgaruvchilari, export,
+~/.bashrc, taxalluslar, PATH tartibi, buyruqlar tarixi, set -x va
+distributiv haqidagi maʼlumot.
+
+Boshlash:  cd ~/challenges && ls
+
+
+04 · Linux fayl tizimi
+  01-fhs-map                         FHS xaritasi
+  02-etc-config                      /etc dagi sozlama
+  03-var-log                         /var/log dagi jurnal
+  04-opt-app                         /opt dagi dastur
+  05-srv-web                         /srv dagi sayt
+  06-tmp-leftover                    /tmp da qolib ketgan fayl
+  07-proc-self                       /proc: jarayon haqida
+
+05 · Linux muhiti
+  08-which-shell                     Qaysi qobiqdaman?
+  09-env-hunt                        Muhit oʻzgaruvchisini qidirish
+  10-export-persist                  Oʻzgaruvchini doimiy qilish
+  11-alias                           Taxallus yaratish
+  12-history                         Buyruqlar tarixi
+  13-path-add                        Dasturni PATH ga qoʻshish
+  14-path-order                      PATH tartibi
+  15-set-x                           set -x bilan disk raskadrovka
+  16-os-release                      Distributiv versiyasi
+  17-etc-issue                       /etc/issue
+  18-env-quiz                        Muhit testi

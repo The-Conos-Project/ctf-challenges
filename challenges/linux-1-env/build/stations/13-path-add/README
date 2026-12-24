@@ -1,0 +1,9 @@
+13 · Dasturni PATH ga qoʻshish
+
+bin/ papkasida "scanner" dasturi bor. Hozir uni faqat toʻliq yoʻl bilan
+ishga tushirish mumkin.
+
+Topshiriq: shu bin/ papkani PATH ga shunday qoʻshingki, har bir yangi
+bash da faqat "scanner" deb yozish kifoya boʻlsin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

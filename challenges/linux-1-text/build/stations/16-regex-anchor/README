@@ -1,0 +1,9 @@
+16 · Regex: ^ va $
+
+codes.txt da 3000 qator bor. Kerakli qator butunlay quyidagi
+koʻrinishda: uchta katta harf, chiziqcha, toʻrtta raqam. Boshida ham,
+oxirida ham boshqa belgi yoʻq.
+
+^ qator boshini, $ qator oxirini bildiradi. Kalit soʻz: oʻsha qator.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

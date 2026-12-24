@@ -1,0 +1,35 @@
+Linux Basics II · 3. Paketlar, jurnallar, disklar
+
+Tizim maʼmuri kundalik ishi: oʻrnatilgan paketlarni tekshirish, .deb
+oʻrnatish va olib tashlash, fayl qaysi paketga tegishli ekanini
+aniqlash; auth.log da brute force hujumini topish, xizmat nega
+ishga tushmaganini jurnaldan oʻqish; disk joyini nima egallaganini
+du va find bilan aniqlash, disk tasviridagi boʻlimlarni oʻqish.
+Internet kerak emas: paketlar labning oʻzida.
+
+Boshlash:  cd ~/challenges && ls
+
+
+05 · Ilovalar: apt va dpkg
+  01-dpkg-l                          Oʻrnatilgan paket versiyasi
+  02-dpkg-L                          Paket qaysi fayllarni qoʻydi?
+  03-dpkg-S                          Bu fayl qaysi paketdan?
+  04-deb-info                        .deb ichiga qarash
+  05-dpkg-i                          Paket oʻrnatish
+  06-dpkg-r                          Keraksiz paketni olib tashlash
+  07-apt-quiz                        APT testi
+
+07 · Jurnallar
+  08-brute-force                     Brute force hujumchisi
+  09-breach                          Hujumchi kirdimi?
+  10-sudo-log                        Kirgandan keyin nima qildi?
+  11-service-fail                    Xizmat nega ishga tushmadi?
+  12-oom                             OOM killer kimni oʻldirdi?
+  13-time-window                     Aniq vaqtdagi soʻrov
+  14-logs-quiz                       Jurnallar testi
+
+08 · Disklar
+  15-du                              Joyni kim egalladi?
+  16-sparse                          Gigant fayl
+  17-fdisk                           Disk tasviridagi boʻlimlar
+  18-disk-quiz                       Disklar testi

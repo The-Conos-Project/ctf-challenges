@@ -1,0 +1,6 @@
+05 · /srv dagi sayt
+
+Server beradigan fayllar uchun alohida katalog bor. U yerda veb sayt
+fayllari turibdi. index.html ichidagi HTML izohda kalit soʻz bor.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

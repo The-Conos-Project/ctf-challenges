@@ -1,0 +1,10 @@
+14 · chmod: sakkizlik yozuv
+
+Quyidagi ruxsatlarni sakkizlik (raqamli) yozuv bilan qoʻying:
+
+  secret.key   faqat egasi oʻqiy va yoza oladi            (rw-------)
+  public.txt   egasi yozadi, hamma oʻqiydi                 (rw-r--r--)
+  tool         egasi hammasi, guruh oʻqish va ishga tushirish (rwxr-x---)
+  private/     faqat egasi kira oladi                       (rwx------)
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

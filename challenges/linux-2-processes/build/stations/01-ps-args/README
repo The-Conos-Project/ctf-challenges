@@ -1,0 +1,9 @@
+01 · ps: buyruq qatoridagi sir
+
+Tizimda radar-agent jarayoni ishlab turibdi. Uni ishga tushirgan admin
+tokenni buyruq qatoriga yozib yuborgan. Buyruq qatorini esa har bir
+foydalanuvchi ps orqali koʻra oladi.
+
+Kalit soʻz: --token= dan keyingi qiymat.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

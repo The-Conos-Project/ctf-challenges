@@ -1,0 +1,9 @@
+09 · Eng katta fayl
+
+logs/ ichidagi fayllardan eng kattasini toping va uni oʻqing.
+Kalit soʻz oʻsha faylning birinchi qatorida.
+
+ls ning hajmni odam oʻqiy oladigan koʻrinishda chiqaradigan va hajm
+boʻyicha saralaydigan variantlari bor.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

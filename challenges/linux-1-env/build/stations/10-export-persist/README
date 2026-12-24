@@ -1,0 +1,11 @@
+10 · Oʻzgaruvchini doimiy qilish
+
+Terminalda yaratilgan oʻzgaruvchi terminal yopilishi bilan yoʻqoladi.
+
+Topshiriq: har bir yangi interaktiv bash ochilganda LAB_MODE nomli
+oʻzgaruvchi "training" qiymatiga ega boʻlsin va u bolalar jarayonlariga
+ham oʻtsin (export).
+
+Buning uchun uni bash ishga tushganda oʻqiydigan faylga yozing.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

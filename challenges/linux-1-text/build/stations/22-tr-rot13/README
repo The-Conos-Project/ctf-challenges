@@ -1,0 +1,6 @@
+22 · tr: ROT13
+
+note.txt ROT13 bilan shifrlangan: har bir harf alifboda 13 ta oldinga
+surilgan. tr ikki belgi toʻplamini bir-biriga almashtiradi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

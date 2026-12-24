@@ -1,0 +1,11 @@
+22 · find -exec
+
+etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan
+faqat bittasida "secret=" degan qator bor.
+
+find ning -exec varianti har bir topilgan fayl uchun buyruq bajaradi.
+find ... -name '*.conf' -exec grep ... {} \; bilan oʻsha qatorni toping.
+
+Kalit soʻz: "secret=" dan keyingi qiymat.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

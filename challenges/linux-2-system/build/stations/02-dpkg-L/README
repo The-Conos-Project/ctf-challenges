@@ -1,0 +1,7 @@
+02 · Paket qaysi fayllarni qoʻydi?
+
+radar-cli paketi tizimga bir nechta fayl qoʻygan, ulardan biri yashirin
+(nuqta bilan boshlanadi). Paket fayllari roʻyxatini chiqaring va oʻsha
+faylni oʻqing.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

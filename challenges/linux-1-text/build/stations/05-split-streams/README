@@ -1,0 +1,8 @@
+05 · stdout va stderr ni ajratish
+
+scan dasturi natijalarni stdout ga, xatolarni stderr ga yozadi.
+
+Topshiriq: bitta buyruq bilan natijalarni results.log ga, xatolarni
+errors.log ga yozing.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

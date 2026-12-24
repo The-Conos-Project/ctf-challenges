@@ -1,0 +1,10 @@
+16 · cron orqa eshigi
+
+Server buzilgan deb gumon qilinmoqda. Hujumchilar koʻpincha qayta kirish
+uchun cron ga yashirin vazifa qoʻyadi: tashqi manzildan skript yuklab,
+bash ga uzatadi.
+
+/etc/cron.d va /etc/cron.* papkalarini tekshiring. Kalit soʻz:
+hujumchining domen nomi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

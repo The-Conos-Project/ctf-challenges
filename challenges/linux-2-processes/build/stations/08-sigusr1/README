@@ -1,0 +1,8 @@
+08 · Signal bilan buyruq berish
+
+Signal faqat oʻldirish uchun emas. radar-saver jarayoni SIGUSR1
+signalini olganda oʻz holatini shu papkadagi state.dump fayliga yozadi.
+
+Unga SIGUSR1 yuboring va state.dump ni oʻqing.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

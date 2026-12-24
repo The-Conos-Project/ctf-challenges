@@ -1,0 +1,316 @@
+{
+  "name": "linux-2-processes",
+  "display_name": "Linux Basics II · 2. Jarayonlar va rejalashtirish",
+  "description": "\n        Labda haqiqiy jarayonlar ishlab turadi: ularni ps bilan toping,\n        kill bilan toʻxtating, signal yuboring, /proc orqali muhitini oʻqing.\n        Jonli jurnalni tail -f bilan kuzating, oʻzgaruvchan holatni watch\n        bilan ushlang. cron jadvalini oʻqing, oʻz vazifangizni qoʻshing va\n        yashirin cron orqa eshigini toping.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "linux",
+  "tags": [
+    "linux",
+    "processes",
+    "signals",
+    "proc",
+    "cron",
+    "monitoring"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-ps-args",
+      "display_name": "01 · ps: buyruq qatoridagi sir",
+      "description": "Tizimda radar-agent jarayoni ishlab turibdi. Uni ishga tushirgan admin",
+      "difficulty": "easy",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_ps_args}",
+          "points": 50,
+          "description": "Tizimda radar-agent jarayoni ishlab turibdi. Uni ishga tushirgan admin",
+          "hints": [
+            "ps aux | grep radar-agent"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02-process-owner",
+      "display_name": "02 · Jarayon kimga tegishli?",
+      "description": "radar-scheduler jarayoni qaysi foydalanuvchi nomidan ishlayapti?",
+      "difficulty": "easy",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_process_owner}",
+          "points": 50,
+          "description": "radar-scheduler jarayoni qaysi foydalanuvchi nomidan ishlayapti?",
+          "hints": [
+            "ps aux ning birinchi ustuni",
+            "ps -o user= -C sleep yoki ps aux | grep radar-scheduler"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-parent",
+      "display_name": "03 · Ota jarayon",
+      "description": "radar-worker jarayonini kim ishga tushirgan? Har bir jarayonning ota",
+      "difficulty": "medium",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_parent}",
+          "points": 100,
+          "description": "radar-worker jarayonini kim ishga tushirgan? Har bir jarayonning ota",
+          "hints": [
+            "ps -ef | grep radar-worker (3-ustun PPID)",
+            "ps -fp <PPID>",
+            "ps -ef --forest"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04-mem-hog",
+      "display_name": "04 · Eng koʻp xotira",
+      "description": "Labdagi qaysidir jarayon boshqalaridan ancha koʻp xotira (RSS)",
+      "difficulty": "medium",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_mem_hog}",
+          "points": 100,
+          "description": "Labdagi qaysidir jarayon boshqalaridan ancha koʻp xotira (RSS)",
+          "hints": [
+            "ps aux --sort=-%mem | head -3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-proc-environ",
+      "display_name": "05 · /proc/PID/environ",
+      "description": "radar-env-agent sizning nomingizdan ishlayapti. Uning buyruq qatorida",
+      "difficulty": "hard",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_proc_environ}",
+          "points": 150,
+          "description": "radar-env-agent sizning nomingizdan ishlayapti. Uning buyruq qatorida",
+          "hints": [
+            "pgrep -f radar-env-agent",
+            "tr '\\\\0' '\\\\n' < /proc/<PID>/environ"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-kill",
+      "display_name": "06 · Jarayonni toʻxtatish",
+      "description": "Sizning nomingizdan crypto-miner jarayoni ishlab turibdi (shubhali!).",
+      "difficulty": "easy",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_kill}",
+          "points": 50,
+          "description": "Sizning nomingizdan crypto-miner jarayoni ishlab turibdi (shubhali!).",
+          "hints": [
+            "pgrep -af crypto-miner",
+            "kill <PID> yoki pkill -f crypto-miner"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-kill-9",
+      "display_name": "07 · Oʻjar jarayon",
+      "description": "stubborn-daemon oddiy kill (SIGTERM, 15) signalini eʼtiborsiz",
+      "difficulty": "medium",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_kill_9}",
+          "points": 100,
+          "description": "stubborn-daemon oddiy kill (SIGTERM, 15) signalini eʼtiborsiz",
+          "hints": [
+            "kill -9 <PID>",
+            "kill -l signallar roʻyxatini koʻrsatadi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-sigusr1",
+      "display_name": "08 · Signal bilan buyruq berish",
+      "description": "Signal faqat oʻldirish uchun emas. radar-saver jarayoni SIGUSR1",
+      "difficulty": "hard",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_sigusr1}",
+          "points": 150,
+          "description": "Signal faqat oʻldirish uchun emas. radar-saver jarayoni SIGUSR1",
+          "hints": [
+            "pkill -USR1 -f radar-saver",
+            "yoki kill -USR1 <PID>"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-jobs-quiz",
+      "display_name": "09 · Ishlarni boshqarish testi",
+      "description": "Oldingi reja, fon, jobs, fg va bg haqida. Kerak boʻlsa, sleep 100 bilan",
+      "difficulty": "medium",
+      "section": "03 · Jarayonlar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_jobs_quiz}",
+          "points": 100,
+          "description": "Oldingi reja, fon, jobs, fg va bg haqida. Kerak boʻlsa, sleep 100 bilan"
+        }
+      ]
+    },
+    {
+      "name": "10-tail-f",
+      "display_name": "10 · tail -f: jonli jurnal",
+      "description": "/var/log/radar-live.log ga har soniyada yangi qator yoziladi. Har bir",
+      "difficulty": "medium",
+      "section": "04 · Fayl va buyruq monitoringi",
+      "flags": [
+        {
+          "flag": "CN{l2proc_tail_f}",
+          "points": 100,
+          "description": "/var/log/radar-live.log ga har soniyada yangi qator yoziladi. Har bir",
+          "hints": [
+            "tail -F /var/log/radar-live.log",
+            "tail -F ... | grep KEY"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-watch",
+      "display_name": "11 · watch: oʻzgaruvchan holat",
+      "description": "/run/radar/state faylidagi qiymat har 2 soniyada oʻzgaradi. Qiymatlardan",
+      "difficulty": "medium",
+      "section": "04 · Fayl va buyruq monitoringi",
+      "flags": [
+        {
+          "flag": "CN{l2proc_watch}",
+          "points": 100,
+          "description": "/run/radar/state faylidagi qiymat har 2 soniyada oʻzgaradi. Qiymatlardan",
+          "hints": [
+            "watch -n 1 cat /run/radar/state"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-monitor-quiz",
+      "display_name": "12 · Monitoring testi",
+      "description": "tail va watch variantlari haqida.",
+      "difficulty": "easy",
+      "section": "04 · Fayl va buyruq monitoringi",
+      "flags": [
+        {
+          "flag": "CN{l2proc_monitor_quiz}",
+          "points": 50,
+          "description": "tail va watch variantlari haqida."
+        }
+      ]
+    },
+    {
+      "name": "13-crontab-read",
+      "display_name": "13 · /etc/crontab ni oʻqish",
+      "description": "/etc/crontab tizim boʻyicha rejalashtirilgan vazifalar jadvali.",
+      "difficulty": "easy",
+      "section": "06 · Rejalashtirilgan vazifalar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_crontab_read}",
+          "points": 50,
+          "description": "/etc/crontab tizim boʻyicha rejalashtirilgan vazifalar jadvali.",
+          "hints": [
+            "cat /etc/crontab",
+            "Format: daqiqa soat kun oy hafta_kuni foydalanuvchi buyruq"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-cron-schedule",
+      "display_name": "14 · Cron jadvalini oʻqish",
+      "description": "Cron vaqt ifodalari: daqiqa soat oy_kuni oy hafta_kuni.",
+      "difficulty": "medium",
+      "section": "06 · Rejalashtirilgan vazifalar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_cron_schedule}",
+          "points": 100,
+          "description": "Cron vaqt ifodalari: daqiqa soat oy_kuni oy hafta_kuni."
+        }
+      ]
+    },
+    {
+      "name": "15-crontab-add",
+      "display_name": "15 · Oʻz cron vazifangiz",
+      "description": "Bu papkada heartbeat.sh bor. U har ishga tushganda heartbeat.log ga vaqt",
+      "difficulty": "medium",
+      "section": "06 · Rejalashtirilgan vazifalar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_crontab_add}",
+          "points": 100,
+          "description": "Bu papkada heartbeat.sh bor. U har ishga tushganda heartbeat.log ga vaqt",
+          "hints": [
+            "crontab -e",
+            "* * * * * /home/user/challenges/.../heartbeat.sh",
+            "crontab -l bilan tekshiring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16-cron-backdoor",
+      "display_name": "16 · cron orqa eshigi",
+      "description": "Server buzilgan deb gumon qilinmoqda. Hujumchilar koʻpincha qayta kirish",
+      "difficulty": "hard",
+      "section": "06 · Rejalashtirilgan vazifalar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_cron_backdoor}",
+          "points": 150,
+          "description": "Server buzilgan deb gumon qilinmoqda. Hujumchilar koʻpincha qayta kirish",
+          "hints": [
+            "ls -la /etc/cron.d /etc/cron.hourly /etc/cron.daily",
+            "grep -r curl /etc/cron*"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-cron-quiz",
+      "display_name": "17 · cron testi",
+      "description": "cron va anacron haqida.",
+      "difficulty": "easy",
+      "section": "06 · Rejalashtirilgan vazifalar",
+      "flags": [
+        {
+          "flag": "CN{l2proc_cron_quiz}",
+          "points": 50,
+          "description": "cron va anacron haqida."
+        }
+      ]
+    }
+  ]
+}

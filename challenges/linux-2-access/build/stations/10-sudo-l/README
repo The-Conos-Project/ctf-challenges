@@ -1,0 +1,9 @@
+10 · sudo -l va boshqa foydalanuvchi
+
+sudo faqat root uchun emas: u buyruqni istalgan foydalanuvchi nomidan
+bajarishi mumkin, agar sudoers ruxsat bersa.
+
+sudo -l bilan sizga nima ruxsat etilganini koʻring. vaultkeeper nomidan
+bitta dastur ishga tushira olasiz. U kalit soʻzni oʻqib beradi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

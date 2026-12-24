@@ -1,0 +1,33 @@
+Linux Basics II · 2. Jarayonlar va rejalashtirish
+
+Labda haqiqiy jarayonlar ishlab turadi: ularni ps bilan toping,
+kill bilan toʻxtating, signal yuboring, /proc orqali muhitini oʻqing.
+Jonli jurnalni tail -f bilan kuzating, oʻzgaruvchan holatni watch
+bilan ushlang. cron jadvalini oʻqing, oʻz vazifangizni qoʻshing va
+yashirin cron orqa eshigini toping.
+
+Boshlash:  cd ~/challenges && ls
+
+
+03 · Jarayonlar
+  01-ps-args                         ps: buyruq qatoridagi sir
+  02-process-owner                   Jarayon kimga tegishli?
+  03-parent                          Ota jarayon
+  04-mem-hog                         Eng koʻp xotira
+  05-proc-environ                    /proc/PID/environ
+  06-kill                            Jarayonni toʻxtatish
+  07-kill-9                          Oʻjar jarayon
+  08-sigusr1                         Signal bilan buyruq berish
+  09-jobs-quiz                       Ishlarni boshqarish testi
+
+04 · Fayl va buyruq monitoringi
+  10-tail-f                          tail -f: jonli jurnal
+  11-watch                           watch: oʻzgaruvchan holat
+  12-monitor-quiz                    Monitoring testi
+
+06 · Rejalashtirilgan vazifalar
+  13-crontab-read                    /etc/crontab ni oʻqish
+  14-cron-schedule                   Cron jadvalini oʻqish
+  15-crontab-add                     Oʻz cron vazifangiz
+  16-cron-backdoor                   cron orqa eshigi
+  17-cron-quiz                       cron testi

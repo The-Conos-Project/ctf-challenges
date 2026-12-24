@@ -1,0 +1,8 @@
+02 · Keraksiz fayllarni oʻchirish
+
+junk/ papkasida 60 ta .tmp fayl va 5 ta muhim .txt fayl aralashib ketgan.
+
+Topshiriq: barcha .tmp fayllarni bitta buyruq bilan oʻchiring, .txt
+fayllarga tegmang.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

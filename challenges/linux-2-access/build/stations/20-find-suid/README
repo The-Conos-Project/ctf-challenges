@@ -1,0 +1,8 @@
+20 · setuid fayllarni topish
+
+setuid biti qoʻyilgan dastur egasining huquqi bilan ishlaydi. passwd,
+sudo kabi standartlaridan tashqari, tizimda bitta notanish setuid fayl bor.
+
+Kalit soʻz: uning toʻliq yoʻli.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

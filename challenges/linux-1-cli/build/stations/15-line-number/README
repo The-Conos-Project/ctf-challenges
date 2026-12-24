@@ -1,0 +1,7 @@
+15 · 1337-qator
+
+numbers.txt dagi aynan 1337-qatorda kalit soʻz turibdi.
+
+head va tail ni birga ishlatib, faqat shu qatorni chiqaring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

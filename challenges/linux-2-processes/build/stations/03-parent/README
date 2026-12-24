@@ -1,0 +1,9 @@
+03 · Ota jarayon
+
+radar-worker jarayonini kim ishga tushirgan? Har bir jarayonning ota
+jarayoni (PPID) bor.
+
+radar-worker ning PPID sini toping, keyin oʻsha PID dagi jarayon qaysi
+skript ekanini aniqlang. Kalit soʻz: skript fayli nomi (yoʻlsiz).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

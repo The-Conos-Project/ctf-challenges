@@ -1,0 +1,43 @@
+Linux Basics I · 4. Quvurlar va matn
+
+Chiqishni faylga yoʻnaltirish, xatolarni ajratish, buyruqlarni quvur
+bilan ulash va matnni qayta ishlash: grep va muntazam ifodalar, cut,
+awk, sed, tr, sort, uniq, comm va diff. Jurnallar, CSV va sozlama
+fayllari ustida real vazifalar.
+
+Boshlash:  cd ~/challenges && ls
+
+
+07 · Quvurlar va yoʻnaltirish
+  01-redirect-out                    > bilan faylga yozish
+  02-append                          >> bilan qoʻshish
+  03-stdin                           < bilan kirish berish
+  04-devnull                         Shovqinni /dev/null ga
+  05-split-streams                   stdout va stderr ni ajratish
+  06-merge-streams                   Ikkala oqim bitta faylga
+  07-tee                             tee: ham ekranga, ham faylga
+  08-pipe-count                      Quvur: sanash
+  09-top-ip                          Eng faol IP manzil
+
+08.1 · grep va muntazam ifodalar
+  10-grep-basic                      grep: soʻz boʻyicha
+  11-grep-i                          grep -i: katta-kichik harf
+  12-grep-v                          grep -v: teskari tanlash
+  13-grep-r                          grep -r: papkalar boʻylab
+  14-grep-n                          grep -n: qator raqami
+  15-regex-email                     Regex: elektron pochta
+  16-regex-anchor                    Regex: ^ va $
+
+08.2 · cut, awk, sed, tr
+  17-cut-csv                         cut: CSV ustuni
+  18-awk-sum                         awk: ustun yigʻindisi
+  19-awk-filter                      awk: shart boʻyicha
+  20-sed-replace                     sed: almashtirish
+  21-sed-delete                      sed: izohlarni olib tashlash
+  22-tr-rot13                        tr: ROT13
+
+08.3 · Saralash va solishtirish
+  23-uniq-u                          Yagona qator
+  24-comm                            comm: yangi foydalanuvchi
+  25-diff                            diff: nima oʻzgardi?
+  26-text-quiz                       Matn vositalari testi

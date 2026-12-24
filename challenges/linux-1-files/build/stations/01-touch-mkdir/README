@@ -1,0 +1,12 @@
+01 · Loyiha skeleti
+
+Shu papka ichida quyidagi tuzilmani yarating:
+
+  project/
+    src/main.py      (boʻsh fayl)
+    docs/README.md   (boʻsh fayl)
+    tests/unit/      (papka)
+
+Kerakli buyruqlar: mkdir -p va touch.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

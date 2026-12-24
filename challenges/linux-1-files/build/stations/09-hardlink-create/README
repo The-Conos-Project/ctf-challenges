@@ -1,0 +1,6 @@
+09 · Qattiq havola yaratish
+
+data.db uchun backup.db nomli qattiq havola (hard link) yarating.
+Qattiq havola nusxa emas: ikkala nom bitta inode ga ishora qiladi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

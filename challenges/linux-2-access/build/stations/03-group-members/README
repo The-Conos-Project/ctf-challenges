@@ -1,0 +1,7 @@
+03 · /etc/group: aʼzolar
+
+/etc/group formati:  guruh:x:GID:aʼzo1,aʼzo2
+
+"auditors" guruhida faqat bitta aʼzo bor. Kalit soʻz: uning nomi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

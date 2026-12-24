@@ -1,0 +1,8 @@
+17 · Disk tasviridagi boʻlimlar
+
+usb.img bu flesh diskning tasviri (image). Uni ulash (mount) uchun root
+kerak, lekin boʻlimlar jadvalini oddiy foydalanuvchi ham oʻqiy oladi.
+
+Kalit soʻz: ikkinchi boʻlim boshlanadigan sektor raqami (Start).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

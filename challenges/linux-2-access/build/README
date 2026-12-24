@@ -1,0 +1,44 @@
+Linux Basics II · 1. Foydalanuvchilar va ruxsatlar
+
+Linuxda kim nima qila oladi: /etc/passwd, /etc/group va /etc/shadow
+fayllari, foydalanuvchi va guruh yaratish, sudo qoidalari, rwx
+ruxsatlari, chmod ning ramziy va sakkizlik yozuvlari, umask hamda
+setuid, setgid va sticky bit. Foydalanuvchi boshqarish stansiyalarida
+sudo faqat lab- bilan boshlanadigan hisoblar uchun ruxsat etilgan.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01.1 · Hisob fayllari
+  01-passwd-home                     /etc/passwd: uy katalogi
+  02-uid-zero                        Ikkinchi root
+  03-group-members                   /etc/group: aʼzolar
+  04-id-groups                       id: asosiy guruh
+  05-shadow-locked                   /etc/shadow: qulflangan hisob
+  06-accounts-quiz                   Hisob fayllari testi
+
+01.2 · Foydalanuvchi va guruhlarni boshqarish
+  07-useradd                         Foydalanuvchi yaratish
+  08-groupadd                        Guruh va aʼzolik
+  09-userdel                         Foydalanuvchini oʻchirish
+
+01.3 · sudo
+  10-sudo-l                          sudo -l va boshqa foydalanuvchi
+  11-sudoers-quiz                    Sudoers qoidasini oʻqish
+
+02.1 · Ruxsatlar va chmod
+  12-world-writable                  Hamma yoza oladigan fayl
+  13-chmod-symbolic                  chmod: ramziy yozuv
+  14-chmod-octal                     chmod: sakkizlik yozuv
+  15-no-read                         Oʻqib boʻlmaydigan fayl
+  16-dir-exec                        Papkadagi x ruxsati
+  17-umask                           umask
+  18-find-writable                   Yoza oladigan joylar
+  19-perm-quiz                       Ruxsatlar testi
+
+02.2 · setuid, setgid, sticky bit
+  20-find-suid                       setuid fayllarni topish
+  21-suid-effect                     setuid amalda
+  22-setgid-dir                      Papkada setgid
+  23-sticky                          Sticky bit
+  24-special-quiz                    Maxsus bitlar testi

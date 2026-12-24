@@ -1,0 +1,40 @@
+Linux Basics I · 3. Fayllar bilan ishlash
+
+Fayl va papkalarni yaratish, koʻchirish, nusxalash va oʻchirish;
+yumshoq va qattiq havolalar; * ? [] {} joker belgilari; fayllarni
+nomi, hajmi, egasi va vaqti boʻyicha find, locate va which bilan topish.
+Koʻp stansiyalar amaliy: ishni bajarasiz, ./verify tekshiradi.
+
+Boshlash:  cd ~/challenges && ls
+
+
+06.1 · Yaratish va oʻchirish
+  01-touch-mkdir                     Loyiha skeleti
+  02-rm-tmp                          Keraksiz fayllarni oʻchirish
+  03-rmdir                           Boʻsh papkalarni tozalash
+  04-mv-rename                       Qayta nomlash va koʻchirish
+  05-cp-recursive                    Papkaning zaxira nusxasi
+  06-cp-preserve                     Vaqtni saqlab nusxalash
+
+06.2 · Havolalar
+  07-symlink-follow                  Havola zanjiri
+  08-symlink-create                  Yumshoq havola yaratish
+  09-hardlink-create                 Qattiq havola yaratish
+  10-link-count                      Uchta nomli fayl
+  11-broken-link                     Uzilgan havola
+  12-links-quiz                      Havolalar testi
+
+06.3 · Joker belgilar
+  13-glob-count                      Nechta fayl mos keladi?
+  14-glob-question                   Savol belgisi
+  15-glob-class                      Belgilar sinfi
+  16-brace                           Figurali qavslar
+
+06.4 · Fayllarni topish
+  17-which                           which: dastur qayerda?
+  18-find-name                       find: nomi boʻyicha
+  19-find-size                       find: hajmi boʻyicha
+  20-find-owner                      find: egasi boʻyicha
+  21-find-mtime                      find: vaqti boʻyicha
+  22-find-exec                       find -exec
+  23-locate                          locate: tez qidiruv

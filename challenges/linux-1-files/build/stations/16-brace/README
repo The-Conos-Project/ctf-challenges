@@ -1,0 +1,8 @@
+16 · Figurali qavslar
+
+months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt,
+report-02.txt ... report-12.txt. Bitta buyruq bilan.
+
+Bash {01..12} ni 01 02 03 ... 12 ga ochadi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

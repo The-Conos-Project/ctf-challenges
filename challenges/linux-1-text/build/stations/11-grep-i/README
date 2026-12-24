@@ -1,0 +1,6 @@
+11 · grep -i: katta-kichik harf
+
+env.dump da "apikey" qidirsangiz, hech narsa topilmaydi: kimdir uni
+gʻalati yozgan (masalan ApIkEy). Katta-kichik harfga qaramasdan qidiring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

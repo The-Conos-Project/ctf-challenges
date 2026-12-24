@@ -1,0 +1,6 @@
+12 · grep -v: teskari tanlash
+
+health.log ning 5000 qatoridan hammasida "status=OK" bor, faqat
+bittasidan tashqari. Oʻsha qatorni toping.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

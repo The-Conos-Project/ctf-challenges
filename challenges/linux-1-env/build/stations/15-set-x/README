@@ -1,0 +1,9 @@
+15 · set -x bilan disk raskadrovka
+
+build-key.sh kalit soʻzni bir necha qadamda yigʻadi, lekin oxirida
+uni chiqarmasdan oʻchirib yuboradi.
+
+Skriptni oʻzgartirmang. bash ning har bir buyruqni bajarishdan oldin
+koʻrsatadigan rejimi bilan ishga tushiring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

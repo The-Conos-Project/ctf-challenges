@@ -1,0 +1,9 @@
+21 · setuid amalda
+
+/home/vaultkeeper/diary faqat vaultkeeper ga ochiq. Siz uni cat bilan
+oʻqiy olmaysiz.
+
+Bu papkadagi read-diary dasturi vaultkeeper ga tegishli va unda setuid
+bor (ls -l da s harfi). Uni ishga tushiring va nega ishlashini oʻylang.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

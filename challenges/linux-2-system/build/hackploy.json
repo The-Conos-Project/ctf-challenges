@@ -1,0 +1,329 @@
+{
+  "name": "linux-2-system",
+  "display_name": "Linux Basics II · 3. Paketlar, jurnallar, disklar",
+  "description": "\n        Tizim maʼmuri kundalik ishi: oʻrnatilgan paketlarni tekshirish, .deb\n        oʻrnatish va olib tashlash, fayl qaysi paketga tegishli ekanini\n        aniqlash; auth.log da brute force hujumini topish, xizmat nega\n        ishga tushmaganini jurnaldan oʻqish; disk joyini nima egallaganini\n        du va find bilan aniqlash, disk tasviridagi boʻlimlarni oʻqish.\n        Internet kerak emas: paketlar labning oʻzida.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "linux",
+  "tags": [
+    "linux",
+    "apt",
+    "dpkg",
+    "logs",
+    "disk"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-dpkg-l",
+      "display_name": "01 · Oʻrnatilgan paket versiyasi",
+      "description": "Tizimda radar-cli paketi oʻrnatilgan. Uning versiyasi qanday?",
+      "difficulty": "easy",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_dpkg_l}",
+          "points": 50,
+          "description": "Tizimda radar-cli paketi oʻrnatilgan. Uning versiyasi qanday?",
+          "hints": [
+            "dpkg -l | grep radar",
+            "dpkg -s radar-cli"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02-dpkg-L",
+      "display_name": "02 · Paket qaysi fayllarni qoʻydi?",
+      "description": "radar-cli paketi tizimga bir nechta fayl qoʻygan, ulardan biri yashirin",
+      "difficulty": "medium",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_dpkg_L}",
+          "points": 100,
+          "description": "radar-cli paketi tizimga bir nechta fayl qoʻygan, ulardan biri yashirin",
+          "hints": [
+            "dpkg -L radar-cli"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-dpkg-S",
+      "display_name": "03 · Bu fayl qaysi paketdan?",
+      "description": "/usr/share/radar-legacy/notes.txt qayerdan paydo boʻldi? dpkg har bir",
+      "difficulty": "medium",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_dpkg_S}",
+          "points": 100,
+          "description": "/usr/share/radar-legacy/notes.txt qayerdan paydo boʻldi? dpkg har bir",
+          "hints": [
+            "dpkg -S /usr/share/radar-legacy/notes.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04-deb-info",
+      "display_name": "04 · .deb ichiga qarash",
+      "description": "/opt/lab/debs/ da hali oʻrnatilmagan radar-agent paketi bor. Oʻrnatishdan",
+      "difficulty": "medium",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_deb_info}",
+          "points": 100,
+          "description": "/opt/lab/debs/ da hali oʻrnatilmagan radar-agent paketi bor. Oʻrnatishdan",
+          "hints": [
+            "dpkg -I /opt/lab/debs/radar-agent_1.0_all.deb",
+            "dpkg-deb -c fayllar roʻyxatini koʻrsatadi."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-dpkg-i",
+      "display_name": "05 · Paket oʻrnatish",
+      "description": "radar-agent paketini /opt/lab/debs/ dagi .deb fayldan oʻrnating.",
+      "difficulty": "medium",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_dpkg_i}",
+          "points": 100,
+          "description": "radar-agent paketini /opt/lab/debs/ dagi .deb fayldan oʻrnating.",
+          "hints": [
+            "sudo dpkg -i /opt/lab/debs/radar-agent_1.0_all.deb"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-dpkg-r",
+      "display_name": "06 · Keraksiz paketni olib tashlash",
+      "description": "radar-bloat paketi telemetriya yuboradi va kerak emas. Uni tizimdan",
+      "difficulty": "easy",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_dpkg_r}",
+          "points": 50,
+          "description": "radar-bloat paketi telemetriya yuboradi va kerak emas. Uni tizimdan",
+          "hints": [
+            "sudo apt remove radar-bloat",
+            "yoki sudo dpkg -r radar-bloat"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-apt-quiz",
+      "display_name": "07 · APT testi",
+      "description": "apt va dpkg buyruqlari haqida. Javoblarni toʻliq buyruq koʻrinishida",
+      "difficulty": "medium",
+      "section": "05 · Ilovalar: apt va dpkg",
+      "flags": [
+        {
+          "flag": "CN{l2sys_apt_quiz}",
+          "points": 100,
+          "description": "apt va dpkg buyruqlari haqida. Javoblarni toʻliq buyruq koʻrinishida"
+        }
+      ]
+    },
+    {
+      "name": "08-brute-force",
+      "display_name": "08 · Brute force hujumchisi",
+      "description": "/var/log/lab/auth.log serverning SSH jurnali. Kimdir parol terib",
+      "difficulty": "medium",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_brute_force}",
+          "points": 100,
+          "description": "/var/log/lab/auth.log serverning SSH jurnali. Kimdir parol terib",
+          "hints": [
+            "grep 'Failed password' auth.log | grep -oE 'from [0-9.]+' | sort | uniq -c | sort -nr"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-breach",
+      "display_name": "09 · Hujumchi kirdimi?",
+      "description": "Oʻsha hujumchi IP oxir-oqibat parolni topdi va tizimga kirdi.",
+      "difficulty": "hard",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_breach}",
+          "points": 150,
+          "description": "Oʻsha hujumchi IP oxir-oqibat parolni topdi va tizimga kirdi.",
+          "hints": [
+            "grep Accepted /var/log/lab/auth.log",
+            "Faqat hujumchi IP sini qoldiring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-sudo-log",
+      "display_name": "10 · Kirgandan keyin nima qildi?",
+      "description": "Kirgandan keyin hujumchi sudo orqali bitta dastur ishga tushirgan. sudo",
+      "difficulty": "hard",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_sudo_log}",
+          "points": 150,
+          "description": "Kirgandan keyin hujumchi sudo orqali bitta dastur ishga tushirgan. sudo",
+          "hints": [
+            "grep 'sudo:' /var/log/lab/auth.log | grep COMMAND"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-service-fail",
+      "display_name": "11 · Xizmat nega ishga tushmadi?",
+      "description": "radar xizmati kecha qayta ishga tushirilgandan keyin ishlamayapti.",
+      "difficulty": "medium",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_service_fail}",
+          "points": 100,
+          "description": "radar xizmati kecha qayta ishga tushirilgandan keyin ishlamayapti.",
+          "hints": [
+            "grep radar /var/log/lab/syslog | grep -i error"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-oom",
+      "display_name": "12 · OOM killer kimni oʻldirdi?",
+      "description": "Xotira tugaganda yadro OOM killer orqali bitta jarayonni oʻldiradi va",
+      "difficulty": "medium",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_oom}",
+          "points": 100,
+          "description": "Xotira tugaganda yadro OOM killer orqali bitta jarayonni oʻldiradi va",
+          "hints": [
+            "grep -i 'killed process' /var/log/lab/kern.log"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-time-window",
+      "display_name": "13 · Aniq vaqtdagi soʻrov",
+      "description": "Monitoring 2026-yil 11-noyabr soat 03:14:07 da shubhali soʻrov",
+      "difficulty": "easy",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_time_window}",
+          "points": 50,
+          "description": "Monitoring 2026-yil 11-noyabr soat 03:14:07 da shubhali soʻrov",
+          "hints": [
+            "grep '11/Nov/2026:03:14:07' access.log"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-logs-quiz",
+      "display_name": "14 · Jurnallar testi",
+      "description": "Jurnal fayllari va vositalari haqida (Debian/Ubuntu).",
+      "difficulty": "medium",
+      "section": "07 · Jurnallar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_logs_quiz}",
+          "points": 100,
+          "description": "Jurnal fayllari va vositalari haqida (Debian/Ubuntu)."
+        }
+      ]
+    },
+    {
+      "name": "15-du",
+      "display_name": "15 · Joyni kim egalladi?",
+      "description": "data/ ichidagi qaysi papka eng koʻp joy egallagan?",
+      "difficulty": "easy",
+      "section": "08 · Disklar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_du}",
+          "points": 50,
+          "description": "data/ ichidagi qaysi papka eng koʻp joy egallagan?",
+          "hints": [
+            "du -sh data/* | sort -h"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16-sparse",
+      "display_name": "16 · Gigant fayl",
+      "description": "Monitoring diskda 1 GB dan katta fayl paydo boʻlganini aytmoqda.",
+      "difficulty": "hard",
+      "section": "08 · Disklar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_sparse}",
+          "points": 150,
+          "description": "Monitoring diskda 1 GB dan katta fayl paydo boʻlganini aytmoqda.",
+          "hints": [
+            "find / -type f -size +1G 2>/dev/null",
+            "ls -lh va du -h ni solishtiring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-fdisk",
+      "display_name": "17 · Disk tasviridagi boʻlimlar",
+      "description": "usb.img bu flesh diskning tasviri (image). Uni ulash (mount) uchun root",
+      "difficulty": "hard",
+      "section": "08 · Disklar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_fdisk}",
+          "points": 150,
+          "description": "usb.img bu flesh diskning tasviri (image). Uni ulash (mount) uchun root",
+          "hints": [
+            "fdisk -l usb.img",
+            "sfdisk -l usb.img"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18-disk-quiz",
+      "display_name": "18 · Disklar testi",
+      "description": "Xotira va disk vositalari haqida. Buyruqlarni oʻzingiz sinab koʻring:",
+      "difficulty": "easy",
+      "section": "08 · Disklar",
+      "flags": [
+        {
+          "flag": "CN{l2sys_disk_quiz}",
+          "points": 50,
+          "description": "Xotira va disk vositalari haqida. Buyruqlarni oʻzingiz sinab koʻring:"
+        }
+      ]
+    }
+  ]
+}

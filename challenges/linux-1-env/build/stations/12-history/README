@@ -1,0 +1,9 @@
+12 · Buyruqlar tarixi
+
+Bu hisobdan oldin admin foydalangan. U maʼlumotlar bazasiga ulanishda
+parolni toʻgʻridan-toʻgʻri buyruq qatoriga yozib yuborgan. Qobiq esa har
+bir buyruqni tarixga saqlaydi.
+
+Kalit soʻz: oʻsha parol.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

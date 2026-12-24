@@ -1,0 +1,9 @@
+10 · Uchta nomli fayl
+
+files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami
+uchta nomi (qattiq havolasi) bor: biri shu yerda, ikkitasi boshqa joyda.
+
+Kalit soʻz: files/ ichidagi oʻsha faylning nomi. ls -l ning ikkinchi
+ustuni havolalar sonini koʻrsatadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

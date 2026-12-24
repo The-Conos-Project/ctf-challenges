@@ -1,0 +1,6 @@
+14 · Cron jadvalini oʻqish
+
+Cron vaqt ifodalari: daqiqa soat oy_kuni oy hafta_kuni.
+Javoblarni shu koʻrinishda yozing: */5 * * * *
+
+Savollarga javob bering:  ./ask

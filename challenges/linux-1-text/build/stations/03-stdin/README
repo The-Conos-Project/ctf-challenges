@@ -1,0 +1,6 @@
+03 · < bilan kirish berish
+
+decoder dasturi fayl nomini argument sifatida qabul qilmaydi: u faqat
+standart kirishdan (stdin) oʻqiydi. message.txt ni unga < bilan bering.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

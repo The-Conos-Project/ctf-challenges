@@ -1,0 +1,9 @@
+03 · Boʻsh papkalarni tozalash
+
+cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida
+fayl bor. Faqat boʻsh papkalarni oʻchiring.
+
+rmdir boʻsh boʻlmagan papkani oʻchirishdan bosh tortadi: bu sizni
+xatodan saqlaydi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

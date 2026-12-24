@@ -1,0 +1,9 @@
+17 · umask
+
+umask yangi fayllardan qaysi ruxsatlar olib tashlanishini belgilaydi.
+Odatda 0022: yangi fayllar 644 boʻladi.
+
+Topshiriq: har bir yangi bash da yaratilgan fayllar faqat sizga ochiq
+boʻlsin (fayllar 600, papkalar 700). Kerakli umask ni ~/.bashrc ga yozing.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

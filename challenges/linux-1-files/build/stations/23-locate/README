@@ -1,0 +1,9 @@
+23 · locate: tez qidiruv
+
+locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini
+qidiradi, shuning uchun juda tez.
+
+Tizimda nomi "orbital-notes" bilan boshlanadigan fayl bor. locate bilan
+uni toping va oʻqing.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

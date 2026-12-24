@@ -1,0 +1,6 @@
+06 · Keraksiz paketni olib tashlash
+
+radar-bloat paketi telemetriya yuboradi va kerak emas. Uni tizimdan
+olib tashlang.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

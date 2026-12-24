@@ -1,0 +1,9 @@
+23 · Sticky bit
+
+drop/ hamma fayl tashlab keta oladigan umumiy papka boʻlishi kerak
+(hamma uchun rwx), lekin hech kim boshqalarning faylini oʻchira olmasin.
+/tmp aynan shunday ishlaydi.
+
+Topshiriq: drop/ ruxsatlarini /tmp dagidek qiling.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

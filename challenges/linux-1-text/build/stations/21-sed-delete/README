@@ -1,0 +1,6 @@
+21 · sed: izohlarni olib tashlash
+
+app.conf da izohlar (# bilan boshlanadigan qatorlar) va boʻsh qatorlar
+koʻp. Ularni fayldan olib tashlang, faqat sozlama qatorlari qolsin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

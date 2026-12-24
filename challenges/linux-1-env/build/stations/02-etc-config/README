@@ -1,0 +1,8 @@
+02 · /etc dagi sozlama
+
+"radar" xizmati oʻrnatilgan. Uning sozlama fayli tizim sozlamalari
+saqlanadigan katalogda, "radar" nomli papkada.
+
+Kalit soʻz: sozlamadagi api_token qiymati.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

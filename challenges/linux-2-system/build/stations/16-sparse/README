@@ -1,0 +1,10 @@
+16 · Gigant fayl
+
+Monitoring diskda 1 GB dan katta fayl paydo boʻlganini aytmoqda.
+Butun tizimdan hajmi 1G dan katta faylni toping.
+
+Qiziq: du uni deyarli 0 deb koʻrsatadi. Nega? (siyrak fayl, sparse)
+
+Kalit soʻz: faylning toʻliq yoʻli.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

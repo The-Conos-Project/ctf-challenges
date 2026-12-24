@@ -1,0 +1,8 @@
+08 · Brute force hujumchisi
+
+/var/log/lab/auth.log serverning SSH jurnali. Kimdir parol terib
+koʻrgan: "Failed password" qatorlari koʻp.
+
+Kalit soʻz: eng koʻp muvaffaqiyatsiz urinish qilgan IP manzil.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

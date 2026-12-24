@@ -1,0 +1,419 @@
+{
+  "name": "linux-1-files",
+  "display_name": "Linux Basics I · 3. Fayllar bilan ishlash",
+  "description": "\n        Fayl va papkalarni yaratish, koʻchirish, nusxalash va oʻchirish;\n        yumshoq va qattiq havolalar; * ? [] {} joker belgilari; fayllarni\n        nomi, hajmi, egasi va vaqti boʻyicha find, locate va which bilan topish.\n        Koʻp stansiyalar amaliy: ishni bajarasiz, ./verify tekshiradi.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "linux",
+  "tags": [
+    "linux",
+    "files",
+    "links",
+    "glob",
+    "find"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-touch-mkdir",
+      "display_name": "01 · Loyiha skeleti",
+      "description": "Shu papka ichida quyidagi tuzilmani yarating:",
+      "difficulty": "easy",
+      "section": "06.1 · Yaratish va oʻchirish",
+      "flags": [
+        {
+          "flag": "CN{l1files_touch_mkdir}",
+          "points": 50,
+          "description": "Shu papka ichida quyidagi tuzilmani yarating:",
+          "hints": [
+            "mkdir -p project/src project/docs project/tests/unit",
+            "touch project/src/main.py project/docs/README.md"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02-rm-tmp",
+      "display_name": "02 · Keraksiz fayllarni oʻchirish",
+      "description": "junk/ papkasida 60 ta .tmp fayl va 5 ta muhim .txt fayl aralashib ketgan.",
+      "difficulty": "easy",
+      "section": "06.1 · Yaratish va oʻchirish",
+      "flags": [
+        {
+          "flag": "CN{l1files_rm_tmp}",
+          "points": 50,
+          "description": "junk/ papkasida 60 ta .tmp fayl va 5 ta muhim .txt fayl aralashib ketgan.",
+          "hints": [
+            "rm junk/*.tmp"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-rmdir",
+      "display_name": "03 · Boʻsh papkalarni tozalash",
+      "description": "cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida",
+      "difficulty": "medium",
+      "section": "06.1 · Yaratish va oʻchirish",
+      "flags": [
+        {
+          "flag": "CN{l1files_rmdir}",
+          "points": 100,
+          "description": "cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida",
+          "hints": [
+            "rmdir cleanup/* (boʻsh boʻlmaganlari uchun xato chiqadi, bu normal)."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04-mv-rename",
+      "display_name": "04 · Qayta nomlash va koʻchirish",
+      "description": "draft_final_v2_REAL_final.txt degan fayl bor. Uni done/ papkasiga",
+      "difficulty": "easy",
+      "section": "06.1 · Yaratish va oʻchirish",
+      "flags": [
+        {
+          "flag": "CN{l1files_mv_rename}",
+          "points": 50,
+          "description": "draft_final_v2_REAL_final.txt degan fayl bor. Uni done/ papkasiga",
+          "hints": [
+            "mv draft_final_v2_REAL_final.txt done/report.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-cp-recursive",
+      "display_name": "05 · Papkaning zaxira nusxasi",
+      "description": "config/ papkasida ichma-ich sozlama fayllari bor. Undan config.bak/",
+      "difficulty": "medium",
+      "section": "06.1 · Yaratish va oʻchirish",
+      "flags": [
+        {
+          "flag": "CN{l1files_cp_recursive}",
+          "points": 100,
+          "description": "config/ papkasida ichma-ich sozlama fayllari bor. Undan config.bak/",
+          "hints": [
+            "cp oddiy holda papkani nusxalamaydi: -r kerak."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-cp-preserve",
+      "display_name": "06 · Vaqtni saqlab nusxalash",
+      "description": "evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan",
+      "difficulty": "medium",
+      "section": "06.1 · Yaratish va oʻchirish",
+      "flags": [
+        {
+          "flag": "CN{l1files_cp_preserve}",
+          "points": 100,
+          "description": "evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan",
+          "hints": [
+            "cp -p"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-symlink-follow",
+      "display_name": "07 · Havola zanjiri",
+      "description": "\"current\" bu simvolik havola. U boshqa havolaga, u yana boshqasiga",
+      "difficulty": "medium",
+      "section": "06.2 · Havolalar",
+      "flags": [
+        {
+          "flag": "CN{l1files_symlink_follow}",
+          "points": 100,
+          "description": "\"current\" bu simvolik havola. U boshqa havolaga, u yana boshqasiga",
+          "hints": [
+            "ls -l current",
+            "readlink -f current"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-symlink-create",
+      "display_name": "08 · Yumshoq havola yaratish",
+      "description": "releases/ ichida v1, v2, v3 papkalari bor. \"live\" nomli simvolik",
+      "difficulty": "easy",
+      "section": "06.2 · Havolalar",
+      "flags": [
+        {
+          "flag": "CN{l1files_symlink_create}",
+          "points": 50,
+          "description": "releases/ ichida v1, v2, v3 papkalari bor. \"live\" nomli simvolik",
+          "hints": [
+            "ln -s releases/v3 live"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-hardlink-create",
+      "display_name": "09 · Qattiq havola yaratish",
+      "description": "data.db uchun backup.db nomli qattiq havola (hard link) yarating.",
+      "difficulty": "medium",
+      "section": "06.2 · Havolalar",
+      "flags": [
+        {
+          "flag": "CN{l1files_hardlink_create}",
+          "points": 100,
+          "description": "data.db uchun backup.db nomli qattiq havola (hard link) yarating.",
+          "hints": [
+            "ln data.db backup.db (-s siz)",
+            "ls -li bilan inode raqamlarini solishtiring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-link-count",
+      "display_name": "10 · Uchta nomli fayl",
+      "description": "files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami",
+      "difficulty": "medium",
+      "section": "06.2 · Havolalar",
+      "flags": [
+        {
+          "flag": "CN{l1files_link_count}",
+          "points": 100,
+          "description": "files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami",
+          "hints": [
+            "ls -l files"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-broken-link",
+      "display_name": "11 · Uzilgan havola",
+      "description": "plugins/ ichida 20 ta simvolik havola bor. Ulardan bittasi mavjud",
+      "difficulty": "medium",
+      "section": "06.2 · Havolalar",
+      "flags": [
+        {
+          "flag": "CN{l1files_broken_link}",
+          "points": 100,
+          "description": "plugins/ ichida 20 ta simvolik havola bor. Ulardan bittasi mavjud",
+          "hints": [
+            "ls -l plugins da qizil rangdagisi.",
+            "find plugins -xtype l"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-links-quiz",
+      "display_name": "12 · Havolalar testi",
+      "description": "Yumshoq va qattiq havolalar haqida. Javoblar qisqa: \"yumshoq\",",
+      "difficulty": "medium",
+      "section": "06.2 · Havolalar",
+      "flags": [
+        {
+          "flag": "CN{l1files_links_quiz}",
+          "points": 100,
+          "description": "Yumshoq va qattiq havolalar haqida. Javoblar qisqa: \"yumshoq\","
+        }
+      ]
+    },
+    {
+      "name": "13-glob-count",
+      "display_name": "13 · Nechta fayl mos keladi?",
+      "description": "logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor:",
+      "difficulty": "medium",
+      "section": "06.3 · Joker belgilar",
+      "flags": [
+        {
+          "flag": "CN{l1files_glob_count}",
+          "points": 100,
+          "description": "logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor:",
+          "hints": [
+            "ls logs/app-2025-0[1-6]-*.log | wc -l"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-glob-question",
+      "display_name": "14 · Savol belgisi",
+      "description": "photos/ ichida photo-1.jpg dan photo-120.jpg gacha fayllar bor.",
+      "difficulty": "medium",
+      "section": "06.3 · Joker belgilar",
+      "flags": [
+        {
+          "flag": "CN{l1files_glob_question}",
+          "points": 100,
+          "description": "photos/ ichida photo-1.jpg dan photo-120.jpg gacha fayllar bor.",
+          "hints": [
+            "cp photos/photo-??.jpg selected/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15-glob-class",
+      "display_name": "15 · Belgilar sinfi",
+      "description": "inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha",
+      "difficulty": "medium",
+      "section": "06.3 · Joker belgilar",
+      "flags": [
+        {
+          "flag": "CN{l1files_glob_class}",
+          "points": 100,
+          "description": "inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha",
+          "hints": [
+            "mv inbox/[0-9]* archive/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16-brace",
+      "display_name": "16 · Figurali qavslar",
+      "description": "months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt,",
+      "difficulty": "easy",
+      "section": "06.3 · Joker belgilar",
+      "flags": [
+        {
+          "flag": "CN{l1files_brace}",
+          "points": 50,
+          "description": "months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt,",
+          "hints": [
+            "touch months/report-{01..12}.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-which",
+      "display_name": "17 · which: dastur qayerda?",
+      "description": "Tizimda \"zeta-scan\" dasturi oʻrnatilgan va PATH orqali ishga tushadi.",
+      "difficulty": "easy",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_which}",
+          "points": 50,
+          "description": "Tizimda \"zeta-scan\" dasturi oʻrnatilgan va PATH orqali ishga tushadi.",
+          "hints": [
+            "which zeta-scan"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18-find-name",
+      "display_name": "18 · find: nomi boʻyicha",
+      "description": "Tizimning qayeridadir \"wallet.backup\" nomli fayl bor. Kalit soʻz uning",
+      "difficulty": "easy",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_find_name}",
+          "points": 50,
+          "description": "Tizimning qayeridadir \"wallet.backup\" nomli fayl bor. Kalit soʻz uning",
+          "hints": [
+            "find / -name wallet.backup 2>/dev/null"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "19-find-size",
+      "display_name": "19 · find: hajmi boʻyicha",
+      "description": "haystack/ ichida 500 ta fayl bor. Kerakligi aynan 1337 bayt.",
+      "difficulty": "medium",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_find_size}",
+          "points": 100,
+          "description": "haystack/ ichida 500 ta fayl bor. Kerakligi aynan 1337 bayt.",
+          "hints": [
+            "find haystack -size 1337c",
+            "c bayt degani."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20-find-owner",
+      "display_name": "20 · find: egasi boʻyicha",
+      "description": "Tizimda \"deploy\" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli",
+      "difficulty": "medium",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_find_owner}",
+          "points": 100,
+          "description": "Tizimda \"deploy\" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli",
+          "hints": [
+            "find /var -user deploy 2>/dev/null"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "21-find-mtime",
+      "display_name": "21 · find: vaqti boʻyicha",
+      "description": "reports/ ichidagi 200 ta fayl bir necha oy oldin oʻzgartirilgan. Faqat",
+      "difficulty": "medium",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_find_mtime}",
+          "points": 100,
+          "description": "reports/ ichidagi 200 ta fayl bir necha oy oldin oʻzgartirilgan. Faqat",
+          "hints": [
+            "find reports -mtime -7"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "22-find-exec",
+      "display_name": "22 · find -exec",
+      "description": "etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan",
+      "difficulty": "hard",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_find_exec}",
+          "points": 150,
+          "description": "etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan",
+          "hints": [
+            "find etc-copy -name '*.conf' -exec grep -H secret= {} \\\\;"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "23-locate",
+      "display_name": "23 · locate: tez qidiruv",
+      "description": "locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini",
+      "difficulty": "easy",
+      "section": "06.4 · Fayllarni topish",
+      "flags": [
+        {
+          "flag": "CN{l1files_locate}",
+          "points": 50,
+          "description": "locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini",
+          "hints": [
+            "locate orbital-notes"
+          ]
+        }
+      ]
+    }
+  ]
+}

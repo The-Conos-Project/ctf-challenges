@@ -1,0 +1,10 @@
+10 · tail -f: jonli jurnal
+
+/var/log/radar-live.log ga har soniyada yangi qator yoziladi. Har bir
+necha soniyada kalit soʻz bir lahzaga paydo boʻladi, keyin jurnal
+tozalanadi (rotatsiya).
+
+Jurnalni jonli kuzating. Fayl tozalansa ham kuzatishni davom
+ettiradigan variant -F.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

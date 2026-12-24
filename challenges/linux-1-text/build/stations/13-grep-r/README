@@ -1,0 +1,8 @@
+13 · grep -r: papkalar boʻylab
+
+src/ da loyihaning manba kodi bor. Dasturchi qayerdadir maxfiy kalitni
+kod ichiga yozib qoldirgan: qatorda "SECRET_KEY" bor.
+
+Barcha fayllarni rekursiv qidiring. Kalit soʻz qoʻshtirnoq ichidagi qiymat.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

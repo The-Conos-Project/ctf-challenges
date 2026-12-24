@@ -1,0 +1,6 @@
+18 · awk: ustun yigʻindisi
+
+sales.txt da har qatorda: sana, mahsulot, summa. Barcha summalar
+yigʻindisi qancha? Kalit soʻz: son.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

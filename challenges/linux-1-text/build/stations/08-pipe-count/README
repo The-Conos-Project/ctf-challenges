@@ -1,0 +1,8 @@
+08 · Quvur: sanash
+
+users.txt da foydalanuvchilar roʻyxati bor (passwd formatida). Ulardan
+nechtasining qobigʻi /bin/bash?
+
+grep bilan ajrating, wc -l bilan sanang. Kalit soʻz: son.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,9 @@
+11 · Sudoers qoidasini oʻqish
+
+Quyidagi qoida berilgan:
+
+  %ops  web01=(www-data)  NOPASSWD: /usr/bin/systemctl restart nginx
+
+Shu qoida va sudo haqida savollarga javob bering.
+
+Savollarga javob bering:  ./ask

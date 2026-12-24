@@ -1,0 +1,6 @@
+18 · Disklar testi
+
+Xotira va disk vositalari haqida. Buyruqlarni oʻzingiz sinab koʻring:
+free -h, df -h, du -sh, lsblk.
+
+Savollarga javob bering:  ./ask

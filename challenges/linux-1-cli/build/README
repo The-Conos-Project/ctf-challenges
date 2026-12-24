@@ -1,0 +1,34 @@
+Linux Basics I · 1. Buyruqlar qatori
+
+Terminalda birinchi qadamlar: Linux tarixi, pwd va cd, mutlaq va nisbiy
+yoʻllar, ls variantlari, yashirin fayllar, cat, less, head, tail hamda
+man sahifalari, ularning boʻlimlari va --help.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01 · Linuxga kirish
+  01-linux-history                   Linux tarixi
+
+02 · Buyruqlar qatori asoslari
+  02-where-am-i                      Men qayerdaman?
+  03-dot-slash                       Dasturni ./ bilan ishga tushirish
+  04-absolute-path                   Mutlaq yoʻl
+  05-relative-path                   Nisbiy yoʻl
+  06-path-math                       Yoʻllarni hisoblash
+  07-hidden-files                    Yashirin fayllar
+  08-long-listing                    Uzun roʻyxat: egasi
+  09-sizes                           Eng katta fayl
+  10-newest-file                     Eng yangi fayl
+  11-recursive-list                  Ichma-ich papkalar
+  12-cat-parts                       Boʻlaklarni birlashtirish
+  13-head-start                      Fayl boshi
+  14-tail-end                        Fayl oxiri
+  15-line-number                     1337-qator
+  16-less-search                     less ichida qidirish
+
+03 · Qoʻllanmalar va yordam
+  17-man-sections                    Man sahifa boʻlimlari
+  18-man-k                           Kalit soʻz boʻyicha qoʻllanma qidirish
+  19-help-flag                       --help orqali yashirin variant
+  20-man-quiz                        Qoʻllanmalar testi

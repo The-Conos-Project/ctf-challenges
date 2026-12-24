@@ -1,0 +1,7 @@
+12 · Boʻlaklarni birlashtirish
+
+Kalit soʻz uch boʻlakka boʻlingan: part1, part2, part3. cat bir nechta
+faylni ketma-ket chiqara oladi. Uchalasini birga chiqaring va boʻlaklarni
+qoʻshib yozing (boʻshliqsiz).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

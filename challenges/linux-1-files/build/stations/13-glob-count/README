@@ -1,0 +1,9 @@
+13 · Nechta fayl mos keladi?
+
+logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor:
+app-2025-MM-DD.log
+
+Yilning birinchi yarmidagi (01 dan 06 gacha oylar) jurnallar nechta?
+Kalit soʻz: shu son.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

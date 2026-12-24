@@ -1,0 +1,6 @@
+10 · grep: soʻz boʻyicha
+
+dump.txt da 20000 qator bor. Faqat bittasida "password" soʻzi uchraydi.
+Kalit soʻz shu qatorda "password:" dan keyin.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

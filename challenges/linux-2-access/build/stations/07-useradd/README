@@ -1,0 +1,9 @@
+07 · Foydalanuvchi yaratish
+
+Sizga cheklangan sudo berilgan: faqat lab- bilan boshlanadigan
+hisoblar uchun. Ruxsatlarni koʻrish: sudo -l
+
+Topshiriq: lab-ali nomli foydalanuvchi yarating. Uning uy katalogi
+yaratilsin va qobigʻi /bin/bash boʻlsin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

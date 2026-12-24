@@ -1,0 +1,8 @@
+15 · Regex: elektron pochta
+
+leak.txt da tartibsiz matn va yuzlab elektron pochta manzillari bor.
+Faqat bittasi conos.uz domenida.
+
+grep -E -o bilan faqat pochta manzillarini chiqaring va filtrlang.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,8 @@
+09 · Muhit oʻzgaruvchisini qidirish
+
+Kirish paytida qobiqqa RADAR_ bilan boshlanadigan bir nechta oʻzgaruvchi
+yuklanadi. Ulardan faqat bittasining qiymati "key:" bilan boshlanadi.
+
+Kalit soʻz: "key:" dan keyingi qism.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

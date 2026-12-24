@@ -1,0 +1,10 @@
+06 · Vaqtni saqlab nusxalash
+
+evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan
+evidence.copy nomli nusxa oling, lekin nusxaning oʻzgartirilgan vaqti
+asl fayl bilan bir xil boʻlsin.
+
+Oddiy cp yangi vaqt qoʻyadi. cp ning atributlarni saqlaydigan
+variantini man cp dan toping.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

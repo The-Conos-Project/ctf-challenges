@@ -1,0 +1,7 @@
+18 · find: nomi boʻyicha
+
+Tizimning qayeridadir "wallet.backup" nomli fayl bor. Kalit soʻz uning
+ichida. Butun tizimni qidiring. Ruxsat yoʻq papkalar haqidagi xatolarni
+2>/dev/null bilan yashiring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

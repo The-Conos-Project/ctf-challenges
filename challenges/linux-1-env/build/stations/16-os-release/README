@@ -1,0 +1,8 @@
+16 · Distributiv versiyasi
+
+Bu lab qaysi distributivda ishlayapti? Distributiv haqidagi maʼlumot
+/etc ichidagi bir faylda saqlanadi.
+
+Kalit soʻz: VERSION_CODENAME qiymati.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

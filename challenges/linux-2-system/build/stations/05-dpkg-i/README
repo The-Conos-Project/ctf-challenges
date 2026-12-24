@@ -1,0 +1,7 @@
+05 · Paket oʻrnatish
+
+radar-agent paketini /opt/lab/debs/ dagi .deb fayldan oʻrnating.
+Paket oʻrnatish root huquqini talab qiladi: sizga aynan shu ish uchun
+sudo berilgan (sudo -l).
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

@@ -1,0 +1,8 @@
+04 · Shovqinni /dev/null ga
+
+noisy dasturi ekranni minglab xato xabarlari bilan toʻldiradi. Ular
+orasida standart chiqishga (stdout) yozilgan bitta foydali qator bor.
+
+Xatolar oqimini (2) /dev/null ga yuboring va qolganini oʻqing.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

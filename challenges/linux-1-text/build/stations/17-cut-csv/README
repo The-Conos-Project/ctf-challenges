@@ -1,0 +1,6 @@
+17 · cut: CSV ustuni
+
+staff.csv: ism,boʻlim,maosh,pochta. "Security" boʻlimida faqat bitta
+xodim bor. Kalit soʻz: uning pochtasi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

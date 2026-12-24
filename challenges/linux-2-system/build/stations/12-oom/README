@@ -1,0 +1,8 @@
+12 · OOM killer kimni oʻldirdi?
+
+Xotira tugaganda yadro OOM killer orqali bitta jarayonni oʻldiradi va
+bu haqda yadro jurnaliga yozadi (dmesg / kern.log).
+
+/var/log/lab/kern.log dan qaysi jarayon oʻldirilganini toping.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

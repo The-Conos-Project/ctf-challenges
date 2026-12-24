@@ -1,0 +1,7 @@
+25 · diff: nima oʻzgardi?
+
+sshd_config.old va sshd_config.new deyarli bir xil. Kimdir bitta qatorni
+oʻzgartirgan. Kalit soʻz: yangi fayldagi oʻzgargan qatorning qiymati
+(ListenAddress dan keyingi qism).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

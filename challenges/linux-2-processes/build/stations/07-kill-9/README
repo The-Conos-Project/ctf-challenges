@@ -1,0 +1,7 @@
+07 · Oʻjar jarayon
+
+stubborn-daemon oddiy kill (SIGTERM, 15) signalini eʼtiborsiz
+qoldiradi. Uni majburan toʻxtating: bu signalni jarayon ushlay ham,
+eʼtiborsiz qoldira ham olmaydi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

@@ -1,0 +1,8 @@
+11 · Xizmat nega ishga tushmadi?
+
+radar xizmati kecha qayta ishga tushirilgandan keyin ishlamayapti.
+/var/log/lab/syslog dan uning xatosini toping.
+
+Kalit soʻz: xizmat topa olmagan faylning toʻliq yoʻli.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'
