@@ -1,0 +1,9 @@
+25 · Sertifikatni oʻqish
+
+server.crt radar.uz saytining X.509 sertifikati. HTTPS da brauzer aynan
+shu sertifikatni tekshiradi.
+
+Kalit soʻz: sertifikatni bergan markaz (Issuer) ning CN qiymati,
+masalan:  My CA Name
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

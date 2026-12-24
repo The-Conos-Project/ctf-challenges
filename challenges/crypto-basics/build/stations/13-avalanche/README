@@ -1,0 +1,11 @@
+13 · Bitta belgi farqi
+
+Ikki hujjat bor: contract-A.txt va contract-B.txt. Ular koʻzga bir xil
+koʻrinadi, faqat bittasi imzolangan asl nusxa. Asl nusxaning MD5 xeshi:
+
+  ORIGINAL.md5 faylida
+
+Xeshni hisoblab, qaysi fayl asl ekanini aniqlang. Bitta belgi farqi
+ham xeshni butunlay oʻzgartiradi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

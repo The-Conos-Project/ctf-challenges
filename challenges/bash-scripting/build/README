@@ -1,0 +1,50 @@
+Bash skriptlash asoslari
+
+Bu toʻplamda siz skript yozasiz, ./verify esa uni turli kirishlar
+bilan ishga tushirib tekshiradi va xato boʻlsa kutilgan hamda olingan
+natijani koʻrsatadi. Oddiy salomlashishdan boshlab argumentlar,
+shartlar, sikllar, funksiyalar, zaxira skripti, parol generatori va
+disk nazoratchisigacha.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01 · Bash skripti
+  01-hello                           Birinchi skript
+  02-run-quiz                        Skriptni ishga tushirish
+
+02 · Oʻzgaruvchilar
+  03-quotes-quiz                     Qoʻshtirnoqlar
+  04-subst                           Buyruq almashtirish
+  05-calc                            Kalkulyator
+
+03 · Argumentlar va chiqish holati
+  06-args                            Argumentlar
+  07-exit-code                       Chiqish kodi
+  08-special-vars                    Maxsus oʻzgaruvchilar
+
+04 · Kirish va chiqish
+  09-read                            Foydalanuvchidan soʻrash
+  10-backup                          Zaxira skripti
+
+05 · Shartlar
+  11-what-is                         Fayl yoki papka?
+  12-sign                            Musbat, manfiy, nol
+  13-grade                           Baho (elif)
+
+06 · Mantiqiy amallar
+  14-and-or                          && va ||
+  15-has-tool                        Buyruq bormi?
+  16-bool-quiz                       Mantiqiy amallar testi
+
+07 · Sikllar
+  17-for-files                       for: fayllar boʻylab
+  18-while-read                      while read: fayl qatorlari
+  19-range                           Sonlar oraligʻi
+  20-menu                            case, break, continue
+
+08 · Funksiyalar va yakuniy loyihalar
+  21-functions                       Funksiyalar
+  22-dispatcher                      Kichik CLI: notes.sh
+  23-passgen                         Parol generatori
+  24-disk-guard                      Papka hajmi nazoratchisi

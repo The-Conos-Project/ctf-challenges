@@ -1,0 +1,13 @@
+05 · Kalkulyator
+
+calc.sh A B yozing. U ikki butun son oladi va 4 qator chiqaradi:
+
+  ./calc.sh 17 5
+  yigʻindi: 22
+  ayirma: 12
+  koʻpaytma: 85
+  boʻlinma: 3
+
+Arifmetika uchun $(( )) dan foydalaning. Boʻlinma butun qism.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

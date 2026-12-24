@@ -1,0 +1,10 @@
+24 · SSH kalit juftligi
+
+Parol oʻrniga kalit bilan kirish uchun kalit juftligi kerak.
+
+Topshiriq: shu papkada ed25519 turidagi kalit juftligi yarating:
+  mykey      (yopiq kalit)
+  mykey.pub  (ochiq kalit)
+Izoh (comment) sifatida "user@conos" yozilsin. Parolsiz boʻlishi mumkin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

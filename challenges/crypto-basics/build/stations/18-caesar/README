@@ -1,0 +1,9 @@
+18 · Sezar shifri
+
+caesar.txt Sezar shifri bilan shifrlangan: har bir harf alifboda bir
+xil miqdorda surilgan, lekin ROT13 emas. Bor-yoʻgʻi 25 ta variant bor:
+hammasini sinab koʻring.
+
+Shifrlangan matn "Kalit soz:" bilan boshlanadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

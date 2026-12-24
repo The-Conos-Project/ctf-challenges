@@ -1,0 +1,50 @@
+Kriptografiya asoslari
+
+Kodlash, xeshlash va shifrlash orasidagi farqni amalda oʻrganing:
+bc va xxd bilan sanoq tizimlari, iconv va base64, sha256sum bilan
+fayl yaxlitligini tekshirish, Sezar va XOR shifrlari, openssl bilan
+AES shifrlash, RSA kalitlari, raqamli imzolar, SSH kalitlari va
+X.509 sertifikatlari.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01 · Atamalar
+  01-jargon                          Kriptografiya lugʻati
+
+02 · Kodlash: ikkilik va hex
+  02-binary                          Ikkilik sonlar
+  03-bases-quiz                      Sanoq tizimlari
+  04-hex-decode                      Hex ni matnga
+  05-magic-bytes                     Fayl imzosi
+  06-hex-patch                       Baytni tuzatish
+
+03 · Kodlash: Unicode va Base64
+  07-iconv                           Kodirovkani oʻzgartirish
+  08-base64                          Base64
+  09-base64-layers                   Qatlamma-qatlam
+  10-base64-encode                   Base64 ga kodlash
+
+04 · Xeshlash
+  11-sha256                          SHA-256 xeshi
+  12-checksum-verify                 Buzilgan yuklama
+  13-avalanche                       Bitta belgi farqi
+  14-hash-quiz                       Xesh algoritmlari
+
+05 · Parollarni saqlash
+  15-hash-format                     Parol xeshi formati
+  16-salt                            Salt nima uchun kerak?
+  17-password-quiz                   Parol xavfsizligi
+
+06 · Simmetrik shifrlash
+  18-caesar                          Sezar shifri
+  19-xor                             XOR shifri
+  20-aes-decrypt                     AES bilan ochish
+  21-aes-encrypt                     AES bilan shifrlash
+
+07 · Asimmetrik shifrlash
+  22-rsa-decrypt                     Yopiq kalit bilan ochish
+  23-signature                       Imzoni tekshirish
+  24-ssh-keygen                      SSH kalit juftligi
+  25-certificate                     Sertifikatni oʻqish
+  26-asym-quiz                       Asimmetrik kriptografiya testi

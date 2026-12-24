@@ -1,0 +1,10 @@
+23 · Imzoni tekshirish
+
+Radar kompaniyasi yangilanish skriptlarini oʻz yopiq kaliti bilan
+imzolaydi. updates/ da uchta skript va ularning imzolari (.sig) bor,
+hamda kompaniyaning ochiq kaliti vendor.pub.
+
+Faqat bitta skriptning imzosi haqiqiy. Qolganlari soxta. Kalit soʻz:
+haqiqiy imzoli skript nomi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

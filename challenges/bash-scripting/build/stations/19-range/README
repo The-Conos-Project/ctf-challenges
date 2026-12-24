@@ -1,0 +1,12 @@
+19 · Sonlar oraligʻi
+
+range.sh BOSH OXIR [QADAM] yozing. BOSH dan OXIR gacha (ikkalasi ham
+kiradi) QADAM bilan sonlarni bitta qatorda, boʻshliq bilan ajratib
+chiqarsin. QADAM berilmasa 1.
+
+  ./range.sh 1 10 3
+  1 4 7 10
+
+BOSH OXIR dan katta boʻlsa: "xato" chiqarib, kod 1.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

@@ -1,0 +1,7 @@
+09 · Qatlamma-qatlam
+
+onion.txt bir necha marta ketma-ket kodlangan: Base64, hex va yana
+Base64. Har bir qatlamni toʻgʻri vosita bilan oching, toki oʻqiladigan
+matn chiqmaguncha.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

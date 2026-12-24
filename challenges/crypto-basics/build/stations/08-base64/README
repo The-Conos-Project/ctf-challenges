@@ -1,0 +1,6 @@
+08 · Base64
+
+Kimdir parolni "shifrlab" qoʻydi: secret.txt. Aslida bu Base64,
+ya'ni kodlash: kalit kerak emas.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

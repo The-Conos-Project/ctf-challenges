@@ -1,0 +1,8 @@
+23 · Parol generatori
+
+passgen.sh [UZUNLIK] yozing. U /dev/urandom dan foydalanib faqat
+A-Z, a-z, 0-9 belgilaridan iborat tasodifiy parol chiqarsin.
+  UZUNLIK berilmasa 16
+  UZUNLIK 8 dan kichik boʻlsa: "Xato: kamida 8 belgi" va kod 1
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

@@ -1,0 +1,13 @@
+22 · Kichik CLI: notes.sh
+
+notes.sh yozing. U joriy papkadagi notes.txt bilan ishlaydi:
+
+  ./notes.sh add "non olish"   qator qoʻshadi, hech narsa chiqarmaydi
+  ./notes.sh list               raqamlab chiqaradi:  1. non olish
+  ./notes.sh count              qaydlar sonini chiqaradi
+  boshqa holat                  "Foydalanish: notes.sh {add|list|count}" va kod 1
+
+Har bir buyruqni alohida funksiyaga ajrating va case bilan tanlang.
+notes.txt yoʻq boʻlsa, list hech narsa chiqarmaydi, count esa 0.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

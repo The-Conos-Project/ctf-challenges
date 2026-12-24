@@ -1,0 +1,10 @@
+12 · Musbat, manfiy, nol
+
+sign.sh SON yozing. Birinchi qatorda: musbat, manfiy yoki nol.
+Ikkinchi qatorda: juft yoki toq.
+
+  ./sign.sh -7
+  manfiy
+  toq
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

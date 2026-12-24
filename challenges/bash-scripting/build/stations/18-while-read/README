@@ -1,0 +1,9 @@
+18 · while read: fayl qatorlari
+
+bash-users.sh FAYL yozing. FAYL /etc/passwd formatida. Qobigʻi
+/bin/bash boʻlgan foydalanuvchilar nomini fayldagi tartibda, har birini
+alohida qatorda chiqarsin.
+
+while IFS=: read -r ... ishlating.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

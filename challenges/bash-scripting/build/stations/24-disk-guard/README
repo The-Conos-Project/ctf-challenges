@@ -1,0 +1,9 @@
+24 · Papka hajmi nazoratchisi
+
+guard.sh PAPKA LIMIT yozing. LIMIT baytlarda. Papkaning umumiy hajmini
+du -sb bilan oling va:
+  hajm LIMIT dan katta boʻlsa:  OGOHLANTIRISH: <hajm> > <limit>   (kod 2)
+  aks holda:                    OK: <hajm>                        (kod 0)
+  papka yoʻq boʻlsa:            Xato: papka topilmadi             (kod 1)
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

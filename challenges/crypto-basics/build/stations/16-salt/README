@@ -1,0 +1,10 @@
+16 · Salt nima uchun kerak?
+
+users.db da 10 ta foydalanuvchining parol xeshlari bor. Bu tizim
+salt ishlatmagan: bir xil parol har doim bir xil xesh beradi.
+Shuning uchun bir xil parolli hisoblar darhol koʻzga tashlanadi.
+
+Eng koʻp takrorlangan xesh nechta hisobda uchraydi? Kalit soʻz: son.
+(Salt boʻlganda bu tahlil ishlamas edi.)
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

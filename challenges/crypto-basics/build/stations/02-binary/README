@@ -1,0 +1,6 @@
+02 · Ikkilik sonlar
+
+message.bin da har bir belgi 8 bitli ikkilik son bilan yozilgan.
+Uni matnga aylantiring. bc, python3 yoki perl dan foydalanishingiz mumkin.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

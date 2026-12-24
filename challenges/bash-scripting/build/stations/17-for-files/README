@@ -1,0 +1,11 @@
+17 · for: fayllar boʻylab
+
+lines.sh PAPKA yozing. U papkadagi har bir .txt fayl uchun nomini va
+qatorlar sonini alifbo tartibida chiqarsin:
+
+  a.txt: 3
+  notes.txt: 10
+
+.txt boʻlmagan fayllarni oʻtkazib yuboring.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

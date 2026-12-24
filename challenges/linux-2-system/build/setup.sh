@@ -186,6 +186,18 @@ asuser() { timeout 10 lab-drop env -i HOME=/home/user USER=user LOGNAME=user \
   PATH=/usr/local/bin:/usr/bin:/bin LANG=C.UTF-8 TERM=dumb "$@"; }
 # Last line printed by a fresh interactive bash (reads ~/.bashrc).
 ishell() { asuser bash -ic "$1" 2>/dev/null </dev/null | tail -n1; }
+# Script tasks: run the student's script as the student and compare output.
+#   expect "<want>" script.sh [args...]
+#   expect_in "<stdin>" "<want>" script.sh [args...]
+#   status script.sh [args...]   prints the exit code
+_cmp() { local s=$1 args=$2 want=$3 got=$4
+  [ "$got" = "$want" ] || fail "$(printf '%s %s\nkutilgan:\n%s\nolingan:\n%s' "$s" "$args" "$want" "$got")"; }
+_need() { [ -f "$D/$1" ] || fail "$1 topilmadi."; }
+expect() { local want=$1 s=$2; shift 2; _need "$s"
+  _cmp "$s" "$*" "$want" "$(asuser bash "$D/$s" "$@" 2>&1 </dev/null | head -c 3000)"; }
+expect_in() { local in=$1 want=$2 s=$3; shift 3; _need "$s"
+  _cmp "$s" "$* (kirish: $(printf '%s' "$in" | tr '\n' ' '))" "$want" "$(printf '%s' "$in" | asuser bash "$D/$s" "$@" 2>&1 | head -c 3000)"; }
+status() { local s=$1; shift; _need "$s"; asuser bash "$D/$s" "$@" >/dev/null 2>&1 </dev/null; echo $?; }
 # Never echo file contents in messages: a student may symlink a file to the salt.
 cd "$D" 2>/dev/null || fail "Stansiya papkasi topilmadi."
 dpkg-query -W -f='${Status}' radar-agent 2>/dev/null | grep -q "install ok installed" || fail "radar-agent oʻrnatilmagan."
@@ -218,6 +230,18 @@ asuser() { timeout 10 lab-drop env -i HOME=/home/user USER=user LOGNAME=user \
   PATH=/usr/local/bin:/usr/bin:/bin LANG=C.UTF-8 TERM=dumb "$@"; }
 # Last line printed by a fresh interactive bash (reads ~/.bashrc).
 ishell() { asuser bash -ic "$1" 2>/dev/null </dev/null | tail -n1; }
+# Script tasks: run the student's script as the student and compare output.
+#   expect "<want>" script.sh [args...]
+#   expect_in "<stdin>" "<want>" script.sh [args...]
+#   status script.sh [args...]   prints the exit code
+_cmp() { local s=$1 args=$2 want=$3 got=$4
+  [ "$got" = "$want" ] || fail "$(printf '%s %s\nkutilgan:\n%s\nolingan:\n%s' "$s" "$args" "$want" "$got")"; }
+_need() { [ -f "$D/$1" ] || fail "$1 topilmadi."; }
+expect() { local want=$1 s=$2; shift 2; _need "$s"
+  _cmp "$s" "$*" "$want" "$(asuser bash "$D/$s" "$@" 2>&1 </dev/null | head -c 3000)"; }
+expect_in() { local in=$1 want=$2 s=$3; shift 3; _need "$s"
+  _cmp "$s" "$* (kirish: $(printf '%s' "$in" | tr '\n' ' '))" "$want" "$(printf '%s' "$in" | asuser bash "$D/$s" "$@" 2>&1 | head -c 3000)"; }
+status() { local s=$1; shift; _need "$s"; asuser bash "$D/$s" "$@" >/dev/null 2>&1 </dev/null; echo $?; }
 # Never echo file contents in messages: a student may symlink a file to the salt.
 cd "$D" 2>/dev/null || fail "Stansiya papkasi topilmadi."
 ! dpkg-query -W -f='${Status}' radar-bloat 2>/dev/null | grep -q "install ok installed" || fail "radar-bloat hali oʻrnatilgan."

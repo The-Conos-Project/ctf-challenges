@@ -1,0 +1,460 @@
+{
+  "name": "crypto-basics",
+  "display_name": "Kriptografiya asoslari",
+  "description": "\n        Kodlash, xeshlash va shifrlash orasidagi farqni amalda oʻrganing:\n        bc va xxd bilan sanoq tizimlari, iconv va base64, sha256sum bilan\n        fayl yaxlitligini tekshirish, Sezar va XOR shifrlari, openssl bilan\n        AES shifrlash, RSA kalitlari, raqamli imzolar, SSH kalitlari va\n        X.509 sertifikatlari.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "crypto",
+  "tags": [
+    "crypto",
+    "encoding",
+    "base64",
+    "hashing",
+    "aes",
+    "rsa",
+    "openssl"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-jargon",
+      "display_name": "01 · Kriptografiya lugʻati",
+      "description": "Asosiy atamalar. Javoblar bitta soʻz.",
+      "difficulty": "easy",
+      "section": "01 · Atamalar",
+      "flags": [
+        {
+          "flag": "CN{crypto_jargon}",
+          "points": 50,
+          "description": "Asosiy atamalar. Javoblar bitta soʻz."
+        }
+      ]
+    },
+    {
+      "name": "02-binary",
+      "display_name": "02 · Ikkilik sonlar",
+      "description": "message.bin da har bir belgi 8 bitli ikkilik son bilan yozilgan.",
+      "difficulty": "easy",
+      "section": "02 · Kodlash: ikkilik va hex",
+      "flags": [
+        {
+          "flag": "CN{crypto_binary}",
+          "points": 50,
+          "description": "message.bin da har bir belgi 8 bitli ikkilik son bilan yozilgan.",
+          "hints": [
+            "echo 'ibase=2; 01100010' | bc  (98 = 'b')",
+            "python3 -c \"print(''.join(chr(int(b,2)) for b in open('message.bin').read().split()))\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-bases-quiz",
+      "display_name": "03 · Sanoq tizimlari",
+      "description": "Kerak boʻlsa bc dan foydalaning:  echo 'obase=16; 255' | bc",
+      "difficulty": "easy",
+      "section": "02 · Kodlash: ikkilik va hex",
+      "flags": [
+        {
+          "flag": "CN{crypto_bases_quiz}",
+          "points": 50,
+          "description": "Kerak boʻlsa bc dan foydalaning:  echo 'obase=16; 255' | bc"
+        }
+      ]
+    },
+    {
+      "name": "04-hex-decode",
+      "display_name": "04 · Hex ni matnga",
+      "description": "dump.hex da matn oddiy hex koʻrinishida yozilgan. xxd uni orqaga",
+      "difficulty": "easy",
+      "section": "02 · Kodlash: ikkilik va hex",
+      "flags": [
+        {
+          "flag": "CN{crypto_hex_decode}",
+          "points": 50,
+          "description": "dump.hex da matn oddiy hex koʻrinishida yozilgan. xxd uni orqaga",
+          "hints": [
+            "xxd -r -p dump.hex"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-magic-bytes",
+      "display_name": "05 · Fayl imzosi",
+      "description": "mystery.dat ning kengaytmasi yolgʻon. Fayl turini birinchi baytlari",
+      "difficulty": "medium",
+      "section": "02 · Kodlash: ikkilik va hex",
+      "flags": [
+        {
+          "flag": "CN{crypto_magic_bytes}",
+          "points": 100,
+          "description": "mystery.dat ning kengaytmasi yolgʻon. Fayl turini birinchi baytlari",
+          "hints": [
+            "xxd mystery.dat | head -2",
+            "89 50 4E 47 ..."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-hex-patch",
+      "display_name": "06 · Baytni tuzatish",
+      "description": "config.bin da sozlama bayti bor: 0x10 manzildagi bayt 00 (oʻchiq).",
+      "difficulty": "hard",
+      "section": "02 · Kodlash: ikkilik va hex",
+      "flags": [
+        {
+          "flag": "CN{crypto_hex_patch}",
+          "points": 150,
+          "description": "config.bin da sozlama bayti bor: 0x10 manzildagi bayt 00 (oʻchiq).",
+          "hints": [
+            "xxd config.bin > c.hex; nano c.hex; xxd -r c.hex > config.bin",
+            "printf '\\\\x01' | dd of=config.bin bs=1 seek=16 conv=notrunc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-iconv",
+      "display_name": "07 · Kodirovkani oʻzgartirish",
+      "description": "note.txt ni cat qilsangiz, harflar orasida gʻalati boʻshliqlar",
+      "difficulty": "medium",
+      "section": "03 · Kodlash: Unicode va Base64",
+      "flags": [
+        {
+          "flag": "CN{crypto_iconv}",
+          "points": 100,
+          "description": "note.txt ni cat qilsangiz, harflar orasida gʻalati boʻshliqlar",
+          "hints": [
+            "file note.txt",
+            "iconv -f UTF-16 -t UTF-8 note.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-base64",
+      "display_name": "08 · Base64",
+      "description": "Kimdir parolni \"shifrlab\" qoʻydi: secret.txt. Aslida bu Base64,",
+      "difficulty": "easy",
+      "section": "03 · Kodlash: Unicode va Base64",
+      "flags": [
+        {
+          "flag": "CN{crypto_base64}",
+          "points": 50,
+          "description": "Kimdir parolni \"shifrlab\" qoʻydi: secret.txt. Aslida bu Base64,",
+          "hints": [
+            "base64 -d secret.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-base64-layers",
+      "display_name": "09 · Qatlamma-qatlam",
+      "description": "onion.txt bir necha marta ketma-ket kodlangan: Base64, hex va yana",
+      "difficulty": "medium",
+      "section": "03 · Kodlash: Unicode va Base64",
+      "flags": [
+        {
+          "flag": "CN{crypto_base64_layers}",
+          "points": 100,
+          "description": "onion.txt bir necha marta ketma-ket kodlangan: Base64, hex va yana",
+          "hints": [
+            "base64 -d | xxd -r -p | base64 -d ...",
+            "Har qadamda natijaga qarang: qaysi belgilar bor?"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-base64-encode",
+      "display_name": "10 · Base64 ga kodlash",
+      "description": "API Basic autentifikatsiya sarlavhasi uchun \"radar:Tashkent2026\"",
+      "difficulty": "easy",
+      "section": "03 · Kodlash: Unicode va Base64",
+      "flags": [
+        {
+          "flag": "CN{crypto_base64_encode}",
+          "points": 50,
+          "description": "API Basic autentifikatsiya sarlavhasi uchun \"radar:Tashkent2026\"",
+          "hints": [
+            "echo -n 'radar:Tashkent2026' | base64 > auth.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-sha256",
+      "display_name": "11 · SHA-256 xeshi",
+      "description": "release.tar.gz ning SHA-256 xeshini hisoblang va faqat xeshning",
+      "difficulty": "easy",
+      "section": "04 · Xeshlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_sha256}",
+          "points": 50,
+          "description": "release.tar.gz ning SHA-256 xeshini hisoblang va faqat xeshning",
+          "hints": [
+            "sha256sum release.tar.gz",
+            "| cut -d' ' -f1 > hash.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-checksum-verify",
+      "display_name": "12 · Buzilgan yuklama",
+      "description": "downloads/ da 6 ta fayl va SHA256SUMS fayli bor. Fayllardan biri",
+      "difficulty": "medium",
+      "section": "04 · Xeshlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_checksum_verify}",
+          "points": 100,
+          "description": "downloads/ da 6 ta fayl va SHA256SUMS fayli bor. Fayllardan biri",
+          "hints": [
+            "cd downloads && sha256sum -c SHA256SUMS"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-avalanche",
+      "display_name": "13 · Bitta belgi farqi",
+      "description": "Ikki hujjat bor: contract-A.txt va contract-B.txt. Ular koʻzga bir xil",
+      "difficulty": "medium",
+      "section": "04 · Xeshlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_avalanche}",
+          "points": 100,
+          "description": "Ikki hujjat bor: contract-A.txt va contract-B.txt. Ular koʻzga bir xil",
+          "hints": [
+            "md5sum contract-*.txt",
+            "cat ORIGINAL.md5"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-hash-quiz",
+      "display_name": "14 · Xesh algoritmlari",
+      "description": "Xesh uzunliklari va xususiyatlari. Kerak boʻlsa, sinab koʻring:",
+      "difficulty": "medium",
+      "section": "04 · Xeshlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_hash_quiz}",
+          "points": 100,
+          "description": "Xesh uzunliklari va xususiyatlari. Kerak boʻlsa, sinab koʻring:"
+        }
+      ]
+    },
+    {
+      "name": "15-hash-format",
+      "display_name": "15 · Parol xeshi formati",
+      "description": "Tizimlar parolni oʻzi emas, uning xeshini saqlaydi. /etc/shadow dagi",
+      "difficulty": "medium",
+      "section": "05 · Parollarni saqlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_hash_format}",
+          "points": 100,
+          "description": "Tizimlar parolni oʻzi emas, uning xeshini saqlaydi. /etc/shadow dagi"
+        }
+      ]
+    },
+    {
+      "name": "16-salt",
+      "display_name": "16 · Salt nima uchun kerak?",
+      "description": "users.db da 10 ta foydalanuvchining parol xeshlari bor. Bu tizim",
+      "difficulty": "medium",
+      "section": "05 · Parollarni saqlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_salt}",
+          "points": 100,
+          "description": "users.db da 10 ta foydalanuvchining parol xeshlari bor. Bu tizim",
+          "hints": [
+            "cut -d: -f2 users.db | sort | uniq -c | sort -nr"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-password-quiz",
+      "display_name": "17 · Parol xavfsizligi",
+      "description": "Parollarni saqlash va mustahkamligi haqida.",
+      "difficulty": "easy",
+      "section": "05 · Parollarni saqlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_password_quiz}",
+          "points": 50,
+          "description": "Parollarni saqlash va mustahkamligi haqida."
+        }
+      ]
+    },
+    {
+      "name": "18-caesar",
+      "display_name": "18 · Sezar shifri",
+      "description": "caesar.txt Sezar shifri bilan shifrlangan: har bir harf alifboda bir",
+      "difficulty": "medium",
+      "section": "06 · Simmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_caesar}",
+          "points": 100,
+          "description": "caesar.txt Sezar shifri bilan shifrlangan: har bir harf alifboda bir",
+          "hints": [
+            "for n in $(seq 1 25); do ...; done",
+            "tr 'A-Za-z' 'T-ZA-St-za-s' (7 ga orqaga)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "19-xor",
+      "display_name": "19 · XOR shifri",
+      "description": "secret.xor bitta baytli kalit bilan XOR qilingan. XOR ning xususiyati:",
+      "difficulty": "hard",
+      "section": "06 · Simmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_xor}",
+          "points": 150,
+          "description": "secret.xor bitta baytli kalit bilan XOR qilingan. XOR ning xususiyati:",
+          "hints": [
+            "python3 -c \"d=open('secret.xor','rb').read(); [print(k, bytes(b^k for b in d)) for k in range(256)]\" | grep Kalit"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20-aes-decrypt",
+      "display_name": "20 · AES bilan ochish",
+      "description": "vault.enc AES-256-CBC bilan shifrlangan. Kalit paroldan PBKDF2 orqali",
+      "difficulty": "medium",
+      "section": "06 · Simmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_aes_decrypt}",
+          "points": 100,
+          "description": "vault.enc AES-256-CBC bilan shifrlangan. Kalit paroldan PBKDF2 orqali",
+          "hints": [
+            "openssl enc -d -aes-256-cbc -pbkdf2 -in vault.enc -pass file:passphrase.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "21-aes-encrypt",
+      "display_name": "21 · AES bilan shifrlash",
+      "description": "report.txt ni AES-256-CBC bilan shifrlang (PBKDF2 bilan), parol",
+      "difficulty": "medium",
+      "section": "06 · Simmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_aes_encrypt}",
+          "points": 100,
+          "description": "report.txt ni AES-256-CBC bilan shifrlang (PBKDF2 bilan), parol",
+          "hints": [
+            "openssl enc -aes-256-cbc -pbkdf2 -salt -in report.txt -out report.enc -pass pass:Conos2026"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "22-rsa-decrypt",
+      "display_name": "22 · Yopiq kalit bilan ochish",
+      "description": "Kimdir sizning ochiq kalitingiz (public.pem) bilan xabar shifrlab",
+      "difficulty": "medium",
+      "section": "07 · Asimmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_rsa_decrypt}",
+          "points": 100,
+          "description": "Kimdir sizning ochiq kalitingiz (public.pem) bilan xabar shifrlab",
+          "hints": [
+            "openssl pkeyutl -decrypt -inkey private.pem -in message.enc"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "23-signature",
+      "display_name": "23 · Imzoni tekshirish",
+      "description": "Radar kompaniyasi yangilanish skriptlarini oʻz yopiq kaliti bilan",
+      "difficulty": "hard",
+      "section": "07 · Asimmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_signature}",
+          "points": 150,
+          "description": "Radar kompaniyasi yangilanish skriptlarini oʻz yopiq kaliti bilan",
+          "hints": [
+            "openssl dgst -sha256 -verify vendor.pub -signature update-1.sh.sig update-1.sh"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "24-ssh-keygen",
+      "display_name": "24 · SSH kalit juftligi",
+      "description": "Parol oʻrniga kalit bilan kirish uchun kalit juftligi kerak.",
+      "difficulty": "medium",
+      "section": "07 · Asimmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_ssh_keygen}",
+          "points": 100,
+          "description": "Parol oʻrniga kalit bilan kirish uchun kalit juftligi kerak.",
+          "hints": [
+            "ssh-keygen -t ed25519 -f mykey -C user@conos -N ''"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "25-certificate",
+      "display_name": "25 · Sertifikatni oʻqish",
+      "description": "server.crt radar.uz saytining X.509 sertifikati. HTTPS da brauzer aynan",
+      "difficulty": "medium",
+      "section": "07 · Asimmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_certificate}",
+          "points": 100,
+          "description": "server.crt radar.uz saytining X.509 sertifikati. HTTPS da brauzer aynan",
+          "hints": [
+            "openssl x509 -in server.crt -noout -issuer -subject -dates"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "26-asym-quiz",
+      "display_name": "26 · Asimmetrik kriptografiya testi",
+      "description": "Ochiq va yopiq kalitlar, imzolar va TLS haqida. Javoblar: \"ochiq\" yoki",
+      "difficulty": "medium",
+      "section": "07 · Asimmetrik shifrlash",
+      "flags": [
+        {
+          "flag": "CN{crypto_asym_quiz}",
+          "points": 100,
+          "description": "Ochiq va yopiq kalitlar, imzolar va TLS haqida. Javoblar: \"ochiq\" yoki"
+        }
+      ]
+    }
+  ]
+}

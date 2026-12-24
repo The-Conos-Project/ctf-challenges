@@ -1,0 +1,6 @@
+11 · SHA-256 xeshi
+
+release.tar.gz ning SHA-256 xeshini hisoblang va faqat xeshning
+oʻzini (64 ta hex belgi) hash.txt ga yozing.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

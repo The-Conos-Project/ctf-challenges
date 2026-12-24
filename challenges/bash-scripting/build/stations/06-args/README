@@ -1,0 +1,14 @@
+06 · Argumentlar
+
+args.sh yozing. U argumentlar soni, birinchi va oxirgi argumentni
+chiqarsin:
+
+  ./args.sh olma nok gilos
+  soni: 3
+  birinchi: olma
+  oxirgi: gilos
+
+Argument berilmasa, faqat "argument yoʻq" deb chiqarsin va 1 kodi
+bilan tugasin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

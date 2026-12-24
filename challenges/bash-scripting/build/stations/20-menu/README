@@ -1,0 +1,14 @@
+20 · case, break, continue
+
+total.sh yozing. U stdin dan buyruqlarni qatorma-qator oʻqisin:
+  add N    jami ga N ni qoʻshadi
+  skip     hech narsa qilmaydi (continue)
+  stop     oʻqishni toʻxtatadi (break)
+  boshqa   "nomaʼlum: <qator>" chiqaradi
+Oxirida (stop yoki kirish tugaganda) chiqarsin:  jami: T
+
+  printf 'add 5\nfoo\nadd 7\nstop\nadd 100\n' | ./total.sh
+  nomaʼlum: foo
+  jami: 12
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

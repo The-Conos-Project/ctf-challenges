@@ -1,0 +1,9 @@
+15 · Parol xeshi formati
+
+Tizimlar parolni oʻzi emas, uning xeshini saqlaydi. /etc/shadow dagi
+format:  $id$salt$xesh
+
+Quyidagi yozuvga qarab javob bering:
+  $6$Zq8xT2pL$k3J...(xesh)...
+
+Savollarga javob bering:  ./ask

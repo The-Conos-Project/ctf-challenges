@@ -1,0 +1,9 @@
+07 · Kodirovkani oʻzgartirish
+
+note.txt ni cat qilsangiz, harflar orasida gʻalati boʻshliqlar
+chiqadi: fayl UTF-16 da saqlangan (Windows shunday qilishni yaxshi
+koʻradi). file buyrugʻi buni aytadi.
+
+iconv bilan UTF-8 ga oʻtkazing va oʻqing.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

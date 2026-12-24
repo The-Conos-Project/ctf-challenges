@@ -1,0 +1,8 @@
+21 · AES bilan shifrlash
+
+report.txt ni AES-256-CBC bilan shifrlang (PBKDF2 bilan), parol
+"Conos2026". Natijani report.enc ga yozing. Asl fayl qolsin.
+
+Tekshiruv faylni shu parol bilan ochib, asl nusxa bilan solishtiradi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

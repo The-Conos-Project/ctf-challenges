@@ -1,0 +1,14 @@
+10 · Zaxira skripti
+
+backup.sh PAPKA yozing. U papkaning siqilgan arxivini joriy papkadagi
+backups/ ichiga yaratsin:
+
+  backups/<papka_nomi>_YYYYMMDD_HHMMSS.tar.gz
+
+Talablar:
+- backups/ yoʻq boʻlsa, yaratsin
+- arxivda toʻliq yoʻl emas, papka nomidan boshlanadigan yoʻl boʻlsin
+  (tar -C <ota papka> <nom>)
+- argument papka boʻlmasa: "Xato: papka topilmadi" chiqarib, kod 1
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

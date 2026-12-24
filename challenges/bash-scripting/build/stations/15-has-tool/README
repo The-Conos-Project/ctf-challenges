@@ -1,0 +1,6 @@
+15 · Buyruq bormi?
+
+has.sh BUYRUQ yozing. Buyruq tizimda boʻlsa "bor", boʻlmasa "yoʻq"
+chiqarsin. if ishlatmang: bitta qator && va || bilan.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

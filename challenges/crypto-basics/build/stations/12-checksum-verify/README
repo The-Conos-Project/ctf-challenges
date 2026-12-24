@@ -1,0 +1,8 @@
+12 · Buzilgan yuklama
+
+downloads/ da 6 ta fayl va SHA256SUMS fayli bor. Fayllardan biri
+yuklab olishda buzilgan (yoki almashtirilgan): uning xeshi mos kelmaydi.
+
+Kalit soʻz: oʻsha faylning nomi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

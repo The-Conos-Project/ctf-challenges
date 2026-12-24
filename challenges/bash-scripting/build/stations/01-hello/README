@@ -1,0 +1,9 @@
+01 · Birinchi skript
+
+Shu papkada hello.sh yarating:
+  birinchi qatori shebang:  #!/bin/bash
+  ishga tushganda aynan shuni chiqarsin:  Salom, Conos!
+
+Uni bajariladigan qiling, shunda ./hello.sh deb ishga tushadi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

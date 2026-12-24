@@ -1,0 +1,10 @@
+13 · Baho (elif)
+
+grade.sh BALL yozing:
+  90-100  A
+  80-89   B
+  70-79   C
+  0-69    F
+0 dan kichik yoki 100 dan katta boʻlsa: "xato" chiqarib, kod 1.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

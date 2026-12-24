@@ -1,0 +1,9 @@
+09 · Foydalanuvchidan soʻrash
+
+greet.sh yozing. U read bilan ism oʻqisin va chiqarsin:
+
+  Salom, Dilnoza!
+
+Taklif matni (prompt) kerak emas: faqat bitta qator chiqsin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

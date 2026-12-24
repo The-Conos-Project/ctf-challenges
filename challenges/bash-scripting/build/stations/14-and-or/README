@@ -1,0 +1,9 @@
+14 · && va ||
+
+first-line.sh FAYL yozing:
+  fayl mavjud VA oʻqish mumkin boʻlsa: uning birinchi qatorini chiqarsin
+  aks holda: "oʻqib boʻlmaydi" chiqarib, kod 1
+
+Testlarni && bilan birlashtiring.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

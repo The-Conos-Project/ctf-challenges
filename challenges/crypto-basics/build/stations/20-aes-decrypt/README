@@ -1,0 +1,9 @@
+20 · AES bilan ochish
+
+vault.enc AES-256-CBC bilan shifrlangan. Kalit paroldan PBKDF2 orqali
+hosil qilingan. Parol: passphrase.txt da (haqiqiy hayotda u alohida
+uzatiladi).
+
+openssl enc bilan oching.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

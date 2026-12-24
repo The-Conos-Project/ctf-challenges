@@ -1,0 +1,8 @@
+10 · Base64 ga kodlash
+
+API Basic autentifikatsiya sarlavhasi uchun "radar:Tashkent2026"
+satrini Base64 ga kodlang va natijani auth.txt ga yozing.
+
+Diqqat: echo oxiriga yangi qator qoʻshadi, u ham kodlanib ketadi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

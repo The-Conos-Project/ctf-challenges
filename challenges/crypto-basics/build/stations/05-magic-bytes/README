@@ -1,0 +1,9 @@
+05 · Fayl imzosi
+
+mystery.dat ning kengaytmasi yolgʻon. Fayl turini birinchi baytlari
+(magic bytes) aytib beradi.
+
+xxd bilan fayl boshini koʻring. Kalit soʻz: haqiqiy fayl turi, kichik
+harflarda, 3 harf (masalan: pdf, zip, jpg).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

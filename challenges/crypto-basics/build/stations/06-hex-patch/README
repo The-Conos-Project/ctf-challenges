@@ -1,0 +1,9 @@
+06 · Baytni tuzatish
+
+config.bin da sozlama bayti bor: 0x10 manzildagi bayt 00 (oʻchiq).
+Uni 01 (yoqilgan) ga oʻzgartiring. Fayl hajmi va boshqa baytlar
+oʻzgarmasin.
+
+Yoʻl: xxd bilan hex ga aylantiring, tahrirlang, xxd -r bilan qaytaring.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

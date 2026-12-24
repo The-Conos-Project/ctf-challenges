@@ -1,0 +1,11 @@
+21 · Funksiyalar
+
+num.sh SON yozing. Unda ikkita funksiya boʻlsin:
+  square   argumentning kvadratini echo qiladi
+  parity   "juft" yoki "toq" echo qiladi
+Natijalarni $(...) bilan olib, chiqarsin:
+
+  ./num.sh 7
+  7 ning kvadrati 49, toq
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

@@ -1,0 +1,436 @@
+{
+  "name": "bash-scripting",
+  "display_name": "Bash skriptlash asoslari",
+  "description": "\n        Bu toʻplamda siz skript yozasiz, ./verify esa uni turli kirishlar\n        bilan ishga tushirib tekshiradi va xato boʻlsa kutilgan hamda olingan\n        natijani koʻrsatadi. Oddiy salomlashishdan boshlab argumentlar,\n        shartlar, sikllar, funksiyalar, zaxira skripti, parol generatori va\n        disk nazoratchisigacha.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "scripting",
+  "tags": [
+    "bash",
+    "scripting",
+    "automation"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-hello",
+      "display_name": "01 · Birinchi skript",
+      "description": "Shu papkada hello.sh yarating:",
+      "difficulty": "easy",
+      "section": "01 · Bash skripti",
+      "flags": [
+        {
+          "flag": "CN{bash_hello}",
+          "points": 50,
+          "description": "Shu papkada hello.sh yarating:",
+          "hints": [
+            "nano hello.sh",
+            "chmod +x hello.sh",
+            "./hello.sh"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02-run-quiz",
+      "display_name": "02 · Skriptni ishga tushirish",
+      "description": "Skriptlarni ishga tushirish usullari haqida.",
+      "difficulty": "easy",
+      "section": "01 · Bash skripti",
+      "flags": [
+        {
+          "flag": "CN{bash_run_quiz}",
+          "points": 50,
+          "description": "Skriptlarni ishga tushirish usullari haqida."
+        }
+      ]
+    },
+    {
+      "name": "03-quotes-quiz",
+      "display_name": "03 · Qoʻshtirnoqlar",
+      "description": "Avval  name=Ali  deb oʻzgaruvchi yaratilgan. Har bir buyruq nima",
+      "difficulty": "medium",
+      "section": "02 · Oʻzgaruvchilar",
+      "flags": [
+        {
+          "flag": "CN{bash_quotes_quiz}",
+          "points": 100,
+          "description": "Avval  name=Ali  deb oʻzgaruvchi yaratilgan. Har bir buyruq nima"
+        }
+      ]
+    },
+    {
+      "name": "04-subst",
+      "display_name": "04 · Buyruq almashtirish",
+      "description": "count.sh yozing: u /etc/radar-files papkasidagi fayllar sonini $( )",
+      "difficulty": "easy",
+      "section": "02 · Oʻzgaruvchilar",
+      "flags": [
+        {
+          "flag": "CN{bash_subst}",
+          "points": 50,
+          "description": "count.sh yozing: u /etc/radar-files papkasidagi fayllar sonini $( )",
+          "hints": [
+            "n=$(ls /etc/radar-files | wc -l)",
+            "echo \"Fayllar soni: $n\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-calc",
+      "display_name": "05 · Kalkulyator",
+      "description": "calc.sh A B yozing. U ikki butun son oladi va 4 qator chiqaradi:",
+      "difficulty": "medium",
+      "section": "02 · Oʻzgaruvchilar",
+      "flags": [
+        {
+          "flag": "CN{bash_calc}",
+          "points": 100,
+          "description": "calc.sh A B yozing. U ikki butun son oladi va 4 qator chiqaradi:",
+          "hints": [
+            "echo \"yigʻindi: $(( $1 + $2 ))\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-args",
+      "display_name": "06 · Argumentlar",
+      "description": "args.sh yozing. U argumentlar soni, birinchi va oxirgi argumentni",
+      "difficulty": "easy",
+      "section": "03 · Argumentlar va chiqish holati",
+      "flags": [
+        {
+          "flag": "CN{bash_args}",
+          "points": 50,
+          "description": "args.sh yozing. U argumentlar soni, birinchi va oxirgi argumentni",
+          "hints": [
+            "$# soni, $1 birinchi, ${!#} oxirgi",
+            "[ $# -eq 0 ] && { echo 'argument yoʻq'; exit 1; }"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-exit-code",
+      "display_name": "07 · Chiqish kodi",
+      "description": "user-exists.sh NOM yozing. Hech narsa chiqarmasin, faqat chiqish kodi",
+      "difficulty": "medium",
+      "section": "03 · Argumentlar va chiqish holati",
+      "flags": [
+        {
+          "flag": "CN{bash_exit_code}",
+          "points": 100,
+          "description": "user-exists.sh NOM yozing. Hech narsa chiqarmasin, faqat chiqish kodi",
+          "hints": [
+            "id \"$1\" &>/dev/null",
+            "if ...; then exit 0; else exit 1; fi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-special-vars",
+      "display_name": "08 · Maxsus oʻzgaruvchilar",
+      "description": "Bash ning maxsus oʻzgaruvchilari.",
+      "difficulty": "easy",
+      "section": "03 · Argumentlar va chiqish holati",
+      "flags": [
+        {
+          "flag": "CN{bash_special_vars}",
+          "points": 50,
+          "description": "Bash ning maxsus oʻzgaruvchilari."
+        }
+      ]
+    },
+    {
+      "name": "09-read",
+      "display_name": "09 · Foydalanuvchidan soʻrash",
+      "description": "greet.sh yozing. U read bilan ism oʻqisin va chiqarsin:",
+      "difficulty": "easy",
+      "section": "04 · Kirish va chiqish",
+      "flags": [
+        {
+          "flag": "CN{bash_read}",
+          "points": 50,
+          "description": "greet.sh yozing. U read bilan ism oʻqisin va chiqarsin:",
+          "hints": [
+            "read name",
+            "echo \"Salom, $name!\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-backup",
+      "display_name": "10 · Zaxira skripti",
+      "description": "backup.sh PAPKA yozing. U papkaning siqilgan arxivini joriy papkadagi",
+      "difficulty": "hard",
+      "section": "04 · Kirish va chiqish",
+      "flags": [
+        {
+          "flag": "CN{bash_backup}",
+          "points": 150,
+          "description": "backup.sh PAPKA yozing. U papkaning siqilgan arxivini joriy papkadagi",
+          "hints": [
+            "ts=$(date +%Y%m%d_%H%M%S)",
+            "tar -czf \"backups/$(basename \"$1\")_$ts.tar.gz\" -C \"$(dirname \"$1\")\" \"$(basename \"$1\")\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-what-is",
+      "display_name": "11 · Fayl yoki papka?",
+      "description": "what.sh YOʻL yozing. U chiqarsin:",
+      "difficulty": "easy",
+      "section": "05 · Shartlar",
+      "flags": [
+        {
+          "flag": "CN{bash_what_is}",
+          "points": 50,
+          "description": "what.sh YOʻL yozing. U chiqarsin:",
+          "hints": [
+            "if [ -f \"$1\" ]; then ... elif [ -d \"$1\" ]; then ... else ... fi"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-sign",
+      "display_name": "12 · Musbat, manfiy, nol",
+      "description": "sign.sh SON yozing. Birinchi qatorda: musbat, manfiy yoki nol.",
+      "difficulty": "easy",
+      "section": "05 · Shartlar",
+      "flags": [
+        {
+          "flag": "CN{bash_sign}",
+          "points": 50,
+          "description": "sign.sh SON yozing. Birinchi qatorda: musbat, manfiy yoki nol.",
+          "hints": [
+            "[ \"$1\" -gt 0 ]",
+            "$(( $1 % 2 ))"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-grade",
+      "display_name": "13 · Baho (elif)",
+      "description": "grade.sh BALL yozing:",
+      "difficulty": "medium",
+      "section": "05 · Shartlar",
+      "flags": [
+        {
+          "flag": "CN{bash_grade}",
+          "points": 100,
+          "description": "grade.sh BALL yozing:",
+          "hints": [
+            "if ...; elif ...; elif ...; else ...; fi",
+            "Avval chegaradan tashqarini tekshiring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-and-or",
+      "display_name": "14 · && va ||",
+      "description": "first-line.sh FAYL yozing:",
+      "difficulty": "medium",
+      "section": "06 · Mantiqiy amallar",
+      "flags": [
+        {
+          "flag": "CN{bash_and_or}",
+          "points": 100,
+          "description": "first-line.sh FAYL yozing:",
+          "hints": [
+            "[ -f \"$1\" ] && [ -r \"$1\" ]",
+            "head -n1 \"$1\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15-has-tool",
+      "display_name": "15 · Buyruq bormi?",
+      "description": "has.sh BUYRUQ yozing. Buyruq tizimda boʻlsa \"bor\", boʻlmasa \"yoʻq\"",
+      "difficulty": "easy",
+      "section": "06 · Mantiqiy amallar",
+      "flags": [
+        {
+          "flag": "CN{bash_has_tool}",
+          "points": 50,
+          "description": "has.sh BUYRUQ yozing. Buyruq tizimda boʻlsa \"bor\", boʻlmasa \"yoʻq\"",
+          "hints": [
+            "command -v \"$1\" &>/dev/null && echo bor || echo yoʻq"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16-bool-quiz",
+      "display_name": "16 · Mantiqiy amallar testi",
+      "description": "Har bir buyruq nima chiqaradi? (Sinab koʻring.)",
+      "difficulty": "medium",
+      "section": "06 · Mantiqiy amallar",
+      "flags": [
+        {
+          "flag": "CN{bash_bool_quiz}",
+          "points": 100,
+          "description": "Har bir buyruq nima chiqaradi? (Sinab koʻring.)"
+        }
+      ]
+    },
+    {
+      "name": "17-for-files",
+      "display_name": "17 · for: fayllar boʻylab",
+      "description": "lines.sh PAPKA yozing. U papkadagi har bir .txt fayl uchun nomini va",
+      "difficulty": "medium",
+      "section": "07 · Sikllar",
+      "flags": [
+        {
+          "flag": "CN{bash_for_files}",
+          "points": 100,
+          "description": "lines.sh PAPKA yozing. U papkadagi har bir .txt fayl uchun nomini va",
+          "hints": [
+            "for f in \"$1\"/*.txt; do ...; done",
+            "echo \"$(basename \"$f\"): $(wc -l < \"$f\")\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18-while-read",
+      "display_name": "18 · while read: fayl qatorlari",
+      "description": "bash-users.sh FAYL yozing. FAYL /etc/passwd formatida. Qobigʻi",
+      "difficulty": "medium",
+      "section": "07 · Sikllar",
+      "flags": [
+        {
+          "flag": "CN{bash_while_read}",
+          "points": 100,
+          "description": "bash-users.sh FAYL yozing. FAYL /etc/passwd formatida. Qobigʻi",
+          "hints": [
+            "while IFS=: read -r name _ _ _ _ _ shell; do ...; done < \"$1\""
+          ]
+        }
+      ]
+    },
+    {
+      "name": "19-range",
+      "display_name": "19 · Sonlar oraligʻi",
+      "description": "range.sh BOSH OXIR [QADAM] yozing. BOSH dan OXIR gacha (ikkalasi ham",
+      "difficulty": "medium",
+      "section": "07 · Sikllar",
+      "flags": [
+        {
+          "flag": "CN{bash_range}",
+          "points": 100,
+          "description": "range.sh BOSH OXIR [QADAM] yozing. BOSH dan OXIR gacha (ikkalasi ham",
+          "hints": [
+            "step=${3:-1}",
+            "for ((i=$1; i<=$2; i+=step)); do ...; done"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20-menu",
+      "display_name": "20 · case, break, continue",
+      "description": "total.sh yozing. U stdin dan buyruqlarni qatorma-qator oʻqisin:",
+      "difficulty": "hard",
+      "section": "07 · Sikllar",
+      "flags": [
+        {
+          "flag": "CN{bash_menu}",
+          "points": 150,
+          "description": "total.sh yozing. U stdin dan buyruqlarni qatorma-qator oʻqisin:",
+          "hints": [
+            "while read -r cmd arg; do case \"$cmd\" in add) ... ;; skip) continue ;; stop) break ;; *) ... ;; esac; done"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "21-functions",
+      "display_name": "21 · Funksiyalar",
+      "description": "num.sh SON yozing. Unda ikkita funksiya boʻlsin:",
+      "difficulty": "medium",
+      "section": "08 · Funksiyalar va yakuniy loyihalar",
+      "flags": [
+        {
+          "flag": "CN{bash_functions}",
+          "points": 100,
+          "description": "num.sh SON yozing. Unda ikkita funksiya boʻlsin:",
+          "hints": [
+            "square() { echo $(( $1 * $1 )); }",
+            "sq=$(square \"$1\")"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "22-dispatcher",
+      "display_name": "22 · Kichik CLI: notes.sh",
+      "description": "notes.sh yozing. U joriy papkadagi notes.txt bilan ishlaydi:",
+      "difficulty": "hard",
+      "section": "08 · Funksiyalar va yakuniy loyihalar",
+      "flags": [
+        {
+          "flag": "CN{bash_dispatcher}",
+          "points": 150,
+          "description": "notes.sh yozing. U joriy papkadagi notes.txt bilan ishlaydi:",
+          "hints": [
+            "case \"$1\" in add) add_note \"$2\" ;; list) ... ;; *) usage ;; esac",
+            "list uchun: nl -w1 -s'. ' yoki while read bilan hisoblagich"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "23-passgen",
+      "display_name": "23 · Parol generatori",
+      "description": "passgen.sh [UZUNLIK] yozing. U /dev/urandom dan foydalanib faqat",
+      "difficulty": "hard",
+      "section": "08 · Funksiyalar va yakuniy loyihalar",
+      "flags": [
+        {
+          "flag": "CN{bash_passgen}",
+          "points": 150,
+          "description": "passgen.sh [UZUNLIK] yozing. U /dev/urandom dan foydalanib faqat",
+          "hints": [
+            "tr -dc 'A-Za-z0-9' < /dev/urandom | head -c \"$len\"",
+            "[ \"$len\" -lt 8 ]"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "24-disk-guard",
+      "display_name": "24 · Papka hajmi nazoratchisi",
+      "description": "guard.sh PAPKA LIMIT yozing. LIMIT baytlarda. Papkaning umumiy hajmini",
+      "difficulty": "hard",
+      "section": "08 · Funksiyalar va yakuniy loyihalar",
+      "flags": [
+        {
+          "flag": "CN{bash_disk_guard}",
+          "points": 150,
+          "description": "guard.sh PAPKA LIMIT yozing. LIMIT baytlarda. Papkaning umumiy hajmini",
+          "hints": [
+            "size=$(du -sb \"$1\" | awk '{print $1}')",
+            "[ \"$size\" -gt \"$2\" ]"
+          ]
+        }
+      ]
+    }
+  ]
+}

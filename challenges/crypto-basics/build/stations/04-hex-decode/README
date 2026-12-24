@@ -1,0 +1,6 @@
+04 · Hex ni matnga
+
+dump.hex da matn oddiy hex koʻrinishida yozilgan. xxd uni orqaga
+aylantira oladi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

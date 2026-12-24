@@ -1,0 +1,10 @@
+07 · Chiqish kodi
+
+user-exists.sh NOM yozing. Hech narsa chiqarmasin, faqat chiqish kodi
+bilan javob bersin:
+  foydalanuvchi mavjud boʻlsa 0
+  mavjud boʻlmasa 1
+
+Tekshirish:  ./user-exists.sh root; echo $?
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

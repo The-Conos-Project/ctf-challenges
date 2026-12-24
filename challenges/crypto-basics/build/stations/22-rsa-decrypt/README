@@ -1,0 +1,6 @@
+22 · Yopiq kalit bilan ochish
+
+Kimdir sizning ochiq kalitingiz (public.pem) bilan xabar shifrlab
+yubordi: message.enc. Uni faqat yopiq kalit (private.pem) ochadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

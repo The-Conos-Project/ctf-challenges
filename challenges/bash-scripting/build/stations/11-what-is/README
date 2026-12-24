@@ -1,0 +1,8 @@
+11 · Fayl yoki papka?
+
+what.sh YOʻL yozing. U chiqarsin:
+  oddiy fayl boʻlsa:  fayl
+  papka boʻlsa:       papka
+  mavjud boʻlmasa:    yoʻq
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

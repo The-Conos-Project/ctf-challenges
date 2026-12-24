@@ -1,0 +1,9 @@
+19 · XOR shifri
+
+secret.xor bitta baytli kalit bilan XOR qilingan. XOR ning xususiyati:
+(A xor K) xor K = A. Shuning uchun xuddi shu kalit bilan yana XOR
+qilish matnni qaytaradi.
+
+Kalit 1 dan 255 gacha. Ochiq matn "Kalit" soʻzi bilan boshlanadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

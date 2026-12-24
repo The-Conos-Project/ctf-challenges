@@ -1,0 +1,11 @@
+04 · Buyruq almashtirish
+
+count.sh yozing: u /etc/radar-files papkasidagi fayllar sonini $( )
+bilan oʻzgaruvchiga oladi va aynan shu koʻrinishda chiqaradi:
+
+  Fayllar soni: 7
+
+(Son haqiqiy holatga qarab chiqishi kerak, qoʻlda yozmang: tekshiruv
+papkaga fayl qoʻshib koʻradi.)
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify
