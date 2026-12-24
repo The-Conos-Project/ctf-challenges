@@ -1,0 +1,9 @@
+15 · Kelayotgan ulanishni kutish
+
+Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada
+127.0.0.1:4444 ga ulanib, xabar qoldirmoqchi boʻladi. Hozir u yerda
+hech kim tinglamayapti.
+
+nc bilan 4444-portda tinglang va kelgan xabarni oʻqing.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,6 @@
+13 · Boshqa nom bilan saqlash
+
+Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi
+yoʻq: curl -o va wget -O ikkalasi ham nom beradi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

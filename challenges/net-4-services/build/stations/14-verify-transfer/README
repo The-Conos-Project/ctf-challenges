@@ -1,0 +1,9 @@
+14 · Uzatishni tekshirish
+
+http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python
+urllib bilan). Uzatish buzilmaganini isbotlash uchun uning SHA-256 xeshini
+radar-tool.sha256 ga sha256sum formatida yozing:
+
+  <xesh>  radar-tool.txt
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

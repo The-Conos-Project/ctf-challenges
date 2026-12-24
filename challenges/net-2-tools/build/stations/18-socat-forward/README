@@ -1,0 +1,8 @@
+18 · socat: port uzatish
+
+Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP
+portga chiqaring: socat bilan 127.0.0.1:7777 ni tinglang va har bir
+ulanishni /run/lab/radar.sock ga uzating. socat fonda ishlab tursin,
+keyin ./verify ni ishga tushiring.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

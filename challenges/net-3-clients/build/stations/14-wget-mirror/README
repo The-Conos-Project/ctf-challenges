@@ -1,0 +1,9 @@
+14 · Saytni nusxalash
+
+http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga
+havolalar ketadi. wget ni rekursiv rejimda ishlatib, saytni shu papkaga
+nusxalang. Yuqori papkalarga chiqmasin (-np).
+
+Natijada shu papkada 127.0.0.1:8080/site/ ichida 3 ta .html boʻladi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

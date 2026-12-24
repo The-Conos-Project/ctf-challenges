@@ -1,0 +1,10 @@
+12 · Python veb server
+
+share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan
+veb serverini 127.0.0.1:8000 da share/ papkasidan ishga tushiring
+(fonda, & bilan), keyin ./verify ni ishga tushiring.
+
+Server ishlab turganini oʻzingiz ham tekshiring:
+  python3 -c "import urllib.request; print(urllib.request.urlopen('http://127.0.0.1:8000/hello.txt').read())"
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

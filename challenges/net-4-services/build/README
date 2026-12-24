@@ -1,0 +1,40 @@
+Fayervol, xizmatlar va fayl uzatish
+
+Fayervol qoidalarini oʻqing va yozing: labda fwsim vositasi bor, u
+iptables-save faylingizni paketlarga qoʻllab, natijani koʻrsatadi.
+systemd xizmat faylini yozing, sshd sozlamasini mustahkamlang,
+Python bilan veb server koʻtaring, curl va wget boʻlmaganda fayl
+yuklab oling, TFTP va base64 bilan fayl uzating.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01 · ACL va Netfilter
+  01-netfilter-quiz                  Netfilter asoslari
+
+02-03 · iptables qoidalari
+  02-read-rules                      Qoidalarni oʻqish
+  03-rule-order                      Qoidalar tartibi
+  04-write-rules                     Fayervol yozish
+  05-fix-order                       Buzuq tartibni tuzatish
+  06-iptables-quiz                   iptables buyruqlari
+
+04 · UFW
+  07-ufw-quiz                        UFW
+
+05-06 · Xizmatlar: systemd va SSH
+  08-systemd-quiz                    systemctl va target lar
+  09-unit-read                       Unit faylini oʻqish
+  10-unit-write                      Unit faylini yozish
+  11-sshd-harden                     SSH ni mustahkamlash
+
+07 · HTTP xizmati
+  12-http-server                     Python veb server
+
+18 · Fayl uzatish
+  13-no-curl                         curl va wget siz yuklab olish
+  14-verify-transfer                 Uzatishni tekshirish
+  15-tftp-get                        TFTP: yuklab olish
+  16-tftp-put                        TFTP: yuklash
+  17-base64-transfer                 Faqat matn orqali uzatish
+  18-transfer-quiz                   Fayl uzatish testi

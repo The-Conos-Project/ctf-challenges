@@ -1,0 +1,8 @@
+15 · TFTP: yuklab olish
+
+TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali
+ishlaydi. Tarmoq qurilmalari sozlamani shunday yuklaydi.
+
+127.0.0.1 dagi TFTP serverdan boot-config.txt ni yuklab oling.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

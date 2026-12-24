@@ -1,0 +1,5 @@
+11 · Basic autentifikatsiya
+
+http://127.0.0.1:8080/admin login soʻraydi (401). Hisob: ops / Ops-Pass-77
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

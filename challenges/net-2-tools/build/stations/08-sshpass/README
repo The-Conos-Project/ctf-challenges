@@ -1,0 +1,10 @@
+08 · sshpass: bitta buyruq
+
+Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga
+uzatadi (faqat oʻquv maqsadida: haqiqiy hayotda kalit ishlating).
+
+Topshiriq: sshpass va ssh bilan analyst hisobida hostname va whoami
+buyruqlarini bajaring va natijani shu papkadagi remote.txt ga yozing.
+Natijada ikki qator boʻlishi kerak: xost nomi va analyst.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

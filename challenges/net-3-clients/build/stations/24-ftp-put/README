@@ -1,0 +1,7 @@
+24 · FTP: fayl yuklash
+
+Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga
+yuklang (put). Matnli fayl, lekin baribir ikkilik (binary) rejimda
+yuborish xavfsizroq.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

@@ -1,0 +1,459 @@
+{
+  "name": "net-3-clients",
+  "display_name": "Tarmoq mijozlari: HTTP, DNS, FTP",
+  "description": "\n        Labda haqiqiy veb server, DNS server va FTP server ishlab turadi.\n        curl bilan sarlavha, User-Agent, POST, cookie va yoʻnaltirishlarni\n        boshqaring, wget bilan fayl va sayt yuklab oling. dig bilan A, TXT,\n        MX, CNAME va PTR yozuvlarini soʻrang. FTP ga anonim va parol bilan\n        kiring, fayl yuklab oling va yuklang.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "networking",
+  "tags": [
+    "networking",
+    "http",
+    "curl",
+    "wget",
+    "dns",
+    "dig",
+    "ftp"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-curl-get",
+      "display_name": "01 · curl bilan sahifa olish",
+      "description": "Labda veb server ishlayapti: http://127.0.0.1:8080",
+      "difficulty": "easy",
+      "section": "08.1 · curl asoslari",
+      "flags": [
+        {
+          "flag": "CN{net3_curl_get}",
+          "points": 50,
+          "description": "Labda veb server ishlayapti: http://127.0.0.1:8080",
+          "hints": [
+            "curl http://127.0.0.1:8080/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "02-robots",
+      "display_name": "02 · robots.txt",
+      "description": "robots.txt qidiruv botlariga qaysi sahifalarni koʻrsatmaslikni aytadi.",
+      "difficulty": "easy",
+      "section": "08.1 · curl asoslari",
+      "flags": [
+        {
+          "flag": "CN{net3_robots}",
+          "points": 50,
+          "description": "robots.txt qidiruv botlariga qaysi sahifalarni koʻrsatmaslikni aytadi.",
+          "hints": [
+            "curl http://127.0.0.1:8080/robots.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-response-headers",
+      "display_name": "03 · Javob sarlavhalari",
+      "description": "http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob",
+      "difficulty": "easy",
+      "section": "08.1 · curl asoslari",
+      "flags": [
+        {
+          "flag": "CN{net3_response_headers}",
+          "points": 50,
+          "description": "http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob",
+          "hints": [
+            "curl -i http://127.0.0.1:8080/headers",
+            "yoki curl -I (faqat sarlavhalar)"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "04-json",
+      "display_name": "04 · JSON API",
+      "description": "http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va",
+      "difficulty": "medium",
+      "section": "08.1 · curl asoslari",
+      "flags": [
+        {
+          "flag": "CN{net3_json}",
+          "points": 100,
+          "description": "http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va",
+          "hints": [
+            "curl -s http://127.0.0.1:8080/api/status | python3 -m json.tool"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-methods",
+      "display_name": "05 · HTTP metodlari",
+      "description": "http://127.0.0.1:8080/resource GET ga \"boshqa metod kerak\" deb javob beradi. HTTP da",
+      "difficulty": "medium",
+      "section": "08.1 · curl asoslari",
+      "flags": [
+        {
+          "flag": "CN{net3_methods}",
+          "points": 100,
+          "description": "http://127.0.0.1:8080/resource GET ga \"boshqa metod kerak\" deb javob beradi. HTTP da",
+          "hints": [
+            "curl -X DELETE http://127.0.0.1:8080/resource"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-custom-header",
+      "display_name": "06 · Soʻrov sarlavhasi",
+      "description": "http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token:",
+      "difficulty": "medium",
+      "section": "08.2 · Sarlavhalar, formalar, cookie",
+      "flags": [
+        {
+          "flag": "CN{net3_custom_header}",
+          "points": 100,
+          "description": "http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token:",
+          "hints": [
+            "curl -H 'X-Lab-Token: radar-123' http://127.0.0.1:8080/api/key"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-user-agent",
+      "display_name": "07 · User-Agent",
+      "description": "http://127.0.0.1:8080/bot faqat RadarBot/1.0 ga javob beradi. Server buni User-Agent",
+      "difficulty": "medium",
+      "section": "08.2 · Sarlavhalar, formalar, cookie",
+      "flags": [
+        {
+          "flag": "CN{net3_user_agent}",
+          "points": 100,
+          "description": "http://127.0.0.1:8080/bot faqat RadarBot/1.0 ga javob beradi. Server buni User-Agent",
+          "hints": [
+            "curl -A 'RadarBot/1.0' http://127.0.0.1:8080/bot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-post-form",
+      "display_name": "08 · POST bilan forma yuborish",
+      "description": "http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar:",
+      "difficulty": "medium",
+      "section": "08.2 · Sarlavhalar, formalar, cookie",
+      "flags": [
+        {
+          "flag": "CN{net3_post_form}",
+          "points": 100,
+          "description": "http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar:",
+          "hints": [
+            "curl -d 'username=student&password=lab2026' http://127.0.0.1:8080/login"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-cookies",
+      "display_name": "09 · Cookie va sessiya",
+      "description": "http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish:",
+      "difficulty": "hard",
+      "section": "08.2 · Sarlavhalar, formalar, cookie",
+      "flags": [
+        {
+          "flag": "CN{net3_cookies}",
+          "points": 150,
+          "description": "http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish:",
+          "hints": [
+            "curl -c jar.txt -d 'username=student&password=lab2026' http://127.0.0.1:8080/session-login",
+            "curl -b jar.txt http://127.0.0.1:8080/panel"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-redirects",
+      "display_name": "10 · Yoʻnaltirishlar",
+      "description": "http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi,",
+      "difficulty": "easy",
+      "section": "08.2 · Sarlavhalar, formalar, cookie",
+      "flags": [
+        {
+          "flag": "CN{net3_redirects}",
+          "points": 50,
+          "description": "http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi,",
+          "hints": [
+            "curl -L http://127.0.0.1:8080/go",
+            "curl -i bilan Location sarlavhasini koʻring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-basic-auth",
+      "display_name": "11 · Basic autentifikatsiya",
+      "description": "http://127.0.0.1:8080/admin login soʻraydi (401). Hisob: ops / Ops-Pass-77",
+      "difficulty": "easy",
+      "section": "08.2 · Sarlavhalar, formalar, cookie",
+      "flags": [
+        {
+          "flag": "CN{net3_basic_auth}",
+          "points": 50,
+          "description": "http://127.0.0.1:8080/admin login soʻraydi (401). Hisob: ops / Ops-Pass-77",
+          "hints": [
+            "curl -u ops:Ops-Pass-77 http://127.0.0.1:8080/admin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-wget-file",
+      "display_name": "12 · wget bilan yuklab olish",
+      "description": "http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling.",
+      "difficulty": "easy",
+      "section": "08.3 · wget",
+      "flags": [
+        {
+          "flag": "CN{net3_wget_file}",
+          "points": 50,
+          "description": "http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling.",
+          "hints": [
+            "wget http://127.0.0.1:8080/files/data.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-wget-output",
+      "display_name": "13 · Boshqa nom bilan saqlash",
+      "description": "Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi",
+      "difficulty": "easy",
+      "section": "08.3 · wget",
+      "flags": [
+        {
+          "flag": "CN{net3_wget_output}",
+          "points": 50,
+          "description": "Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi",
+          "hints": [
+            "curl -o servers.csv http://127.0.0.1:8080/files/data.csv",
+            "wget -O servers.csv http://127.0.0.1:8080/files/data.csv"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-wget-mirror",
+      "display_name": "14 · Saytni nusxalash",
+      "description": "http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga",
+      "difficulty": "medium",
+      "section": "08.3 · wget",
+      "flags": [
+        {
+          "flag": "CN{net3_wget_mirror}",
+          "points": 100,
+          "description": "http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga",
+          "hints": [
+            "wget -r -np http://127.0.0.1:8080/site/"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15-http-quiz",
+      "display_name": "15 · HTTP va curl testi",
+      "description": "HTTP status kodlari va curl variantlari.",
+      "difficulty": "medium",
+      "section": "08.3 · wget",
+      "flags": [
+        {
+          "flag": "CN{net3_http_quiz}",
+          "points": 100,
+          "description": "HTTP status kodlari va curl variantlari."
+        }
+      ]
+    },
+    {
+      "name": "16-dig-a",
+      "display_name": "16 · dig: A yozuvi",
+      "description": "Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi.",
+      "difficulty": "easy",
+      "section": "09 · DNS",
+      "flags": [
+        {
+          "flag": "CN{net3_dig_a}",
+          "points": 50,
+          "description": "Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi.",
+          "hints": [
+            "dig @127.0.0.1 web.radar.lab",
+            "dig @127.0.0.1 +short web.radar.lab"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-dig-txt",
+      "display_name": "17 · dig: TXT yozuvi",
+      "description": "key.radar.lab da TXT yozuv bor. TXT da istalgan matn saqlanadi (SPF,",
+      "difficulty": "easy",
+      "section": "09 · DNS",
+      "flags": [
+        {
+          "flag": "CN{net3_dig_txt}",
+          "points": 50,
+          "description": "key.radar.lab da TXT yozuv bor. TXT da istalgan matn saqlanadi (SPF,",
+          "hints": [
+            "dig @127.0.0.1 key.radar.lab TXT +short"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18-dig-mx",
+      "display_name": "18 · dig: MX yozuvi",
+      "description": "radar.lab domeniga xatlar qaysi serverga boradi? Buni MX yozuvi aytadi.",
+      "difficulty": "medium",
+      "section": "09 · DNS",
+      "flags": [
+        {
+          "flag": "CN{net3_dig_mx}",
+          "points": 100,
+          "description": "radar.lab domeniga xatlar qaysi serverga boradi? Buni MX yozuvi aytadi.",
+          "hints": [
+            "dig @127.0.0.1 radar.lab MX"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "19-dig-cname",
+      "display_name": "19 · CNAME: taxallus",
+      "description": "www.radar.lab oʻzining IP manziliga ega emas: u boshqa nomning",
+      "difficulty": "medium",
+      "section": "09 · DNS",
+      "flags": [
+        {
+          "flag": "CN{net3_dig_cname}",
+          "points": 100,
+          "description": "www.radar.lab oʻzining IP manziliga ega emas: u boshqa nomning",
+          "hints": [
+            "dig @127.0.0.1 www.radar.lab",
+            "host -t CNAME www.radar.lab 127.0.0.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "20-dig-ptr",
+      "display_name": "20 · Teskari soʻrov",
+      "description": "Jurnalda 10.50.0.99 manzili uchraydi. Bu qaysi xost? IP dan nomni",
+      "difficulty": "medium",
+      "section": "09 · DNS",
+      "flags": [
+        {
+          "flag": "CN{net3_dig_ptr}",
+          "points": 100,
+          "description": "Jurnalda 10.50.0.99 manzili uchraydi. Bu qaysi xost? IP dan nomni",
+          "hints": [
+            "dig @127.0.0.1 -x 10.50.0.99 +short",
+            "nslookup 10.50.0.99 127.0.0.1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "21-dns-quiz",
+      "display_name": "21 · DNS yozuv turlari",
+      "description": "DNS yozuvlari va vositalari.",
+      "difficulty": "medium",
+      "section": "09 · DNS",
+      "flags": [
+        {
+          "flag": "CN{net3_dns_quiz}",
+          "points": 100,
+          "description": "DNS yozuvlari va vositalari."
+        }
+      ]
+    },
+    {
+      "name": "22-ftp-anon",
+      "display_name": "22 · Anonim FTP",
+      "description": "127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat",
+      "difficulty": "medium",
+      "section": "10 · FTP",
+      "flags": [
+        {
+          "flag": "CN{net3_ftp_anon}",
+          "points": 100,
+          "description": "127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat",
+          "hints": [
+            "ftp 127.0.0.1 2121",
+            "Name: anonymous",
+            "ls, get note.txt, bye"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "23-ftp-get",
+      "display_name": "23 · FTP: hisob bilan kirish",
+      "description": "Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni",
+      "difficulty": "medium",
+      "section": "10 · FTP",
+      "flags": [
+        {
+          "flag": "CN{net3_ftp_get}",
+          "points": 100,
+          "description": "Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni",
+          "hints": [
+            "ftp -n 127.0.0.1 2121",
+            "user ftpuser ftp2026",
+            "get secret.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "24-ftp-put",
+      "display_name": "24 · FTP: fayl yuklash",
+      "description": "Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga",
+      "difficulty": "hard",
+      "section": "10 · FTP",
+      "flags": [
+        {
+          "flag": "CN{net3_ftp_put}",
+          "points": 150,
+          "description": "Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga",
+          "hints": [
+            "ftp -n 127.0.0.1 2121",
+            "user ftpuser ftp2026",
+            "binary",
+            "cd incoming",
+            "put weekly.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "25-ftp-quiz",
+      "display_name": "25 · FTP testi",
+      "description": "FTP rejimlari va buyruqlari.",
+      "difficulty": "medium",
+      "section": "10 · FTP",
+      "flags": [
+        {
+          "flag": "CN{net3_ftp_quiz}",
+          "points": 100,
+          "description": "FTP rejimlari va buyruqlari."
+        }
+      ]
+    }
+  ]
+}

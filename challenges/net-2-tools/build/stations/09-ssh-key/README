@@ -1,0 +1,10 @@
+09 · SSH kaliti bilan kirish
+
+keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul
+qiladi. Yopiq kalit shu papkada: id_keyuser
+
+Kalit bilan kirib, ~/secret.txt ni oʻqing. Agar SSH kalitni rad etsa,
+xabarni diqqat bilan oʻqing: yopiq kalit faylining ruxsatlari juda
+ochiq boʻlsa, SSH undan foydalanmaydi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

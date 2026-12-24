@@ -8,6 +8,10 @@
     "linux-2-processes",
     "linux-2-system",
     "crypto-basics",
-    "bash-scripting"
+    "bash-scripting",
+    "net-1-fundamentals",
+    "net-2-tools",
+    "net-3-clients",
+    "net-4-services"
   ]
 }

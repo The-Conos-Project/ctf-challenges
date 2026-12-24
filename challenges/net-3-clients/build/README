@@ -1,0 +1,45 @@
+Tarmoq mijozlari: HTTP, DNS, FTP
+
+Labda haqiqiy veb server, DNS server va FTP server ishlab turadi.
+curl bilan sarlavha, User-Agent, POST, cookie va yoʻnaltirishlarni
+boshqaring, wget bilan fayl va sayt yuklab oling. dig bilan A, TXT,
+MX, CNAME va PTR yozuvlarini soʻrang. FTP ga anonim va parol bilan
+kiring, fayl yuklab oling va yuklang.
+
+Boshlash:  cd ~/challenges && ls
+
+
+08.1 · curl asoslari
+  01-curl-get                        curl bilan sahifa olish
+  02-robots                          robots.txt
+  03-response-headers                Javob sarlavhalari
+  04-json                            JSON API
+  05-methods                         HTTP metodlari
+
+08.2 · Sarlavhalar, formalar, cookie
+  06-custom-header                   Soʻrov sarlavhasi
+  07-user-agent                      User-Agent
+  08-post-form                       POST bilan forma yuborish
+  09-cookies                         Cookie va sessiya
+  10-redirects                       Yoʻnaltirishlar
+  11-basic-auth                      Basic autentifikatsiya
+
+08.3 · wget
+  12-wget-file                       wget bilan yuklab olish
+  13-wget-output                     Boshqa nom bilan saqlash
+  14-wget-mirror                     Saytni nusxalash
+  15-http-quiz                       HTTP va curl testi
+
+09 · DNS
+  16-dig-a                           dig: A yozuvi
+  17-dig-txt                         dig: TXT yozuvi
+  18-dig-mx                          dig: MX yozuvi
+  19-dig-cname                       CNAME: taxallus
+  20-dig-ptr                         Teskari soʻrov
+  21-dns-quiz                        DNS yozuv turlari
+
+10 · FTP
+  22-ftp-anon                        Anonim FTP
+  23-ftp-get                         FTP: hisob bilan kirish
+  24-ftp-put                         FTP: fayl yuklash
+  25-ftp-quiz                        FTP testi

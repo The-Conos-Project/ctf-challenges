@@ -1,0 +1,6 @@
+12 · Port skanerlash
+
+scan.pcap da bitta xost serverning yuzlab portiga SYN paket yuborgan:
+bu port skanerlash. Kalit soʻz: skanerlovchi IP.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

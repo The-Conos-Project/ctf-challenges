@@ -1,0 +1,6 @@
+04 · JSON API
+
+http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va
+ishlamayotgan (ok: false) tugunning note maydonini toping.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

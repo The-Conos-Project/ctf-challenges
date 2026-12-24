@@ -1,0 +1,10 @@
+17 · Marshrutlash jadvali
+
+routes.txt da serverning marshrutlash jadvali (ip route chiqishi) bor.
+Eng uzun mos prefiks (longest prefix match) qoidasi boʻyicha har bir
+manzil qaysi shlyuz orqali ketadi? Shlyuz kerak boʻlmasa (toʻgʻridan
+toʻgʻri ulangan tarmoq) interfeys nomini yozing.
+
+cat routes.txt
+
+Savollarga javob bering:  ./ask

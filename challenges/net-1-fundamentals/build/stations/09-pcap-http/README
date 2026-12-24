@@ -1,0 +1,8 @@
+09 · Ochiq matnli HTTP login
+
+http-login.pcap da kimdir HTTPS siz saytga kirgan. HTTP shifrlanmaydi:
+parol tarmoqda ochiq ketadi.
+
+Kalit soʻz: parol. -A paket mazmunini ASCII da koʻrsatadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

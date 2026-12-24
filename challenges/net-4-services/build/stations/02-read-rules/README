@@ -1,0 +1,9 @@
+02 · Qoidalarni oʻqish
+
+server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat
+10.20.0.0/16 tarmogʻidan ulanish mumkin?
+
+Kalit soʻz: port raqami. Natijani fwsim bilan ham tekshirishingiz mumkin:
+  fwsim server.rules eth0 tcp 10.20.3.4 <port>
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

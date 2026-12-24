@@ -1,0 +1,12 @@
+07 · SSH bilan kirish
+
+Shu kompyuterning oʻzida analyst hisobi bor. Unga SSH orqali kiring:
+
+  foydalanuvchi: analyst
+  parol:         Analyst2026!
+  xost:          localhost
+
+Uning uy papkasidagi welcome.txt da kalit soʻz bor. Birinchi
+ulanishda xost kaliti haqida soʻraladi: yes deb javob bering.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

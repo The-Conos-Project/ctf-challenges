@@ -1,0 +1,8 @@
+02 · /etc/hosts
+
+vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir
+yechiladi: /etc/hosts DNS dan oldin tekshiriladi.
+
+Kalit soʻz: vault.radar.lab ning IP manzili.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

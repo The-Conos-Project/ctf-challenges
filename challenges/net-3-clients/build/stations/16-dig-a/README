@@ -1,0 +1,8 @@
+16 · dig: A yozuvi
+
+Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi.
+web.radar.lab ning IPv4 manzilini dig bilan oʻsha serverdan soʻrang.
+
+@server bilan qaysi DNS serverga murojaat qilishni aytasiz.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

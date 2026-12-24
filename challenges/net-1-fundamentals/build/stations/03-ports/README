@@ -1,0 +1,5 @@
+03 · Mashhur portlar
+
+Xizmatlarning standart portlari. Kerak boʻlsa: grep -w ssh /etc/services
+
+Savollarga javob bering:  ./ask

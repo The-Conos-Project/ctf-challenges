@@ -1,0 +1,21 @@
+#ifndef ASK_DATA_H
+#define ASK_DATA_H
+#define N_QUESTIONS 5
+static const char *Q_TEXTS[N_QUESTIONS] = {
+  "192.168.1.50 dan tcp/22 ga?",
+  "10.0.0.5 dan tcp/22 ga?",
+  "10.0.0.5 dan tcp/23 ga?",
+  "203.0.113.10 dan tcp/80 ga?",
+  "10.0.0.5 dan udp/53 ga? (hech qaysi qoida mos kelmaydi)",
+};
+static const char *A_HASHES[N_QUESTIONS][2] = {
+  {"c125d0397b605657bc89340953f5f2897a7e00a9b7d3474fa53720c8ccbbb3e3", NULL},
+  {"d90ee9ccf6bea1d2942a7b21319338198dec2a746f8a0d0771621f00da2e0864", NULL},
+  {"084e990a49ba65e622926853785e0ed05c63fc7fbf798a26e8242b5ee3d7ce9f", NULL},
+  {"d90ee9ccf6bea1d2942a7b21319338198dec2a746f8a0d0771621f00da2e0864", NULL},
+  {"c125d0397b605657bc89340953f5f2897a7e00a9b7d3474fa53720c8ccbbb3e3", NULL},
+};
+#define KEY_TEXT_HASHES "c125d0397b605657bc89340953f5f2897a7e00a9b7d3474fa53720c8ccbbb3e3|d90ee9ccf6bea1d2942a7b21319338198dec2a746f8a0d0771621f00da2e0864|084e990a49ba65e622926853785e0ed05c63fc7fbf798a26e8242b5ee3d7ce9f|d90ee9ccf6bea1d2942a7b21319338198dec2a746f8a0d0771621f00da2e0864|c125d0397b605657bc89340953f5f2897a7e00a9b7d3474fa53720c8ccbbb3e3"
+#define FLAG_XOR_HEX "5b5401ee824bd9da53eb6d84e31f118e4e9a25"
+#define FLAG_LEN 19
+#endif

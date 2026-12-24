@@ -1,0 +1,7 @@
+12 · UDP soʻrov
+
+127.0.0.1 dagi 5005-UDP portda xizmat bor. U "ping" xabarini olsa,
+javob qaytaradi. UDP da ulanish yoʻq: nc ga -u bering va javobni
+kutish uchun -w 1.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

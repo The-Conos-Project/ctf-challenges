@@ -1,0 +1,9 @@
+03 · Qoidalar tartibi
+
+iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan
+qoida hal qiladi. order.rules ni oʻqing va har bir paket bilan nima
+boʻlishini ayting: accept, drop yoki reject.
+
+Javobni fwsim bilan tekshirib koʻrishingiz mumkin.
+
+Savollarga javob bering:  ./ask

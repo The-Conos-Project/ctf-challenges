@@ -1,0 +1,6 @@
+06 · Soʻrov sarlavhasi
+
+http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token:
+radar-123. Sarlavhani curl -H bilan yuboring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,6 @@
+11 · FTP paroli
+
+ftp.pcap da FTP sessiyasi bor. FTP ham hamma narsani ochiq matnda
+yuboradi. Kalit soʻz: PASS buyrugʻi bilan yuborilgan parol.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

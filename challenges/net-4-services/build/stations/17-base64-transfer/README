@@ -1,0 +1,10 @@
+17 · Faqat matn orqali uzatish
+
+Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat
+matnni nusxalab qoʻyish mumkin. Bunda ikkilik fayl base64 ga aylantirilib,
+matn sifatida koʻchiriladi va qayta tiklanadi.
+
+tool.b64 shunday koʻchirilgan ikkilik fayl. Undan tool.bin ni tiklang va
+ishga tushiriladigan qiling. Asl faylning xeshi tool.sha256 da.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

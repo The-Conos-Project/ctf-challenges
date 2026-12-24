@@ -1,0 +1,6 @@
+03 · Javob sarlavhalari
+
+http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob
+sarlavhalaridan birida. curl ga sarlavhalarni koʻrsatishni ayting.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

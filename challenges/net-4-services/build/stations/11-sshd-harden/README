@@ -1,0 +1,13 @@
+11 · SSH ni mustahkamlash
+
+sshd_config.lab bu server sozlamasining nusxasi. Uni mustahkamlang:
+
+  Port 2222
+  PermitRootLogin no
+  PasswordAuthentication no   (faqat kalit bilan)
+  PubkeyAuthentication yes
+  MaxAuthTries 3
+
+Har bir sozlama bir marta, izohsiz (# siz) yozilgan boʻlsin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

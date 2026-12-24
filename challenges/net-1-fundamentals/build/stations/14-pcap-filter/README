@@ -1,0 +1,8 @@
+14 · Filtrlangan pcap yozish
+
+mixed.pcap da turli trafik bor. Faqat DNS paketlarini (UDP 53-port)
+dns-only.pcap fayliga yozing.
+
+tcpdump -r oʻqiydi, -w yozadi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

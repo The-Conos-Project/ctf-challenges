@@ -1,0 +1,10 @@
+16 · ARP spoofing
+
+arp.pcap da ARP javoblari bor. Odatda har bir IP ga bitta MAC mos
+keladi. Bu yerda esa shlyuz (192.168.1.1) uchun ikkita turli MAC javob
+bergan: biri soxta va trafikni oʻziga burmoqchi.
+
+Haqiqiy shlyuz oʻzini vaqti-vaqti bilan eʼlon qiladi, hujumchi esa
+qurbonga soxta javoblarni tinimsiz yuboradi. Kalit soʻz: soxta MAC manzil.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

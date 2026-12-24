@@ -1,0 +1,8 @@
+10 · HTTP Basic autentifikatsiya
+
+basic-auth.pcap da admin panelga Basic autentifikatsiya bilan kirilgan.
+Authorization sarlavhasidagi qiymat shifr emas, Base64.
+
+Kalit soʻz: parol (foydalanuvchi:parol juftligidagi ikkinchi qism).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

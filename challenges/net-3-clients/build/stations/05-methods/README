@@ -1,0 +1,7 @@
+05 · HTTP metodlari
+
+http://127.0.0.1:8080/resource GET ga "boshqa metod kerak" deb javob beradi. HTTP da
+GET va POST dan tashqari PUT, DELETE, PATCH kabi metodlar bor.
+Resursni oʻchiradigan metodni curl -X bilan yuboring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

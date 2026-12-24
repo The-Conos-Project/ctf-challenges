@@ -1,0 +1,326 @@
+{
+  "name": "net-2-tools",
+  "display_name": "Linux tarmoq vositalari",
+  "description": "\n        Labning ichida haqiqiy tarmoq xizmatlari ishlab turadi. Ularni ss\n        bilan toping, netcat bilan ulaning, UDP orqali soʻrov yuboring, fayl\n        qabul qiling va yuboring, kelayotgan ulanishni tinglang, socat bilan\n        Unix soketga ulaning, SSH ga parol va kalit bilan kiring, scp bilan\n        fayl koʻchiring.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "networking",
+  "tags": [
+    "networking",
+    "ss",
+    "netcat",
+    "socat",
+    "ssh",
+    "scp"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-ip-quiz",
+      "display_name": "01 · ip va interfeyslar",
+      "description": "Labda ip addr va ip link ni ishga tushirib koʻring.",
+      "difficulty": "easy",
+      "section": "01 · Asosiy vositalar",
+      "flags": [
+        {
+          "flag": "CN{net2_ip_quiz}",
+          "points": 50,
+          "description": "Labda ip addr va ip link ni ishga tushirib koʻring."
+        }
+      ]
+    },
+    {
+      "name": "02-etc-hosts",
+      "display_name": "02 · /etc/hosts",
+      "description": "vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir",
+      "difficulty": "easy",
+      "section": "04 · Nomlarni yechish",
+      "flags": [
+        {
+          "flag": "CN{net2_etc_hosts}",
+          "points": 50,
+          "description": "vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir",
+          "hints": [
+            "cat /etc/hosts",
+            "getent hosts vault.radar.lab"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-resolve-quiz",
+      "display_name": "03 · Nomlarni yechish tartibi",
+      "description": "Linux nomni IP ga qanday aylantiradi.",
+      "difficulty": "medium",
+      "section": "04 · Nomlarni yechish",
+      "flags": [
+        {
+          "flag": "CN{net2_resolve_quiz}",
+          "points": 100,
+          "description": "Linux nomni IP ga qanday aylantiradi."
+        }
+      ]
+    },
+    {
+      "name": "04-ss-listen",
+      "display_name": "04 · Kim tinglayapti?",
+      "description": "Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti.",
+      "difficulty": "medium",
+      "section": "02 · Faol ulanishlar",
+      "flags": [
+        {
+          "flag": "CN{net2_ss_listen}",
+          "points": 100,
+          "description": "Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti.",
+          "hints": [
+            "ss -tln",
+            "nc 127.0.0.1 <port>"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-banner",
+      "display_name": "05 · Xizmat banneri",
+      "description": "Koʻp xizmatlar ulanishingiz bilanoq oʻzini tanishtiradi (banner).",
+      "difficulty": "easy",
+      "section": "02 · Faol ulanishlar",
+      "flags": [
+        {
+          "flag": "CN{net2_banner}",
+          "points": 50,
+          "description": "Koʻp xizmatlar ulanishingiz bilanoq oʻzini tanishtiradi (banner).",
+          "hints": [
+            "nc 127.0.0.1 2323"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-ss-states",
+      "display_name": "06 · TCP holatlari",
+      "description": "ss va netstat chiqishidagi TCP holatlari.",
+      "difficulty": "medium",
+      "section": "02 · Faol ulanishlar",
+      "flags": [
+        {
+          "flag": "CN{net2_ss_states}",
+          "points": 100,
+          "description": "ss va netstat chiqishidagi TCP holatlari."
+        }
+      ]
+    },
+    {
+      "name": "07-ssh-password",
+      "display_name": "07 · SSH bilan kirish",
+      "description": "Shu kompyuterning oʻzida analyst hisobi bor. Unga SSH orqali kiring:",
+      "difficulty": "easy",
+      "section": "05 · SSH va SCP",
+      "flags": [
+        {
+          "flag": "CN{net2_ssh_password}",
+          "points": 50,
+          "description": "Shu kompyuterning oʻzida analyst hisobi bor. Unga SSH orqali kiring:",
+          "hints": [
+            "ssh analyst@localhost",
+            "cat welcome.txt",
+            "exit bilan qayting."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-sshpass",
+      "display_name": "08 · sshpass: bitta buyruq",
+      "description": "Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga",
+      "difficulty": "medium",
+      "section": "05 · SSH va SCP",
+      "flags": [
+        {
+          "flag": "CN{net2_sshpass}",
+          "points": 100,
+          "description": "Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga",
+          "hints": [
+            "sshpass -p 'Analyst2026!' ssh -o StrictHostKeyChecking=accept-new analyst@localhost 'hostname; whoami' > remote.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-ssh-key",
+      "display_name": "09 · SSH kaliti bilan kirish",
+      "description": "keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul",
+      "difficulty": "medium",
+      "section": "05 · SSH va SCP",
+      "flags": [
+        {
+          "flag": "CN{net2_ssh_key}",
+          "points": 100,
+          "description": "keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul",
+          "hints": [
+            "ssh -i id_keyuser keyuser@localhost",
+            "chmod 600 id_keyuser"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-scp",
+      "display_name": "10 · scp bilan fayl olish",
+      "description": "analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu",
+      "difficulty": "medium",
+      "section": "05 · SSH va SCP",
+      "flags": [
+        {
+          "flag": "CN{net2_scp}",
+          "points": 100,
+          "description": "analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu",
+          "hints": [
+            "scp analyst@localhost:reports/q3.csv ."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-ssh-quiz",
+      "display_name": "11 · SSH testi",
+      "description": "SSH fayllari va variantlari.",
+      "difficulty": "medium",
+      "section": "05 · SSH va SCP",
+      "flags": [
+        {
+          "flag": "CN{net2_ssh_quiz}",
+          "points": 100,
+          "description": "SSH fayllari va variantlari."
+        }
+      ]
+    },
+    {
+      "name": "12-nc-udp",
+      "display_name": "12 · UDP soʻrov",
+      "description": "127.0.0.1 dagi 5005-UDP portda xizmat bor. U \"ping\" xabarini olsa,",
+      "difficulty": "medium",
+      "section": "06 · Netcat",
+      "flags": [
+        {
+          "flag": "CN{net2_nc_udp}",
+          "points": 100,
+          "description": "127.0.0.1 dagi 5005-UDP portda xizmat bor. U \"ping\" xabarini olsa,",
+          "hints": [
+            "echo ping | nc -u -w1 127.0.0.1 5005"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-nc-receive",
+      "display_name": "13 · nc bilan fayl qabul qilish",
+      "description": "127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi.",
+      "difficulty": "medium",
+      "section": "06 · Netcat",
+      "flags": [
+        {
+          "flag": "CN{net2_nc_receive}",
+          "points": 100,
+          "description": "127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi.",
+          "hints": [
+            "nc 127.0.0.1 9100 > got.tgz",
+            "tar -xzf got.tgz"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-nc-send",
+      "display_name": "14 · nc bilan fayl yuborish",
+      "description": "127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz,",
+      "difficulty": "medium",
+      "section": "06 · Netcat",
+      "flags": [
+        {
+          "flag": "CN{net2_nc_send}",
+          "points": 100,
+          "description": "127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz,",
+          "hints": [
+            "nc -q 1 127.0.0.1 9200 < report.txt",
+            "yoki: nc -N 127.0.0.1 9200 < report.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15-nc-listen",
+      "display_name": "15 · Kelayotgan ulanishni kutish",
+      "description": "Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada",
+      "difficulty": "hard",
+      "section": "06 · Netcat",
+      "flags": [
+        {
+          "flag": "CN{net2_nc_listen}",
+          "points": 150,
+          "description": "Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada",
+          "hints": [
+            "nc -lvnp 4444",
+            "-l tinglash, -v batafsil, -n DNS siz, -p port"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16-nc-quiz",
+      "display_name": "16 · Netcat testi",
+      "description": "Netcat variantlari va bind/reverse tushunchalari.",
+      "difficulty": "medium",
+      "section": "06 · Netcat",
+      "flags": [
+        {
+          "flag": "CN{net2_nc_quiz}",
+          "points": 100,
+          "description": "Netcat variantlari va bind/reverse tushunchalari."
+        }
+      ]
+    },
+    {
+      "name": "17-socat-unix",
+      "display_name": "17 · socat: Unix soket",
+      "description": "Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi:",
+      "difficulty": "hard",
+      "section": "07 · Socat",
+      "flags": [
+        {
+          "flag": "CN{net2_socat_unix}",
+          "points": 150,
+          "description": "Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi:",
+          "hints": [
+            "socat - UNIX-CONNECT:/run/lab/radar.sock"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18-socat-forward",
+      "display_name": "18 · socat: port uzatish",
+      "description": "Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP",
+      "difficulty": "hard",
+      "section": "07 · Socat",
+      "flags": [
+        {
+          "flag": "CN{net2_socat_forward}",
+          "points": 150,
+          "description": "Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP",
+          "hints": [
+            "socat TCP-LISTEN:7777,bind=127.0.0.1,fork,reuseaddr UNIX-CONNECT:/run/lab/radar.sock &"
+          ]
+        }
+      ]
+    }
+  ]
+}

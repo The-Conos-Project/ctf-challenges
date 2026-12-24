@@ -1,0 +1,6 @@
+16 · TFTP: yuklash
+
+Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga
+yuklang (masofaviy nom: uploads/router-backup.cfg).
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

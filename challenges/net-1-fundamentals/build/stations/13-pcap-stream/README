@@ -1,0 +1,7 @@
+13 · TCP oqimini tiklash
+
+stream.pcap da 7000-portdagi chat bor. Server kalit soʻzni bir nechta
+paketga boʻlib yuborgan. Oqimdagi paketlar mazmunini ketma-ket oʻqib,
+boʻlaklarni birlashtiring (boʻshliqsiz).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

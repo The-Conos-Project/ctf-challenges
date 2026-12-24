@@ -1,0 +1,40 @@
+Linux tarmoq vositalari
+
+Labning ichida haqiqiy tarmoq xizmatlari ishlab turadi. Ularni ss
+bilan toping, netcat bilan ulaning, UDP orqali soʻrov yuboring, fayl
+qabul qiling va yuboring, kelayotgan ulanishni tinglang, socat bilan
+Unix soketga ulaning, SSH ga parol va kalit bilan kiring, scp bilan
+fayl koʻchiring.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01 · Asosiy vositalar
+  01-ip-quiz                         ip va interfeyslar
+
+04 · Nomlarni yechish
+  02-etc-hosts                       /etc/hosts
+  03-resolve-quiz                    Nomlarni yechish tartibi
+
+02 · Faol ulanishlar
+  04-ss-listen                       Kim tinglayapti?
+  05-banner                          Xizmat banneri
+  06-ss-states                       TCP holatlari
+
+05 · SSH va SCP
+  07-ssh-password                    SSH bilan kirish
+  08-sshpass                         sshpass: bitta buyruq
+  09-ssh-key                         SSH kaliti bilan kirish
+  10-scp                             scp bilan fayl olish
+  11-ssh-quiz                        SSH testi
+
+06 · Netcat
+  12-nc-udp                          UDP soʻrov
+  13-nc-receive                      nc bilan fayl qabul qilish
+  14-nc-send                         nc bilan fayl yuborish
+  15-nc-listen                       Kelayotgan ulanishni kutish
+  16-nc-quiz                         Netcat testi
+
+07 · Socat
+  17-socat-unix                      socat: Unix soket
+  18-socat-forward                   socat: port uzatish

@@ -1,0 +1,9 @@
+14 · nc bilan fayl yuborish
+
+127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz,
+saqlab oladi. Shu papkadagi report.txt ni unga yuboring.
+
+Yuborib boʻlgach ulanish yopilishi kerak: nc ning -q 1 (yoki -N)
+varianti fayl tugagach ulanishni yopadi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

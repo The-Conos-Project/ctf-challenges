@@ -1,0 +1,8 @@
+07 · tcpdump: paketlarni sanash
+
+count.pcap da ushlangan trafik bor. 443-portga (manzil porti) nechta
+paket yuborilgan?
+
+tcpdump -r fayl o‘qiydi, filtr oxiriga yoziladi. -n nomlarni yechmaydi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

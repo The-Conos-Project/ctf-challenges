@@ -1,0 +1,10 @@
+09 · Cookie va sessiya
+
+http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish:
+http://127.0.0.1:8080/session-login ga yuqoridagi login va parolni POST qiling. Server
+javobda cookie beradi. Keyingi soʻrovda shu cookie ni qaytarib yuborish
+kerak.
+
+curl -c cookie ni faylga saqlaydi, -b esa fayldan yuboradi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

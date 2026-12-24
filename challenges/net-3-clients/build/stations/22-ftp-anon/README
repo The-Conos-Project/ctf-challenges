@@ -1,0 +1,8 @@
+22 · Anonim FTP
+
+127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat
+beradi: foydalanuvchi "anonymous", parol istalgan.
+
+Kiring, fayllarni koʻring (ls) va note.txt ni yuklab oling (get).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,6 @@
+01 · curl bilan sahifa olish
+
+Labda veb server ishlayapti: http://127.0.0.1:8080
+Brauzer yoʻq, lekin curl bor. Bosh sahifani oling.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

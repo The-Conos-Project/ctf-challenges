@@ -1,0 +1,7 @@
+08 · POST bilan forma yuborish
+
+http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar:
+  username = student
+  password = lab2026
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,17 @@
+04 · Fayervol yozish
+
+Veb server uchun rules.v4 faylini iptables-save formatida yozing:
+
+  - INPUT siyosati DROP
+  - loopback (lo) dan hammasi ruxsat
+  - INVALID holatdagi paketlar tashlab yuboriladi
+  - ESTABLISHED va RELATED javoblar ruxsat
+  - SSH (tcp/22) faqat 10.0.0.0/8 dan
+  - HTTP va HTTPS (tcp/80, tcp/443) hammadan
+  - boshqa hamma narsa yopiq
+
+Namuna sifatida ../02-read-rules/server.rules ga qarang. Oʻz faylingizni
+fwsim bilan sinang:  fwsim rules.v4 eth0 tcp 1.2.3.4 22
+./verify toʻqqizta turli paket bilan tekshiradi.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

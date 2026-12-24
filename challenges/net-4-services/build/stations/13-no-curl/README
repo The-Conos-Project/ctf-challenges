@@ -1,0 +1,9 @@
+13 · curl va wget siz yuklab olish
+
+Bu labda curl ham, wget ham yoʻq (which curl). Lekin
+http://127.0.0.1:8081/agent.sh ni yuklab olib ishga tushirish kerak.
+
+Yoʻllar: python3 ning urllib moduli yoki bash ning /dev/tcp
+imkoniyati. agent.sh ni yuklab oling va bash bilan ishga tushiring.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

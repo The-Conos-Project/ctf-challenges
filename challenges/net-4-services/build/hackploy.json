@@ -1,0 +1,325 @@
+{
+  "name": "net-4-services",
+  "display_name": "Fayervol, xizmatlar va fayl uzatish",
+  "description": "\n        Fayervol qoidalarini oʻqing va yozing: labda fwsim vositasi bor, u\n        iptables-save faylingizni paketlarga qoʻllab, natijani koʻrsatadi.\n        systemd xizmat faylini yozing, sshd sozlamasini mustahkamlang,\n        Python bilan veb server koʻtaring, curl va wget boʻlmaganda fayl\n        yuklab oling, TFTP va base64 bilan fayl uzating.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "networking",
+  "tags": [
+    "networking",
+    "iptables",
+    "firewall",
+    "systemd",
+    "file-transfer",
+    "tftp"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-netfilter-quiz",
+      "display_name": "01 · Netfilter asoslari",
+      "description": "ACL, Netfilter jadvallari va zanjirlari haqida.",
+      "difficulty": "medium",
+      "section": "01 · ACL va Netfilter",
+      "flags": [
+        {
+          "flag": "CN{net4_netfilter_quiz}",
+          "points": 100,
+          "description": "ACL, Netfilter jadvallari va zanjirlari haqida."
+        }
+      ]
+    },
+    {
+      "name": "02-read-rules",
+      "display_name": "02 · Qoidalarni oʻqish",
+      "description": "server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat",
+      "difficulty": "medium",
+      "section": "02-03 · iptables qoidalari",
+      "flags": [
+        {
+          "flag": "CN{net4_read_rules}",
+          "points": 100,
+          "description": "server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat",
+          "hints": [
+            "grep -- '-s 10.20.0.0/16' server.rules"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "03-rule-order",
+      "display_name": "03 · Qoidalar tartibi",
+      "description": "iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan",
+      "difficulty": "hard",
+      "section": "02-03 · iptables qoidalari",
+      "flags": [
+        {
+          "flag": "CN{net4_rule_order}",
+          "points": 150,
+          "description": "iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan"
+        }
+      ]
+    },
+    {
+      "name": "04-write-rules",
+      "display_name": "04 · Fayervol yozish",
+      "description": "Veb server uchun rules.v4 faylini iptables-save formatida yozing:",
+      "difficulty": "hard",
+      "section": "02-03 · iptables qoidalari",
+      "flags": [
+        {
+          "flag": "CN{net4_write_rules}",
+          "points": 150,
+          "description": "Veb server uchun rules.v4 faylini iptables-save formatida yozing:",
+          "hints": [
+            "Boshlanishi: *filter, :INPUT DROP [0:0], oxiri COMMIT",
+            "-A INPUT -m conntrack --ctstate INVALID -j DROP",
+            "INVALID qoidasi ESTABLISHED qoidasidan oldin tursin."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "05-fix-order",
+      "display_name": "05 · Buzuq tartibni tuzatish",
+      "description": "Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga",
+      "difficulty": "medium",
+      "section": "02-03 · iptables qoidalari",
+      "flags": [
+        {
+          "flag": "CN{net4_fix_order}",
+          "points": 100,
+          "description": "Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga",
+          "hints": [
+            "Umumiy DROP qoidasi aniq ACCEPT qoidalaridan keyin turishi kerak.",
+            "fwsim broken.v4 eth0 tcp 10.1.2.3 22"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "06-iptables-quiz",
+      "display_name": "06 · iptables buyruqlari",
+      "description": "Haqiqiy serverda qoidalarni iptables buyruqlari bilan boshqarasiz.",
+      "difficulty": "medium",
+      "section": "02-03 · iptables qoidalari",
+      "flags": [
+        {
+          "flag": "CN{net4_iptables_quiz}",
+          "points": 100,
+          "description": "Haqiqiy serverda qoidalarni iptables buyruqlari bilan boshqarasiz."
+        }
+      ]
+    },
+    {
+      "name": "07-ufw-quiz",
+      "display_name": "07 · UFW",
+      "description": "UFW iptables ustidagi soddalashtirilgan qobiq. Buyruqlarni sudo siz yozing.",
+      "difficulty": "easy",
+      "section": "04 · UFW",
+      "flags": [
+        {
+          "flag": "CN{net4_ufw_quiz}",
+          "points": 50,
+          "description": "UFW iptables ustidagi soddalashtirilgan qobiq. Buyruqlarni sudo siz yozing."
+        }
+      ]
+    },
+    {
+      "name": "08-systemd-quiz",
+      "display_name": "08 · systemctl va target lar",
+      "description": "Xizmatlarni boshqarish. Buyruqlarni sudo siz, xizmat nomi sifatida",
+      "difficulty": "medium",
+      "section": "05-06 · Xizmatlar: systemd va SSH",
+      "flags": [
+        {
+          "flag": "CN{net4_systemd_quiz}",
+          "points": 100,
+          "description": "Xizmatlarni boshqarish. Buyruqlarni sudo siz, xizmat nomi sifatida"
+        }
+      ]
+    },
+    {
+      "name": "09-unit-read",
+      "display_name": "09 · Unit faylini oʻqish",
+      "description": "collector.service ni oʻqing. Xizmat qaysi foydalanuvchi nomidan",
+      "difficulty": "easy",
+      "section": "05-06 · Xizmatlar: systemd va SSH",
+      "flags": [
+        {
+          "flag": "CN{net4_unit_read}",
+          "points": 50,
+          "description": "collector.service ni oʻqing. Xizmat qaysi foydalanuvchi nomidan",
+          "hints": [
+            "grep User= collector.service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-unit-write",
+      "display_name": "10 · Unit faylini yozish",
+      "description": "Python veb server uchun webapp.service yozing:",
+      "difficulty": "hard",
+      "section": "05-06 · Xizmatlar: systemd va SSH",
+      "flags": [
+        {
+          "flag": "CN{net4_unit_write}",
+          "points": 150,
+          "description": "Python veb server uchun webapp.service yozing:",
+          "hints": [
+            "Uchta boʻlim: [Unit], [Service], [Install]",
+            "Har bir sozlama Kalit=Qiymat koʻrinishida."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-sshd-harden",
+      "display_name": "11 · SSH ni mustahkamlash",
+      "description": "sshd_config.lab bu server sozlamasining nusxasi. Uni mustahkamlang:",
+      "difficulty": "medium",
+      "section": "05-06 · Xizmatlar: systemd va SSH",
+      "flags": [
+        {
+          "flag": "CN{net4_sshd_harden}",
+          "points": 100,
+          "description": "sshd_config.lab bu server sozlamasining nusxasi. Uni mustahkamlang:",
+          "hints": [
+            "nano sshd_config.lab",
+            "sed -i 's/^#\\\\?PermitRootLogin.*/PermitRootLogin no/' sshd_config.lab"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-http-server",
+      "display_name": "12 · Python veb server",
+      "description": "share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan",
+      "difficulty": "medium",
+      "section": "07 · HTTP xizmati",
+      "flags": [
+        {
+          "flag": "CN{net4_http_server}",
+          "points": 100,
+          "description": "share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan",
+          "hints": [
+            "python3 -m http.server 8000 --bind 127.0.0.1 --directory share &",
+            "Toʻxtatish: kill %1 yoki pkill -f http.server"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-no-curl",
+      "display_name": "13 · curl va wget siz yuklab olish",
+      "description": "Bu labda curl ham, wget ham yoʻq (which curl). Lekin",
+      "difficulty": "hard",
+      "section": "18 · Fayl uzatish",
+      "flags": [
+        {
+          "flag": "CN{net4_no_curl}",
+          "points": 150,
+          "description": "Bu labda curl ham, wget ham yoʻq (which curl). Lekin",
+          "hints": [
+            "python3 -c \"import urllib.request as u; open('agent.sh','wb').write(u.urlopen('http://127.0.0.1:8081/agent.sh').read())\"",
+            "exec 3<>/dev/tcp/127.0.0.1/8081; printf 'GET /agent.sh HTTP/1.0\\\\r\\\\n\\\\r\\\\n' >&3; cat <&3"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-verify-transfer",
+      "display_name": "14 · Uzatishni tekshirish",
+      "description": "http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python",
+      "difficulty": "medium",
+      "section": "18 · Fayl uzatish",
+      "flags": [
+        {
+          "flag": "CN{net4_verify_transfer}",
+          "points": 100,
+          "description": "http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python",
+          "hints": [
+            "sha256sum radar-tool.txt > radar-tool.sha256",
+            "sha256sum -c radar-tool.sha256"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15-tftp-get",
+      "display_name": "15 · TFTP: yuklab olish",
+      "description": "TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali",
+      "difficulty": "medium",
+      "section": "18 · Fayl uzatish",
+      "flags": [
+        {
+          "flag": "CN{net4_tftp_get}",
+          "points": 100,
+          "description": "TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali",
+          "hints": [
+            "tftp 127.0.0.1 -c get boot-config.txt"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "16-tftp-put",
+      "display_name": "16 · TFTP: yuklash",
+      "description": "Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga",
+      "difficulty": "medium",
+      "section": "18 · Fayl uzatish",
+      "flags": [
+        {
+          "flag": "CN{net4_tftp_put}",
+          "points": 100,
+          "description": "Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga",
+          "hints": [
+            "tftp 127.0.0.1 -c put router-backup.cfg uploads/router-backup.cfg"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-base64-transfer",
+      "display_name": "17 · Faqat matn orqali uzatish",
+      "description": "Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat",
+      "difficulty": "hard",
+      "section": "18 · Fayl uzatish",
+      "flags": [
+        {
+          "flag": "CN{net4_base64_transfer}",
+          "points": 150,
+          "description": "Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat",
+          "hints": [
+            "base64 -d tool.b64 > tool.bin",
+            "sha256sum -c tool.sha256",
+            "chmod +x tool.bin"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "18-transfer-quiz",
+      "display_name": "18 · Fayl uzatish testi",
+      "description": "Fayl uzatish usullari va xavfsizlik.",
+      "difficulty": "medium",
+      "section": "18 · Fayl uzatish",
+      "flags": [
+        {
+          "flag": "CN{net4_transfer_quiz}",
+          "points": 100,
+          "description": "Fayl uzatish usullari va xavfsizlik."
+        }
+      ]
+    }
+  ]
+}

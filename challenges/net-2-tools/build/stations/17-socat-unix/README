@@ -1,0 +1,9 @@
+17 · socat: Unix soket
+
+Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi:
+/run/lab/radar.sock (ls -l da birinchi belgi s). nc unga ulana olmaydi,
+socat esa deyarli har qanday ikki "manzil"ni ulay oladi.
+
+socat bilan soketga ulaning.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

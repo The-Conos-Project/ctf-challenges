@@ -1,0 +1,9 @@
+05 · Buzuq tartibni tuzatish
+
+Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga
+ochilib ketdi. Qoidalar toʻgʻri, faqat tartibi notoʻgʻri.
+
+Faylni shunday tuzatingki, oldingi stansiyadagi talablar bajarilsin.
+(Qoidalarni qoʻshish shart emas, faqat qator tartibini oʻzgartiring.)
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

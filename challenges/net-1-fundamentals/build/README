@@ -1,0 +1,36 @@
+Tarmoq asoslari · paketlar tahlili
+
+Tarmoq qanday ishlashini nazariya va real trafik orqali oʻrganing.
+OSI va TCP/IP modellari, Ethernet, IP, TCP va UDP, portlar, CIDR va
+subnetting. Soʻng tayyor .pcap fayllarni tcpdump bilan tahlil qiling:
+DNS soʻrovlari, ochiq matnli HTTP va FTP parollari, port skanerlash,
+TCP oqimini tiklash, ARP spoofing va filtrlangan pcap yozish.
+
+Boshlash:  cd ~/challenges && ls
+
+
+01-02 · OSI va TCP/IP modellari
+  01-osi                             OSI modeli
+  02-tcpip                           TCP/IP modeli
+
+03 · Protokollar va manzillar
+  03-ports                           Mashhur portlar
+  04-tcp-udp                         TCP va UDP
+  05-subnet                          Subnetting
+  06-ipcalc                          Tarmoq chegaralari
+
+04-05 · Paketlar tahlili
+  07-pcap-count                      tcpdump: paketlarni sanash
+  08-pcap-dns                        Shubhali DNS soʻrovi
+  09-pcap-http                       Ochiq matnli HTTP login
+  10-pcap-basic                      HTTP Basic autentifikatsiya
+  11-pcap-ftp                        FTP paroli
+  12-pcap-scan                       Port skanerlash
+  13-pcap-stream                     TCP oqimini tiklash
+  14-pcap-filter                     Filtrlangan pcap yozish
+  15-tcpdump-quiz                    tcpdump testi
+
+06-07 · ARP, marshrutlash, NAT
+  16-arp-spoof                       ARP spoofing
+  17-routing                         Marshrutlash jadvali
+  18-net-tech-quiz                   ARP, NAT, VPN, firewall

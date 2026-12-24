@@ -1,0 +1,9 @@
+23 · FTP: hisob bilan kirish
+
+Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni
+yuklab oling.
+
+-n varianti avtomatik login qilmaydi, keyin user buyrugʻi bilan
+kirasiz:  ftp -n 127.0.0.1 2121  ->  user ftpuser ftp2026
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

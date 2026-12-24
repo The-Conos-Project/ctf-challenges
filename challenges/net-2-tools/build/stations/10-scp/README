@@ -1,0 +1,7 @@
+10 · scp bilan fayl olish
+
+analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu
+papkaga q3.csv nomi bilan nusxalang. (Fayl faqat analyst ga ochiq:
+cp ishlamaydi.)
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

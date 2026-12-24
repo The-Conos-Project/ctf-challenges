@@ -1,0 +1,6 @@
+13 · nc bilan fayl qabul qilish
+
+127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi.
+Uni ekranga emas, faylga yozing, keyin arxivni oching.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

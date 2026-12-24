@@ -1,0 +1,6 @@
+12 · wget bilan yuklab olish
+
+http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling.
+Fayl nomi data.csv boʻlsin.
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

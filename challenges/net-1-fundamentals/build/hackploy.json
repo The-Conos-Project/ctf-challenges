@@ -1,0 +1,313 @@
+{
+  "name": "net-1-fundamentals",
+  "display_name": "Tarmoq asoslari · paketlar tahlili",
+  "description": "\n        Tarmoq qanday ishlashini nazariya va real trafik orqali oʻrganing.\n        OSI va TCP/IP modellari, Ethernet, IP, TCP va UDP, portlar, CIDR va\n        subnetting. Soʻng tayyor .pcap fayllarni tcpdump bilan tahlil qiling:\n        DNS soʻrovlari, ochiq matnli HTTP va FTP parollari, port skanerlash,\n        TCP oqimini tiklash, ARP spoofing va filtrlangan pcap yozish.\n    ",
+  "version": "1.0.0",
+  "author": "Conos",
+  "difficulty": "mixed",
+  "category": "networking",
+  "tags": [
+    "networking",
+    "osi",
+    "tcp-ip",
+    "subnetting",
+    "tcpdump",
+    "pcap"
+  ],
+  "ports": {
+    "ssh": 22
+  },
+  "credentials": {
+    "username": "user",
+    "password": "user"
+  },
+  "dynamic_flags": true,
+  "challenges": [
+    {
+      "name": "01-osi",
+      "display_name": "01 · OSI modeli",
+      "description": "OSI ning yetti qatlami. Javob qatlam nomi (inglizcha) yoki raqami.",
+      "difficulty": "easy",
+      "section": "01-02 · OSI va TCP/IP modellari",
+      "flags": [
+        {
+          "flag": "CN{net1_osi}",
+          "points": 50,
+          "description": "OSI ning yetti qatlami. Javob qatlam nomi (inglizcha) yoki raqami."
+        }
+      ]
+    },
+    {
+      "name": "02-tcpip",
+      "display_name": "02 · TCP/IP modeli",
+      "description": "TCP/IP modeli va uning OSI bilan aloqasi.",
+      "difficulty": "easy",
+      "section": "01-02 · OSI va TCP/IP modellari",
+      "flags": [
+        {
+          "flag": "CN{net1_tcpip}",
+          "points": 50,
+          "description": "TCP/IP modeli va uning OSI bilan aloqasi."
+        }
+      ]
+    },
+    {
+      "name": "03-ports",
+      "display_name": "03 · Mashhur portlar",
+      "description": "Xizmatlarning standart portlari. Kerak boʻlsa: grep -w ssh /etc/services",
+      "difficulty": "easy",
+      "section": "03 · Protokollar va manzillar",
+      "flags": [
+        {
+          "flag": "CN{net1_ports}",
+          "points": 50,
+          "description": "Xizmatlarning standart portlari. Kerak boʻlsa: grep -w ssh /etc/services"
+        }
+      ]
+    },
+    {
+      "name": "04-tcp-udp",
+      "display_name": "04 · TCP va UDP",
+      "description": "Transport protokollari va TCP ulanishi.",
+      "difficulty": "medium",
+      "section": "03 · Protokollar va manzillar",
+      "flags": [
+        {
+          "flag": "CN{net1_tcp_udp}",
+          "points": 100,
+          "description": "Transport protokollari va TCP ulanishi."
+        }
+      ]
+    },
+    {
+      "name": "05-subnet",
+      "display_name": "05 · Subnetting",
+      "description": "CIDR hisob-kitoblari. Labda ipcalc bor:  ipcalc 192.168.10.77/26",
+      "difficulty": "hard",
+      "section": "03 · Protokollar va manzillar",
+      "flags": [
+        {
+          "flag": "CN{net1_subnet}",
+          "points": 150,
+          "description": "CIDR hisob-kitoblari. Labda ipcalc bor:  ipcalc 192.168.10.77/26"
+        }
+      ]
+    },
+    {
+      "name": "06-ipcalc",
+      "display_name": "06 · Tarmoq chegaralari",
+      "description": "Ofis tarmogʻi: 172.16.40.0/21. Bu tarmoqdagi oxirgi foydalaniladigan",
+      "difficulty": "medium",
+      "section": "03 · Protokollar va manzillar",
+      "flags": [
+        {
+          "flag": "CN{net1_ipcalc}",
+          "points": 100,
+          "description": "Ofis tarmogʻi: 172.16.40.0/21. Bu tarmoqdagi oxirgi foydalaniladigan",
+          "hints": [
+            "ipcalc 172.16.40.0/21",
+            "HostMax qatori"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "07-pcap-count",
+      "display_name": "07 · tcpdump: paketlarni sanash",
+      "description": "count.pcap da ushlangan trafik bor. 443-portga (manzil porti) nechta",
+      "difficulty": "easy",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_count}",
+          "points": 50,
+          "description": "count.pcap da ushlangan trafik bor. 443-portga (manzil porti) nechta",
+          "hints": [
+            "tcpdump -nr count.pcap 'dst port 443' | wc -l"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "08-pcap-dns",
+      "display_name": "08 · Shubhali DNS soʻrovi",
+      "description": "dns.pcap dagi DNS soʻrovlaridan bittasi A emas, TXT yozuv soʻragan va",
+      "difficulty": "medium",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_dns}",
+          "points": 100,
+          "description": "dns.pcap dagi DNS soʻrovlaridan bittasi A emas, TXT yozuv soʻragan va",
+          "hints": [
+            "tcpdump -nr dns.pcap port 53",
+            "TXT? yozuvini qidiring."
+          ]
+        }
+      ]
+    },
+    {
+      "name": "09-pcap-http",
+      "display_name": "09 · Ochiq matnli HTTP login",
+      "description": "http-login.pcap da kimdir HTTPS siz saytga kirgan. HTTP shifrlanmaydi:",
+      "difficulty": "medium",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_http}",
+          "points": 100,
+          "description": "http-login.pcap da kimdir HTTPS siz saytga kirgan. HTTP shifrlanmaydi:",
+          "hints": [
+            "tcpdump -nr http-login.pcap -A 'tcp port 80' | grep -a password"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "10-pcap-basic",
+      "display_name": "10 · HTTP Basic autentifikatsiya",
+      "description": "basic-auth.pcap da admin panelga Basic autentifikatsiya bilan kirilgan.",
+      "difficulty": "medium",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_basic}",
+          "points": 100,
+          "description": "basic-auth.pcap da admin panelga Basic autentifikatsiya bilan kirilgan.",
+          "hints": [
+            "tcpdump -nr basic-auth.pcap -A | grep -a Authorization",
+            "echo ... | base64 -d"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "11-pcap-ftp",
+      "display_name": "11 · FTP paroli",
+      "description": "ftp.pcap da FTP sessiyasi bor. FTP ham hamma narsani ochiq matnda",
+      "difficulty": "easy",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_ftp}",
+          "points": 50,
+          "description": "ftp.pcap da FTP sessiyasi bor. FTP ham hamma narsani ochiq matnda",
+          "hints": [
+            "tcpdump -nr ftp.pcap -A port 21 | grep -a -E 'USER|PASS'"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "12-pcap-scan",
+      "display_name": "12 · Port skanerlash",
+      "description": "scan.pcap da bitta xost serverning yuzlab portiga SYN paket yuborgan:",
+      "difficulty": "medium",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_scan}",
+          "points": 100,
+          "description": "scan.pcap da bitta xost serverning yuzlab portiga SYN paket yuborgan:",
+          "hints": [
+            "tcpdump -nr scan.pcap 'tcp[tcpflags] == tcp-syn' | awk '{print $3}' | cut -d. -f1-4 | sort | uniq -c | sort -nr"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "13-pcap-stream",
+      "display_name": "13 · TCP oqimini tiklash",
+      "description": "stream.pcap da 7000-portdagi chat bor. Server kalit soʻzni bir nechta",
+      "difficulty": "hard",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_stream}",
+          "points": 150,
+          "description": "stream.pcap da 7000-portdagi chat bor. Server kalit soʻzni bir nechta",
+          "hints": [
+            "tcpdump -nr stream.pcap -A 'tcp port 7000 and src port 7000'"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "14-pcap-filter",
+      "display_name": "14 · Filtrlangan pcap yozish",
+      "description": "mixed.pcap da turli trafik bor. Faqat DNS paketlarini (UDP 53-port)",
+      "difficulty": "medium",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_pcap_filter}",
+          "points": 100,
+          "description": "mixed.pcap da turli trafik bor. Faqat DNS paketlarini (UDP 53-port)",
+          "hints": [
+            "tcpdump -nr mixed.pcap -w dns-only.pcap 'udp port 53'"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "15-tcpdump-quiz",
+      "display_name": "15 · tcpdump testi",
+      "description": "tcpdump variantlari va filtrlari.",
+      "difficulty": "medium",
+      "section": "04-05 · Paketlar tahlili",
+      "flags": [
+        {
+          "flag": "CN{net1_tcpdump_quiz}",
+          "points": 100,
+          "description": "tcpdump variantlari va filtrlari."
+        }
+      ]
+    },
+    {
+      "name": "16-arp-spoof",
+      "display_name": "16 · ARP spoofing",
+      "description": "arp.pcap da ARP javoblari bor. Odatda har bir IP ga bitta MAC mos",
+      "difficulty": "hard",
+      "section": "06-07 · ARP, marshrutlash, NAT",
+      "flags": [
+        {
+          "flag": "CN{net1_arp_spoof}",
+          "points": 150,
+          "description": "arp.pcap da ARP javoblari bor. Odatda har bir IP ga bitta MAC mos",
+          "hints": [
+            "tcpdump -enr arp.pcap arp",
+            "grep '192.168.1.1 is-at'"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "17-routing",
+      "display_name": "17 · Marshrutlash jadvali",
+      "description": "routes.txt da serverning marshrutlash jadvali (ip route chiqishi) bor.",
+      "difficulty": "hard",
+      "section": "06-07 · ARP, marshrutlash, NAT",
+      "flags": [
+        {
+          "flag": "CN{net1_routing}",
+          "points": 150,
+          "description": "routes.txt da serverning marshrutlash jadvali (ip route chiqishi) bor."
+        }
+      ]
+    },
+    {
+      "name": "18-net-tech-quiz",
+      "display_name": "18 · ARP, NAT, VPN, firewall",
+      "description": "Foydali tarmoq texnologiyalari.",
+      "difficulty": "medium",
+      "section": "06-07 · ARP, marshrutlash, NAT",
+      "flags": [
+        {
+          "flag": "CN{net1_net_tech_quiz}",
+          "points": 100,
+          "description": "Foydali tarmoq texnologiyalari."
+        }
+      ]
+    }
+  ]
+}

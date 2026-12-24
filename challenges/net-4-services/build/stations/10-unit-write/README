@@ -1,0 +1,14 @@
+10 · Unit faylini yozish
+
+Python veb server uchun webapp.service yozing:
+
+  [Unit]    Description boʻlsin, network.target dan keyin ishga tushsin (After)
+  [Service] ExecStart=/usr/bin/python3 -m http.server 8000
+            User=www-data
+            WorkingDirectory=/srv/www
+            Restart=on-failure
+  [Install] multi-user.target bilan yoqilsin (WantedBy)
+
+Namuna: ../09-unit-read/collector.service
+
+Topshiriqni bajaring, soʻng tekshiring:  ./verify

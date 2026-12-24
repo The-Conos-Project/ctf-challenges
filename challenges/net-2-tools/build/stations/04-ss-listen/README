@@ -1,0 +1,9 @@
+04 · Kim tinglayapti?
+
+Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti.
+Ulardan biri 40000 dan yuqori portda yashiringan.
+
+ss bilan tinglovchi TCP portlarni roʻyxatlang, oʻsha portni toping va
+unga nc bilan ulaning: xizmat kalit soʻzni aytadi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

@@ -1,0 +1,9 @@
+08 · Shubhali DNS soʻrovi
+
+dns.pcap dagi DNS soʻrovlaridan bittasi A emas, TXT yozuv soʻragan va
+javob olmagan. Bunday soʻrovlar koʻpincha DNS orqali maʼlumot chiqarishda
+ishlatiladi.
+
+Kalit soʻz: oʻsha domen nomi (oxiridagi nuqtasiz).
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'

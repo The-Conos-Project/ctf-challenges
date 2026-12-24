@@ -1,0 +1,6 @@
+10 · Yoʻnaltirishlar
+
+http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi,
+u esa yana boshqasiga. curl odatda yoʻnaltirishga ergashmaydi.
+
+Kalit soʻzni toping va tekshiring:  ./checker '<kalit soʻz>'
