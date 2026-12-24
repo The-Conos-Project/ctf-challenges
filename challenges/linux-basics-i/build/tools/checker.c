@@ -3,13 +3,15 @@
  *   -DEXPECTED_HASH=\"<sha256 hex of keyword>\"
  *   -DFLAG_XOR_HEX=\"<flag bytes XOR sha256(keyword), as hex>\"
  *   -DFLAG_LEN=<n>
- * Linked with -lcrypto. Installed mode 111 (execute-only) so students
- * can run it but cannot cat/strings the binary.
+ * Linked with -lcrypto. Installed root:hpflag mode 2111 (execute-only,
+ * setgid) so students can run it but cannot read it; setgid lets it read
+ * the per-lab salt (see hpflag.h).
  */
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 #include <openssl/sha.h>
+#include "hpflag.h"
 
 #ifndef EXPECTED_HASH
 #error EXPECTED_HASH required
@@ -70,8 +72,9 @@ int main(int argc, char **argv) {
     return 1;
   }
 
+  unsigned char flag[FLAG_LEN];
   for (int i = 0; i < FLAG_LEN; i++)
-    putchar((char)(xored[i] ^ key[i % SHA256_DIGEST_LENGTH]));
-  putchar('\n');
+    flag[i] = xored[i] ^ key[i % SHA256_DIGEST_LENGTH];
+  hpflag_print(flag, FLAG_LEN);
   return 0;
 }

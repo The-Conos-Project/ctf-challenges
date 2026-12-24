@@ -24,8 +24,8 @@ compile_checker() {
     -DFLAG_XOR_HEX="\"$xor\"" \
     -DFLAG_LEN="$flen" \
     -lcrypto
-  chown root:root "$dest/checker"
-  chmod 111 "$dest/checker"
+  chown root:hpflag "$dest/checker"
+  chmod 2111 "$dest/checker"
 }
 
 write_ask_header() {
@@ -61,10 +61,18 @@ compile_ask() {
   mkdir -p "$tmp"
   write_ask_header "$tmp" "$flag" "$key_material" "$qa_json"
   gcc -O2 -s -I"$tmp" -o "$dest/ask" "$TOOLS/ask.c" -lcrypto
-  chown root:root "$dest/ask"
-  chmod 111 "$dest/ask"
+  chown root:hpflag "$dest/ask"
+  chmod 2111 "$dest/ask"
   rm -rf "$tmp" "$qa_json"
 }
+
+# ---------- per-lab flag salt (Hackploy dynamic_flags) ----------
+# checker/ask run setgid hpflag to read the salt the entrypoint writes;
+# the student is not in hpflag and cannot read it.
+groupadd -f hpflag
+mkdir -p /etc/hackploy-lab
+chown root:hpflag /etc/hackploy-lab
+chmod 750 /etc/hackploy-lab
 
 # ---------- group for group-readable secret ----------
 groupadd -f labusers
@@ -609,7 +617,7 @@ echo 'export LB_KEYWORD=ENV_TOKEN_26' >> /home/user/.bashrc
 
 chown -R user:user "$USER_HOME"
 # re-assert execute-only on all checkers/ask after chown -R
-find "$CHALL" -type f \( -name checker -o -name ask \) -exec chown root:root {} \; -exec chmod 111 {} \;
+find "$CHALL" -type f \( -name checker -o -name ask \) -exec chown root:hpflag {} \; -exec chmod 2111 {} \;
 
 chown -R root:root "$OPT"
 chmod -R a+rX "$OPT"

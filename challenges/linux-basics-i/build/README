@@ -2,7 +2,7 @@ Linux Basics I
 
 Shared SSH lab with 42 stations under ~/challenges.
 
-Login: user / user  (port 22)
+Login: shown in Hackploy (user name "user", password unique to your lab)
 
 How to play
   cd ~/challenges
@@ -13,6 +13,7 @@ Practical stations
   Find a keyword in the lab, then run:
     ./checker '<keyword>'
   Wrong keyword prints an error. Correct keyword prints CN{...}.
+  Flags are unique to your lab: a flag from someone else's lab is rejected.
 
 Theory stations
   Run ./ask and answer each question. On success it prints the flag.

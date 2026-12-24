@@ -108,3 +108,19 @@ Submitting
 
 See also: inside-tar/ for a minimal skeleton, and linux-basics-i/build for a
 full multi-station example with compiled checkers.
+
+Per-lab flags and passwords (recommended)
+  Hackploy gives every lab its own SSH password (set with chpasswd after the
+  container starts) and, when hackploy.json has "dynamic_flags": true, a
+  secret salt in HACKPLOY_FLAG_SALT.
+  - In entrypoint.sh, write the salt to /etc/hackploy-lab/salt
+    (root:hpflag 0440) and unset it before exec'ing your service.
+  - Print flags through tools/hpflag.h (see linux-basics-i): CN{inner} becomes
+    CN{inner_<8 hex>}, unique to that lab. Install checker/ask root:hpflag 2111.
+  - Without a salt the base flag is printed, so the pack still works on older
+    Hackploy versions.
+  - Labs run with a 256 process limit and without NET_RAW/SYS_ADMIN/NET_ADMIN.
+
+Hub listing
+  Add the package folder name to challenges/index.json ("packages" array).
+  The Hub reads that file first (no GitHub API rate limit).

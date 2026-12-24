@@ -2,7 +2,7 @@
  * Theory quiz binary. Built with generated ask_data.h providing:
  *   N_QUESTIONS, Q_TEXTS[], A_HASHES[] (sha256 of normalized answers),
  *   FLAG_XOR_HEX / FLAG_LEN (XOR with sha256 of pipe-joined normalized answers).
- * Mode 111 execute-only after install.
+ * Installed root:hpflag mode 2111 (execute-only, setgid; see hpflag.h).
  */
 #include <ctype.h>
 #include <stdio.h>
@@ -10,6 +10,7 @@
 #include <string.h>
 #include <openssl/sha.h>
 #include "ask_data.h"
+#include "hpflag.h"
 
 static void normalize(const char *in, char *out, size_t out_sz) {
   size_t i = 0, j = 0;
@@ -96,9 +97,10 @@ int main(void) {
   }
 
   puts("All answers accepted.");
-  fputs("FLAG: ", stdout);
+  unsigned char flag[FLAG_LEN];
   for (int i = 0; i < FLAG_LEN; i++)
-    putchar((char)(xored[i] ^ key[i % SHA256_DIGEST_LENGTH]));
-  putchar('\n');
+    flag[i] = xored[i] ^ key[i % SHA256_DIGEST_LENGTH];
+  fputs("FLAG: ", stdout);
+  hpflag_print(flag, FLAG_LEN);
   return 0;
 }
