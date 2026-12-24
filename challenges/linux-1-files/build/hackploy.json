@@ -60,14 +60,14 @@
     {
       "name": "03-rmdir",
       "display_name": "03 · Boʻsh papkalarni tozalash",
-      "description": "cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida",
+      "description": "cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida fayl bor. Faqat boʻsh papkalarni oʻchiring.",
       "difficulty": "medium",
       "section": "06.1 · Yaratish va oʻchirish",
       "flags": [
         {
           "flag": "CN{l1files_rmdir}",
           "points": 100,
-          "description": "cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida",
+          "description": "cleanup/ ichida 8 ta papka bor. Ulardan baʼzilari boʻsh, baʼzilarida fayl bor. Faqat boʻsh papkalarni oʻchiring.",
           "hints": [
             "rmdir cleanup/* (boʻsh boʻlmaganlari uchun xato chiqadi, bu normal)."
           ]
@@ -77,14 +77,14 @@
     {
       "name": "04-mv-rename",
       "display_name": "04 · Qayta nomlash va koʻchirish",
-      "description": "draft_final_v2_REAL_final.txt degan fayl bor. Uni done/ papkasiga",
+      "description": "draft_final_v2_REAL_final.txt degan fayl bor. Uni done/ papkasiga report.txt nomi bilan koʻchiring. Joyida eski nom qolmasin.",
       "difficulty": "easy",
       "section": "06.1 · Yaratish va oʻchirish",
       "flags": [
         {
           "flag": "CN{l1files_mv_rename}",
           "points": 50,
-          "description": "draft_final_v2_REAL_final.txt degan fayl bor. Uni done/ papkasiga",
+          "description": "draft_final_v2_REAL_final.txt degan fayl bor. Uni done/ papkasiga report.txt nomi bilan koʻchiring. Joyida eski nom qolmasin.",
           "hints": [
             "mv draft_final_v2_REAL_final.txt done/report.txt"
           ]
@@ -94,14 +94,14 @@
     {
       "name": "05-cp-recursive",
       "display_name": "05 · Papkaning zaxira nusxasi",
-      "description": "config/ papkasida ichma-ich sozlama fayllari bor. Undan config.bak/",
+      "description": "config/ papkasida ichma-ich sozlama fayllari bor. Undan config.bak/ nomli toʻliq nusxa oling. Asl papka joyida qolsin.",
       "difficulty": "medium",
       "section": "06.1 · Yaratish va oʻchirish",
       "flags": [
         {
           "flag": "CN{l1files_cp_recursive}",
           "points": 100,
-          "description": "config/ papkasida ichma-ich sozlama fayllari bor. Undan config.bak/",
+          "description": "config/ papkasida ichma-ich sozlama fayllari bor. Undan config.bak/ nomli toʻliq nusxa oling. Asl papka joyida qolsin.",
           "hints": [
             "cp oddiy holda papkani nusxalamaydi: -r kerak."
           ]
@@ -111,14 +111,14 @@
     {
       "name": "06-cp-preserve",
       "display_name": "06 · Vaqtni saqlab nusxalash",
-      "description": "evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan",
+      "description": "evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan evidence.copy nomli nusxa oling, lekin nusxaning oʻzgartirilgan vaqti asl fayl bilan bir xil boʻlsin.",
       "difficulty": "medium",
       "section": "06.1 · Yaratish va oʻchirish",
       "flags": [
         {
           "flag": "CN{l1files_cp_preserve}",
           "points": 100,
-          "description": "evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan",
+          "description": "evidence.log 2024-yilda oʻzgartirilgan. Tergovda bu sana muhim. Undan evidence.copy nomli nusxa oling, lekin nusxaning oʻzgartirilgan vaqti asl fayl bilan bir xil boʻlsin.",
           "hints": [
             "cp -p"
           ]
@@ -128,14 +128,14 @@
     {
       "name": "07-symlink-follow",
       "display_name": "07 · Havola zanjiri",
-      "description": "\"current\" bu simvolik havola. U boshqa havolaga, u yana boshqasiga",
+      "description": "\"current\" bu simvolik havola. U boshqa havolaga, u yana boshqasiga ishora qiladi. Zanjir oxirida haqiqiy papka bor.",
       "difficulty": "medium",
       "section": "06.2 · Havolalar",
       "flags": [
         {
           "flag": "CN{l1files_symlink_follow}",
           "points": 100,
-          "description": "\"current\" bu simvolik havola. U boshqa havolaga, u yana boshqasiga",
+          "description": "\"current\" bu simvolik havola. U boshqa havolaga, u yana boshqasiga ishora qiladi. Zanjir oxirida haqiqiy papka bor.",
           "hints": [
             "ls -l current",
             "readlink -f current"
@@ -146,14 +146,14 @@
     {
       "name": "08-symlink-create",
       "display_name": "08 · Yumshoq havola yaratish",
-      "description": "releases/ ichida v1, v2, v3 papkalari bor. \"live\" nomli simvolik",
+      "description": "releases/ ichida v1, v2, v3 papkalari bor. \"live\" nomli simvolik havola yarating, u releases/v3 ga ishora qilsin.",
       "difficulty": "easy",
       "section": "06.2 · Havolalar",
       "flags": [
         {
           "flag": "CN{l1files_symlink_create}",
           "points": 50,
-          "description": "releases/ ichida v1, v2, v3 papkalari bor. \"live\" nomli simvolik",
+          "description": "releases/ ichida v1, v2, v3 papkalari bor. \"live\" nomli simvolik havola yarating, u releases/v3 ga ishora qilsin.",
           "hints": [
             "ln -s releases/v3 live"
           ]
@@ -163,14 +163,14 @@
     {
       "name": "09-hardlink-create",
       "display_name": "09 · Qattiq havola yaratish",
-      "description": "data.db uchun backup.db nomli qattiq havola (hard link) yarating.",
+      "description": "data.db uchun backup.db nomli qattiq havola (hard link) yarating. Qattiq havola nusxa emas: ikkala nom bitta inode ga ishora qiladi.",
       "difficulty": "medium",
       "section": "06.2 · Havolalar",
       "flags": [
         {
           "flag": "CN{l1files_hardlink_create}",
           "points": 100,
-          "description": "data.db uchun backup.db nomli qattiq havola (hard link) yarating.",
+          "description": "data.db uchun backup.db nomli qattiq havola (hard link) yarating. Qattiq havola nusxa emas: ikkala nom bitta inode ga ishora qiladi.",
           "hints": [
             "ln data.db backup.db (-s siz)",
             "ls -li bilan inode raqamlarini solishtiring."
@@ -181,14 +181,14 @@
     {
       "name": "10-link-count",
       "display_name": "10 · Uchta nomli fayl",
-      "description": "files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami",
+      "description": "files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami uchta nomi (qattiq havolasi) bor: biri shu yerda, ikkitasi boshqa joyda.",
       "difficulty": "medium",
       "section": "06.2 · Havolalar",
       "flags": [
         {
           "flag": "CN{l1files_link_count}",
           "points": 100,
-          "description": "files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami",
+          "description": "files/ ichida bir nechta fayl bor. Ulardan bittasining tizimda jami uchta nomi (qattiq havolasi) bor: biri shu yerda, ikkitasi boshqa joyda.",
           "hints": [
             "ls -l files"
           ]
@@ -198,14 +198,14 @@
     {
       "name": "11-broken-link",
       "display_name": "11 · Uzilgan havola",
-      "description": "plugins/ ichida 20 ta simvolik havola bor. Ulardan bittasi mavjud",
+      "description": "plugins/ ichida 20 ta simvolik havola bor. Ulardan bittasi mavjud boʻlmagan faylga ishora qiladi (uzilgan havola).",
       "difficulty": "medium",
       "section": "06.2 · Havolalar",
       "flags": [
         {
           "flag": "CN{l1files_broken_link}",
           "points": 100,
-          "description": "plugins/ ichida 20 ta simvolik havola bor. Ulardan bittasi mavjud",
+          "description": "plugins/ ichida 20 ta simvolik havola bor. Ulardan bittasi mavjud boʻlmagan faylga ishora qiladi (uzilgan havola).",
           "hints": [
             "ls -l plugins da qizil rangdagisi.",
             "find plugins -xtype l"
@@ -216,28 +216,28 @@
     {
       "name": "12-links-quiz",
       "display_name": "12 · Havolalar testi",
-      "description": "Yumshoq va qattiq havolalar haqida. Javoblar qisqa: \"yumshoq\",",
+      "description": "Yumshoq va qattiq havolalar haqida. Javoblar qisqa: \"yumshoq\", \"qattiq\", \"ha\", \"yoʻq\" yoki buyruq.",
       "difficulty": "medium",
       "section": "06.2 · Havolalar",
       "flags": [
         {
           "flag": "CN{l1files_links_quiz}",
           "points": 100,
-          "description": "Yumshoq va qattiq havolalar haqida. Javoblar qisqa: \"yumshoq\","
+          "description": "Yumshoq va qattiq havolalar haqida. Javoblar qisqa: \"yumshoq\", \"qattiq\", \"ha\", \"yoʻq\" yoki buyruq."
         }
       ]
     },
     {
       "name": "13-glob-count",
       "display_name": "13 · Nechta fayl mos keladi?",
-      "description": "logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor:",
+      "description": "logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor: app-2025-MM-DD.log",
       "difficulty": "medium",
       "section": "06.3 · Joker belgilar",
       "flags": [
         {
           "flag": "CN{l1files_glob_count}",
           "points": 100,
-          "description": "logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor:",
+          "description": "logs/ ichida 2025-yilning barcha oylari uchun jurnallar bor: app-2025-MM-DD.log",
           "hints": [
             "ls logs/app-2025-0[1-6]-*.log | wc -l"
           ]
@@ -264,14 +264,14 @@
     {
       "name": "15-glob-class",
       "display_name": "15 · Belgilar sinfi",
-      "description": "inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha",
+      "description": "inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha fayllarni (masalan 7-invoice.pdf) archive/ papkasiga koʻchiring. Harf bilan boshlanadiganlar joyida qolsin.",
       "difficulty": "medium",
       "section": "06.3 · Joker belgilar",
       "flags": [
         {
           "flag": "CN{l1files_glob_class}",
           "points": 100,
-          "description": "inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha",
+          "description": "inbox/ ichida turli fayllar bor. Raqam bilan boshlanadigan barcha fayllarni (masalan 7-invoice.pdf) archive/ papkasiga koʻchiring. Harf bilan boshlanadiganlar joyida qolsin.",
           "hints": [
             "mv inbox/[0-9]* archive/"
           ]
@@ -281,14 +281,14 @@
     {
       "name": "16-brace",
       "display_name": "16 · Figurali qavslar",
-      "description": "months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt,",
+      "description": "months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt, report-02.txt ... report-12.txt. Bitta buyruq bilan.",
       "difficulty": "easy",
       "section": "06.3 · Joker belgilar",
       "flags": [
         {
           "flag": "CN{l1files_brace}",
           "points": 50,
-          "description": "months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt,",
+          "description": "months/ papkasi ichida 12 ta boʻsh fayl yarating: report-01.txt, report-02.txt ... report-12.txt. Bitta buyruq bilan.",
           "hints": [
             "touch months/report-{01..12}.txt"
           ]
@@ -315,14 +315,14 @@
     {
       "name": "18-find-name",
       "display_name": "18 · find: nomi boʻyicha",
-      "description": "Tizimning qayeridadir \"wallet.backup\" nomli fayl bor. Kalit soʻz uning",
+      "description": "Tizimning qayeridadir \"wallet.backup\" nomli fayl bor. Kalit soʻz uning ichida. Butun tizimni qidiring. Ruxsat yoʻq papkalar haqidagi xatolarni 2>/dev/null bilan yashiring.",
       "difficulty": "easy",
       "section": "06.4 · Fayllarni topish",
       "flags": [
         {
           "flag": "CN{l1files_find_name}",
           "points": 50,
-          "description": "Tizimning qayeridadir \"wallet.backup\" nomli fayl bor. Kalit soʻz uning",
+          "description": "Tizimning qayeridadir \"wallet.backup\" nomli fayl bor. Kalit soʻz uning ichida. Butun tizimni qidiring. Ruxsat yoʻq papkalar haqidagi xatolarni 2>/dev/null bilan yashiring.",
           "hints": [
             "find / -name wallet.backup 2>/dev/null"
           ]
@@ -332,14 +332,14 @@
     {
       "name": "19-find-size",
       "display_name": "19 · find: hajmi boʻyicha",
-      "description": "haystack/ ichida 500 ta fayl bor. Kerakligi aynan 1337 bayt.",
+      "description": "haystack/ ichida 500 ta fayl bor. Kerakligi aynan 1337 bayt. Kalit soʻz uning birinchi qatorida.",
       "difficulty": "medium",
       "section": "06.4 · Fayllarni topish",
       "flags": [
         {
           "flag": "CN{l1files_find_size}",
           "points": 100,
-          "description": "haystack/ ichida 500 ta fayl bor. Kerakligi aynan 1337 bayt.",
+          "description": "haystack/ ichida 500 ta fayl bor. Kerakligi aynan 1337 bayt. Kalit soʻz uning birinchi qatorida.",
           "hints": [
             "find haystack -size 1337c",
             "c bayt degani."
@@ -350,14 +350,14 @@
     {
       "name": "20-find-owner",
       "display_name": "20 · find: egasi boʻyicha",
-      "description": "Tizimda \"deploy\" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli",
+      "description": "Tizimda \"deploy\" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli bitta fayl qoldirgan. Kalit soʻz oʻsha faylda.",
       "difficulty": "medium",
       "section": "06.4 · Fayllarni topish",
       "flags": [
         {
           "flag": "CN{l1files_find_owner}",
           "points": 100,
-          "description": "Tizimda \"deploy\" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli",
+          "description": "Tizimda \"deploy\" nomli foydalanuvchi bor. U /var ichida oʻziga tegishli bitta fayl qoldirgan. Kalit soʻz oʻsha faylda.",
           "hints": [
             "find /var -user deploy 2>/dev/null"
           ]
@@ -367,14 +367,14 @@
     {
       "name": "21-find-mtime",
       "display_name": "21 · find: vaqti boʻyicha",
-      "description": "reports/ ichidagi 200 ta fayl bir necha oy oldin oʻzgartirilgan. Faqat",
+      "description": "reports/ ichidagi 200 ta fayl bir necha oy oldin oʻzgartirilgan. Faqat bittasi soʻnggi 7 kun ichida oʻzgartirilgan. Kalit soʻz oʻshanda.",
       "difficulty": "medium",
       "section": "06.4 · Fayllarni topish",
       "flags": [
         {
           "flag": "CN{l1files_find_mtime}",
           "points": 100,
-          "description": "reports/ ichidagi 200 ta fayl bir necha oy oldin oʻzgartirilgan. Faqat",
+          "description": "reports/ ichidagi 200 ta fayl bir necha oy oldin oʻzgartirilgan. Faqat bittasi soʻnggi 7 kun ichida oʻzgartirilgan. Kalit soʻz oʻshanda.",
           "hints": [
             "find reports -mtime -7"
           ]
@@ -384,14 +384,14 @@
     {
       "name": "22-find-exec",
       "display_name": "22 · find -exec",
-      "description": "etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan",
+      "description": "etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan faqat bittasida \"secret=\" degan qator bor.",
       "difficulty": "hard",
       "section": "06.4 · Fayllarni topish",
       "flags": [
         {
           "flag": "CN{l1files_find_exec}",
           "points": 150,
-          "description": "etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan",
+          "description": "etc-copy/ ichida 80 ta .conf fayl bor, ichma-ich papkalarda. Ulardan faqat bittasida \"secret=\" degan qator bor.",
           "hints": [
             "find etc-copy -name '*.conf' -exec grep -H secret= {} \\\\;"
           ]
@@ -401,14 +401,14 @@
     {
       "name": "23-locate",
       "display_name": "23 · locate: tez qidiruv",
-      "description": "locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini",
+      "description": "locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini qidiradi, shuning uchun juda tez.",
       "difficulty": "easy",
       "section": "06.4 · Fayllarni topish",
       "flags": [
         {
           "flag": "CN{l1files_locate}",
           "points": 50,
-          "description": "locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini",
+          "description": "locate butun diskni emas, oldindan tuzilgan maʼlumotlar bazasini qidiradi, shuning uchun juda tez.",
           "hints": [
             "locate orbital-notes"
           ]

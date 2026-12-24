@@ -25,28 +25,28 @@
     {
       "name": "01-fhs-map",
       "display_name": "01 · FHS xaritasi",
-      "description": "Har bir narsa qaysi katalogda saqlanadi? Javobni yoʻl koʻrinishida",
+      "description": "Har bir narsa qaysi katalogda saqlanadi? Javobni yoʻl koʻrinishida yozing, masalan /etc",
       "difficulty": "easy",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_fhs_map}",
           "points": 50,
-          "description": "Har bir narsa qaysi katalogda saqlanadi? Javobni yoʻl koʻrinishida"
+          "description": "Har bir narsa qaysi katalogda saqlanadi? Javobni yoʻl koʻrinishida yozing, masalan /etc"
         }
       ]
     },
     {
       "name": "02-etc-config",
       "display_name": "02 · /etc dagi sozlama",
-      "description": "\"radar\" xizmati oʻrnatilgan. Uning sozlama fayli tizim sozlamalari",
+      "description": "\"radar\" xizmati oʻrnatilgan. Uning sozlama fayli tizim sozlamalari saqlanadigan katalogda, \"radar\" nomli papkada.",
       "difficulty": "easy",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_etc_config}",
           "points": 50,
-          "description": "\"radar\" xizmati oʻrnatilgan. Uning sozlama fayli tizim sozlamalari",
+          "description": "\"radar\" xizmati oʻrnatilgan. Uning sozlama fayli tizim sozlamalari saqlanadigan katalogda, \"radar\" nomli papkada.",
           "hints": [
             "ls /etc/radar"
           ]
@@ -56,14 +56,14 @@
     {
       "name": "03-var-log",
       "display_name": "03 · /var/log dagi jurnal",
-      "description": "radar xizmati oʻz jurnalini jurnallar saqlanadigan standart joyga",
+      "description": "radar xizmati oʻz jurnalini jurnallar saqlanadigan standart joyga yozadi. Jurnaldagi yagona ERROR qatorida kalit soʻz bor.",
       "difficulty": "easy",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_var_log}",
           "points": 50,
-          "description": "radar xizmati oʻz jurnalini jurnallar saqlanadigan standart joyga",
+          "description": "radar xizmati oʻz jurnalini jurnallar saqlanadigan standart joyga yozadi. Jurnaldagi yagona ERROR qatorida kalit soʻz bor.",
           "hints": [
             "/var/log/radar/ ichiga qarang.",
             "grep ERROR"
@@ -74,28 +74,28 @@
     {
       "name": "04-opt-app",
       "display_name": "04 · /opt dagi dastur",
-      "description": "Qoʻshimcha dasturlar uchun ajratilgan katalogda \"radar-pro\" turibdi.",
+      "description": "Qoʻshimcha dasturlar uchun ajratilgan katalogda \"radar-pro\" turibdi. Uning VERSION faylini toping.",
       "difficulty": "easy",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_opt_app}",
           "points": 50,
-          "description": "Qoʻshimcha dasturlar uchun ajratilgan katalogda \"radar-pro\" turibdi."
+          "description": "Qoʻshimcha dasturlar uchun ajratilgan katalogda \"radar-pro\" turibdi. Uning VERSION faylini toping."
         }
       ]
     },
     {
       "name": "05-srv-web",
       "display_name": "05 · /srv dagi sayt",
-      "description": "Server beradigan fayllar uchun alohida katalog bor. U yerda veb sayt",
+      "description": "Server beradigan fayllar uchun alohida katalog bor. U yerda veb sayt fayllari turibdi. index.html ichidagi HTML izohda kalit soʻz bor.",
       "difficulty": "easy",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_srv_web}",
           "points": 50,
-          "description": "Server beradigan fayllar uchun alohida katalog bor. U yerda veb sayt",
+          "description": "Server beradigan fayllar uchun alohida katalog bor. U yerda veb sayt fayllari turibdi. index.html ichidagi HTML izohda kalit soʻz bor.",
           "hints": [
             "/srv/www",
             "HTML izoh <!-- --> koʻrinishida boʻladi."
@@ -106,14 +106,14 @@
     {
       "name": "06-tmp-leftover",
       "display_name": "06 · /tmp da qolib ketgan fayl",
-      "description": "/tmp hamma foydalanuvchilar uchun umumiy. Kimdir u yerda yashirin papka",
+      "description": "/tmp hamma foydalanuvchilar uchun umumiy. Kimdir u yerda yashirin papka qoldirib ketgan va ichida eski zaxira (backup) fayli bor.",
       "difficulty": "medium",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_tmp_leftover}",
           "points": 100,
-          "description": "/tmp hamma foydalanuvchilar uchun umumiy. Kimdir u yerda yashirin papka",
+          "description": "/tmp hamma foydalanuvchilar uchun umumiy. Kimdir u yerda yashirin papka qoldirib ketgan va ichida eski zaxira (backup) fayli bor.",
           "hints": [
             "ls -la /tmp",
             "Nuqta bilan boshlanadigan papkaga kiring."
@@ -124,14 +124,14 @@
     {
       "name": "07-proc-self",
       "display_name": "07 · /proc: jarayon haqida",
-      "description": "/proc dagi har bir raqamli papka bitta jarayon. /proc/self esa joriy",
+      "description": "/proc dagi har bir raqamli papka bitta jarayon. /proc/self esa joriy jarayonning oʻzi.",
       "difficulty": "medium",
       "section": "04 · Linux fayl tizimi",
       "flags": [
         {
           "flag": "CN{l1env_proc_self}",
           "points": 100,
-          "description": "/proc dagi har bir raqamli papka bitta jarayon. /proc/self esa joriy",
+          "description": "/proc dagi har bir raqamli papka bitta jarayon. /proc/self esa joriy jarayonning oʻzi.",
           "hints": [
             "cat /proc/self/cmdline | tr '\\\\0' ' '",
             "Dastur sizdan --proc variantini kutadi."
@@ -142,14 +142,14 @@
     {
       "name": "08-which-shell",
       "display_name": "08 · Qaysi qobiqdaman?",
-      "description": "Siz hozir qaysi qobiqdan foydalanyapsiz? Buni SHELL oʻzgaruvchisi",
+      "description": "Siz hozir qaysi qobiqdan foydalanyapsiz? Buni SHELL oʻzgaruvchisi koʻrsatadi.",
       "difficulty": "easy",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_which_shell}",
           "points": 50,
-          "description": "Siz hozir qaysi qobiqdan foydalanyapsiz? Buni SHELL oʻzgaruvchisi",
+          "description": "Siz hozir qaysi qobiqdan foydalanyapsiz? Buni SHELL oʻzgaruvchisi koʻrsatadi.",
           "hints": [
             "echo $SHELL"
           ]
@@ -159,14 +159,14 @@
     {
       "name": "09-env-hunt",
       "display_name": "09 · Muhit oʻzgaruvchisini qidirish",
-      "description": "Kirish paytida qobiqqa RADAR_ bilan boshlanadigan bir nechta oʻzgaruvchi",
+      "description": "Kirish paytida qobiqqa RADAR_ bilan boshlanadigan bir nechta oʻzgaruvchi yuklanadi. Ulardan faqat bittasining qiymati \"key:\" bilan boshlanadi.",
       "difficulty": "easy",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_env_hunt}",
           "points": 50,
-          "description": "Kirish paytida qobiqqa RADAR_ bilan boshlanadigan bir nechta oʻzgaruvchi",
+          "description": "Kirish paytida qobiqqa RADAR_ bilan boshlanadigan bir nechta oʻzgaruvchi yuklanadi. Ulardan faqat bittasining qiymati \"key:\" bilan boshlanadi.",
           "hints": [
             "env | grep RADAR_"
           ]
@@ -194,14 +194,14 @@
     {
       "name": "11-alias",
       "display_name": "11 · Taxallus yaratish",
-      "description": "Har safar ls -la yozish zerikarli. Topshiriq: \"lsa\" nomli taxallus",
+      "description": "Har safar ls -la yozish zerikarli. Topshiriq: \"lsa\" nomli taxallus (alias) yarating, u ls -la ni bajarsin va har bir yangi bash da ishlasin.",
       "difficulty": "medium",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_alias}",
           "points": 100,
-          "description": "Har safar ls -la yozish zerikarli. Topshiriq: \"lsa\" nomli taxallus",
+          "description": "Har safar ls -la yozish zerikarli. Topshiriq: \"lsa\" nomli taxallus (alias) yarating, u ls -la ni bajarsin va har bir yangi bash da ishlasin.",
           "hints": [
             "alias lsa='ls -la'",
             "Doimiy boʻlishi uchun ~/.bashrc ga yozing."
@@ -212,14 +212,14 @@
     {
       "name": "12-history",
       "display_name": "12 · Buyruqlar tarixi",
-      "description": "Bu hisobdan oldin admin foydalangan. U maʼlumotlar bazasiga ulanishda",
+      "description": "Bu hisobdan oldin admin foydalangan. U maʼlumotlar bazasiga ulanishda parolni toʻgʻridan-toʻgʻri buyruq qatoriga yozib yuborgan. Qobiq esa har bir buyruqni tarixga saqlaydi.",
       "difficulty": "medium",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_history}",
           "points": 100,
-          "description": "Bu hisobdan oldin admin foydalangan. U maʼlumotlar bazasiga ulanishda",
+          "description": "Bu hisobdan oldin admin foydalangan. U maʼlumotlar bazasiga ulanishda parolni toʻgʻridan-toʻgʻri buyruq qatoriga yozib yuborgan. Qobiq esa har bir buyruqni tarixga saqlaydi.",
           "hints": [
             "history yoki cat ~/.bash_history",
             "mysql buyrugʻidagi -p dan keyingi qism."
@@ -230,14 +230,14 @@
     {
       "name": "13-path-add",
       "display_name": "13 · Dasturni PATH ga qoʻshish",
-      "description": "bin/ papkasida \"scanner\" dasturi bor. Hozir uni faqat toʻliq yoʻl bilan",
+      "description": "bin/ papkasida \"scanner\" dasturi bor. Hozir uni faqat toʻliq yoʻl bilan ishga tushirish mumkin.",
       "difficulty": "medium",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_path_add}",
           "points": 100,
-          "description": "bin/ papkasida \"scanner\" dasturi bor. Hozir uni faqat toʻliq yoʻl bilan",
+          "description": "bin/ papkasida \"scanner\" dasturi bor. Hozir uni faqat toʻliq yoʻl bilan ishga tushirish mumkin.",
           "hints": [
             "export PATH=\"$PATH:$HOME/challenges/...../bin\"",
             "~/.bashrc ga yozing va yangi bash oching."
@@ -248,14 +248,14 @@
     {
       "name": "14-path-order",
       "display_name": "14 · PATH tartibi",
-      "description": "Tizimda \"status\" nomli ikkita dastur bor. Qobiq PATH dagi kataloglarni",
+      "description": "Tizimda \"status\" nomli ikkita dastur bor. Qobiq PATH dagi kataloglarni chapdan oʻngga qidiradi va birinchi topganini ishga tushiradi.",
       "difficulty": "medium",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_path_order}",
           "points": 100,
-          "description": "Tizimda \"status\" nomli ikkita dastur bor. Qobiq PATH dagi kataloglarni",
+          "description": "Tizimda \"status\" nomli ikkita dastur bor. Qobiq PATH dagi kataloglarni chapdan oʻngga qidiradi va birinchi topganini ishga tushiradi.",
           "hints": [
             "echo $PATH",
             "which status"
@@ -266,14 +266,14 @@
     {
       "name": "15-set-x",
       "display_name": "15 · set -x bilan disk raskadrovka",
-      "description": "build-key.sh kalit soʻzni bir necha qadamda yigʻadi, lekin oxirida",
+      "description": "build-key.sh kalit soʻzni bir necha qadamda yigʻadi, lekin oxirida uni chiqarmasdan oʻchirib yuboradi.",
       "difficulty": "hard",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_set_x}",
           "points": 150,
-          "description": "build-key.sh kalit soʻzni bir necha qadamda yigʻadi, lekin oxirida",
+          "description": "build-key.sh kalit soʻzni bir necha qadamda yigʻadi, lekin oxirida uni chiqarmasdan oʻchirib yuboradi.",
           "hints": [
             "bash -x build-key.sh"
           ]
@@ -283,14 +283,14 @@
     {
       "name": "16-os-release",
       "display_name": "16 · Distributiv versiyasi",
-      "description": "Bu lab qaysi distributivda ishlayapti? Distributiv haqidagi maʼlumot",
+      "description": "Bu lab qaysi distributivda ishlayapti? Distributiv haqidagi maʼlumot /etc ichidagi bir faylda saqlanadi.",
       "difficulty": "easy",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_os_release}",
           "points": 50,
-          "description": "Bu lab qaysi distributivda ishlayapti? Distributiv haqidagi maʼlumot",
+          "description": "Bu lab qaysi distributivda ishlayapti? Distributiv haqidagi maʼlumot /etc ichidagi bir faylda saqlanadi.",
           "hints": [
             "cat /etc/os-release"
           ]
@@ -300,28 +300,28 @@
     {
       "name": "17-etc-issue",
       "display_name": "17 · /etc/issue",
-      "description": "/etc/issue dagi matn konsolda kirishdan oldin koʻrsatiladi. Bu labda",
+      "description": "/etc/issue dagi matn konsolda kirishdan oldin koʻrsatiladi. Bu labda admin unga eslatma qoldirgan.",
       "difficulty": "easy",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_etc_issue}",
           "points": 50,
-          "description": "/etc/issue dagi matn konsolda kirishdan oldin koʻrsatiladi. Bu labda"
+          "description": "/etc/issue dagi matn konsolda kirishdan oldin koʻrsatiladi. Bu labda admin unga eslatma qoldirgan."
         }
       ]
     },
     {
       "name": "18-env-quiz",
       "display_name": "18 · Muhit testi",
-      "description": "Muhit, tarix va tizim maʼlumoti haqida savollar. Javob buyruq yoki",
+      "description": "Muhit, tarix va tizim maʼlumoti haqida savollar. Javob buyruq yoki fayl nomi.",
       "difficulty": "medium",
       "section": "05 · Linux muhiti",
       "flags": [
         {
           "flag": "CN{l1env_env_quiz}",
           "points": 100,
-          "description": "Muhit, tarix va tizim maʼlumoti haqida savollar. Javob buyruq yoki"
+          "description": "Muhit, tarix va tizim maʼlumoti haqida savollar. Javob buyruq yoki fayl nomi."
         }
       ]
     }

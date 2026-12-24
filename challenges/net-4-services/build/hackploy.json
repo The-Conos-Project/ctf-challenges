@@ -40,14 +40,14 @@
     {
       "name": "02-read-rules",
       "display_name": "02 · Qoidalarni oʻqish",
-      "description": "server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat",
+      "description": "server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat 10.20.0.0/16 tarmogʻidan ulanish mumkin?",
       "difficulty": "medium",
       "section": "02-03 · iptables qoidalari",
       "flags": [
         {
           "flag": "CN{net4_read_rules}",
           "points": 100,
-          "description": "server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat",
+          "description": "server.rules bu iptables-save chiqishi. Qaysi TCP portga faqat 10.20.0.0/16 tarmogʻidan ulanish mumkin?",
           "hints": [
             "grep -- '-s 10.20.0.0/16' server.rules"
           ]
@@ -57,14 +57,14 @@
     {
       "name": "03-rule-order",
       "display_name": "03 · Qoidalar tartibi",
-      "description": "iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan",
+      "description": "iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan qoida hal qiladi. order.rules ni oʻqing va har bir paket bilan nima boʻlishini ayting: accept, drop yoki reject.",
       "difficulty": "hard",
       "section": "02-03 · iptables qoidalari",
       "flags": [
         {
           "flag": "CN{net4_rule_order}",
           "points": 150,
-          "description": "iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan"
+          "description": "iptables qoidalarni yuqoridan pastga tekshiradi va birinchi mos kelgan qoida hal qiladi. order.rules ni oʻqing va har bir paket bilan nima boʻlishini ayting: accept, drop yoki reject."
         }
       ]
     },
@@ -90,14 +90,14 @@
     {
       "name": "05-fix-order",
       "display_name": "05 · Buzuq tartibni tuzatish",
-      "description": "Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga",
+      "description": "Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga ochilib ketdi. Qoidalar toʻgʻri, faqat tartibi notoʻgʻri.",
       "difficulty": "medium",
       "section": "02-03 · iptables qoidalari",
       "flags": [
         {
           "flag": "CN{net4_fix_order}",
           "points": 100,
-          "description": "Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga",
+          "description": "Admin broken.v4 ni yozdi, lekin SSH ishlamay qoldi, MySQL esa hammaga ochilib ketdi. Qoidalar toʻgʻri, faqat tartibi notoʻgʻri.",
           "hints": [
             "Umumiy DROP qoidasi aniq ACCEPT qoidalaridan keyin turishi kerak.",
             "fwsim broken.v4 eth0 tcp 10.1.2.3 22"
@@ -136,28 +136,28 @@
     {
       "name": "08-systemd-quiz",
       "display_name": "08 · systemctl va target lar",
-      "description": "Xizmatlarni boshqarish. Buyruqlarni sudo siz, xizmat nomi sifatida",
+      "description": "Xizmatlarni boshqarish. Buyruqlarni sudo siz, xizmat nomi sifatida ssh dan foydalanib yozing.",
       "difficulty": "medium",
       "section": "05-06 · Xizmatlar: systemd va SSH",
       "flags": [
         {
           "flag": "CN{net4_systemd_quiz}",
           "points": 100,
-          "description": "Xizmatlarni boshqarish. Buyruqlarni sudo siz, xizmat nomi sifatida"
+          "description": "Xizmatlarni boshqarish. Buyruqlarni sudo siz, xizmat nomi sifatida ssh dan foydalanib yozing."
         }
       ]
     },
     {
       "name": "09-unit-read",
       "display_name": "09 · Unit faylini oʻqish",
-      "description": "collector.service ni oʻqing. Xizmat qaysi foydalanuvchi nomidan",
+      "description": "collector.service ni oʻqing. Xizmat qaysi foydalanuvchi nomidan ishlaydi? Kalit soʻz: foydalanuvchi nomi.",
       "difficulty": "easy",
       "section": "05-06 · Xizmatlar: systemd va SSH",
       "flags": [
         {
           "flag": "CN{net4_unit_read}",
           "points": 50,
-          "description": "collector.service ni oʻqing. Xizmat qaysi foydalanuvchi nomidan",
+          "description": "collector.service ni oʻqing. Xizmat qaysi foydalanuvchi nomidan ishlaydi? Kalit soʻz: foydalanuvchi nomi.",
           "hints": [
             "grep User= collector.service"
           ]
@@ -203,14 +203,14 @@
     {
       "name": "12-http-server",
       "display_name": "12 · Python veb server",
-      "description": "share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan",
+      "description": "share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan veb serverini 127.0.0.1:8000 da share/ papkasidan ishga tushiring (fonda, & bilan), keyin ./verify ni ishga tushiring.",
       "difficulty": "medium",
       "section": "07 · HTTP xizmati",
       "flags": [
         {
           "flag": "CN{net4_http_server}",
           "points": 100,
-          "description": "share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan",
+          "description": "share/ papkasidagi fayllarni tarmoqqa chiqaring: Python ning oʻrnatilgan veb serverini 127.0.0.1:8000 da share/ papkasidan ishga tushiring (fonda, & bilan), keyin ./verify ni ishga tushiring.",
           "hints": [
             "python3 -m http.server 8000 --bind 127.0.0.1 --directory share &",
             "Toʻxtatish: kill %1 yoki pkill -f http.server"
@@ -221,14 +221,14 @@
     {
       "name": "13-no-curl",
       "display_name": "13 · curl va wget siz yuklab olish",
-      "description": "Bu labda curl ham, wget ham yoʻq (which curl). Lekin",
+      "description": "Bu labda curl ham, wget ham yoʻq (which curl). Lekin http://127.0.0.1:8081/agent.sh ni yuklab olib ishga tushirish kerak.",
       "difficulty": "hard",
       "section": "18 · Fayl uzatish",
       "flags": [
         {
           "flag": "CN{net4_no_curl}",
           "points": 150,
-          "description": "Bu labda curl ham, wget ham yoʻq (which curl). Lekin",
+          "description": "Bu labda curl ham, wget ham yoʻq (which curl). Lekin http://127.0.0.1:8081/agent.sh ni yuklab olib ishga tushirish kerak.",
           "hints": [
             "python3 -c \"import urllib.request as u; open('agent.sh','wb').write(u.urlopen('http://127.0.0.1:8081/agent.sh').read())\"",
             "exec 3<>/dev/tcp/127.0.0.1/8081; printf 'GET /agent.sh HTTP/1.0\\\\r\\\\n\\\\r\\\\n' >&3; cat <&3"
@@ -239,14 +239,14 @@
     {
       "name": "14-verify-transfer",
       "display_name": "14 · Uzatishni tekshirish",
-      "description": "http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python",
+      "description": "http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python urllib bilan). Uzatish buzilmaganini isbotlash uchun uning SHA-256 xeshini radar-tool.sha256 ga sha256sum formatida yozing:",
       "difficulty": "medium",
       "section": "18 · Fayl uzatish",
       "flags": [
         {
           "flag": "CN{net4_verify_transfer}",
           "points": 100,
-          "description": "http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python",
+          "description": "http://127.0.0.1:8081/radar-tool.txt ni shu papkaga yuklab oling (python urllib bilan). Uzatish buzilmaganini isbotlash uchun uning SHA-256 xeshini radar-tool.sha256 ga sha256sum formatida yozing:",
           "hints": [
             "sha256sum radar-tool.txt > radar-tool.sha256",
             "sha256sum -c radar-tool.sha256"
@@ -257,14 +257,14 @@
     {
       "name": "15-tftp-get",
       "display_name": "15 · TFTP: yuklab olish",
-      "description": "TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali",
+      "description": "TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali ishlaydi. Tarmoq qurilmalari sozlamani shunday yuklaydi.",
       "difficulty": "medium",
       "section": "18 · Fayl uzatish",
       "flags": [
         {
           "flag": "CN{net4_tftp_get}",
           "points": 100,
-          "description": "TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali",
+          "description": "TFTP juda oddiy protokol: login yoʻq, papka koʻrish yoʻq, UDP/69 orqali ishlaydi. Tarmoq qurilmalari sozlamani shunday yuklaydi.",
           "hints": [
             "tftp 127.0.0.1 -c get boot-config.txt"
           ]
@@ -274,14 +274,14 @@
     {
       "name": "16-tftp-put",
       "display_name": "16 · TFTP: yuklash",
-      "description": "Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga",
+      "description": "Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga yuklang (masofaviy nom: uploads/router-backup.cfg).",
       "difficulty": "medium",
       "section": "18 · Fayl uzatish",
       "flags": [
         {
           "flag": "CN{net4_tftp_put}",
           "points": 100,
-          "description": "Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga",
+          "description": "Shu papkadagi router-backup.cfg ni TFTP server ga uploads/ papkasiga yuklang (masofaviy nom: uploads/router-backup.cfg).",
           "hints": [
             "tftp 127.0.0.1 -c put router-backup.cfg uploads/router-backup.cfg"
           ]
@@ -291,14 +291,14 @@
     {
       "name": "17-base64-transfer",
       "display_name": "17 · Faqat matn orqali uzatish",
-      "description": "Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat",
+      "description": "Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat matnni nusxalab qoʻyish mumkin. Bunda ikkilik fayl base64 ga aylantirilib, matn sifatida koʻchiriladi va qayta tiklanadi.",
       "difficulty": "hard",
       "section": "18 · Fayl uzatish",
       "flags": [
         {
           "flag": "CN{net4_base64_transfer}",
           "points": 150,
-          "description": "Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat",
+          "description": "Baʼzan faqat terminal oynasi bor: fayl uzatish vositasi yoʻq, faqat matnni nusxalab qoʻyish mumkin. Bunda ikkilik fayl base64 ga aylantirilib, matn sifatida koʻchiriladi va qayta tiklanadi.",
           "hints": [
             "base64 -d tool.b64 > tool.bin",
             "sha256sum -c tool.sha256",

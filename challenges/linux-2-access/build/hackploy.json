@@ -26,14 +26,14 @@
     {
       "name": "01-passwd-home",
       "display_name": "01 · /etc/passwd: uy katalogi",
-      "description": "/etc/passwd da har bir hisob bitta qator, maydonlar \":\" bilan ajratilgan:",
+      "description": "/etc/passwd da har bir hisob bitta qator, maydonlar \":\" bilan ajratilgan: nom:x:UID:GID:izoh:uy_katalogi:qobiq",
       "difficulty": "easy",
       "section": "01.1 · Hisob fayllari",
       "flags": [
         {
           "flag": "CN{l2acc_passwd_home}",
           "points": 50,
-          "description": "/etc/passwd da har bir hisob bitta qator, maydonlar \":\" bilan ajratilgan:",
+          "description": "/etc/passwd da har bir hisob bitta qator, maydonlar \":\" bilan ajratilgan: nom:x:UID:GID:izoh:uy_katalogi:qobiq",
           "hints": [
             "grep svc-radar /etc/passwd"
           ]
@@ -43,14 +43,14 @@
     {
       "name": "02-uid-zero",
       "display_name": "02 · Ikkinchi root",
-      "description": "UID 0 boʻlgan har qanday hisob root huquqiga ega, nomi qanday boʻlishidan",
+      "description": "UID 0 boʻlgan har qanday hisob root huquqiga ega, nomi qanday boʻlishidan qatʼi nazar. Hujumchilar shunday orqa eshik qoldirishni yaxshi koʻradi.",
       "difficulty": "medium",
       "section": "01.1 · Hisob fayllari",
       "flags": [
         {
           "flag": "CN{l2acc_uid_zero}",
           "points": 100,
-          "description": "UID 0 boʻlgan har qanday hisob root huquqiga ega, nomi qanday boʻlishidan",
+          "description": "UID 0 boʻlgan har qanday hisob root huquqiga ega, nomi qanday boʻlishidan qatʼi nazar. Hujumchilar shunday orqa eshik qoldirishni yaxshi koʻradi.",
           "hints": [
             "awk -F: '$3 == 0' /etc/passwd"
           ]
@@ -78,14 +78,14 @@
     {
       "name": "04-id-groups",
       "display_name": "04 · id: asosiy guruh",
-      "description": "id buyrugʻi foydalanuvchining UID, asosiy guruhi (gid) va qoʻshimcha",
+      "description": "id buyrugʻi foydalanuvchining UID, asosiy guruhi (gid) va qoʻshimcha guruhlarini koʻrsatadi.",
       "difficulty": "easy",
       "section": "01.1 · Hisob fayllari",
       "flags": [
         {
           "flag": "CN{l2acc_id_groups}",
           "points": 50,
-          "description": "id buyrugʻi foydalanuvchining UID, asosiy guruhi (gid) va qoʻshimcha",
+          "description": "id buyrugʻi foydalanuvchining UID, asosiy guruhi (gid) va qoʻshimcha guruhlarini koʻrsatadi.",
           "hints": [
             "id builder"
           ]
@@ -95,14 +95,14 @@
     {
       "name": "05-shadow-locked",
       "display_name": "05 · /etc/shadow: qulflangan hisob",
-      "description": "/etc/shadow ni faqat root oʻqiy oladi, shuning uchun admin uning",
+      "description": "/etc/shadow ni faqat root oʻqiy oladi, shuning uchun admin uning nusxasini shadow.copy ga qoʻydi (xeshlar oʻzgartirilgan).",
       "difficulty": "medium",
       "section": "01.1 · Hisob fayllari",
       "flags": [
         {
           "flag": "CN{l2acc_shadow_locked}",
           "points": 100,
-          "description": "/etc/shadow ni faqat root oʻqiy oladi, shuning uchun admin uning",
+          "description": "/etc/shadow ni faqat root oʻqiy oladi, shuning uchun admin uning nusxasini shadow.copy ga qoʻydi (xeshlar oʻzgartirilgan).",
           "hints": [
             "grep ':!\\\\$' shadow.copy"
           ]
@@ -126,14 +126,14 @@
     {
       "name": "07-useradd",
       "display_name": "07 · Foydalanuvchi yaratish",
-      "description": "Sizga cheklangan sudo berilgan: faqat lab- bilan boshlanadigan",
+      "description": "Sizga cheklangan sudo berilgan: faqat lab- bilan boshlanadigan hisoblar uchun. Ruxsatlarni koʻrish: sudo -l",
       "difficulty": "medium",
       "section": "01.2 · Foydalanuvchi va guruhlarni boshqarish",
       "flags": [
         {
           "flag": "CN{l2acc_useradd}",
           "points": 100,
-          "description": "Sizga cheklangan sudo berilgan: faqat lab- bilan boshlanadigan",
+          "description": "Sizga cheklangan sudo berilgan: faqat lab- bilan boshlanadigan hisoblar uchun. Ruxsatlarni koʻrish: sudo -l",
           "hints": [
             "sudo useradd -m -s /bin/bash lab-ali",
             "Tekshirish: getent passwd lab-ali"
@@ -180,14 +180,14 @@
     {
       "name": "10-sudo-l",
       "display_name": "10 · sudo -l va boshqa foydalanuvchi",
-      "description": "sudo faqat root uchun emas: u buyruqni istalgan foydalanuvchi nomidan",
+      "description": "sudo faqat root uchun emas: u buyruqni istalgan foydalanuvchi nomidan bajarishi mumkin, agar sudoers ruxsat bersa.",
       "difficulty": "medium",
       "section": "01.3 · sudo",
       "flags": [
         {
           "flag": "CN{l2acc_sudo_l}",
           "points": 100,
-          "description": "sudo faqat root uchun emas: u buyruqni istalgan foydalanuvchi nomidan",
+          "description": "sudo faqat root uchun emas: u buyruqni istalgan foydalanuvchi nomidan bajarishi mumkin, agar sudoers ruxsat bersa.",
           "hints": [
             "sudo -l",
             "sudo -u vaultkeeper /usr/local/bin/vault-read"
@@ -212,14 +212,14 @@
     {
       "name": "12-world-writable",
       "display_name": "12 · Hamma yoza oladigan fayl",
-      "description": "scripts/ dagi fayllardan bittasiga tizimdagi istalgan foydalanuvchi",
+      "description": "scripts/ dagi fayllardan bittasiga tizimdagi istalgan foydalanuvchi yoza oladi (others uchun w). Bu xavfli: har kim uni oʻzgartira oladi.",
       "difficulty": "easy",
       "section": "02.1 · Ruxsatlar va chmod",
       "flags": [
         {
           "flag": "CN{l2acc_world_writable}",
           "points": 50,
-          "description": "scripts/ dagi fayllardan bittasiga tizimdagi istalgan foydalanuvchi",
+          "description": "scripts/ dagi fayllardan bittasiga tizimdagi istalgan foydalanuvchi yoza oladi (others uchun w). Bu xavfli: har kim uni oʻzgartira oladi.",
           "hints": [
             "ls -l scripts",
             "Oxirgi uchlikda w bormi?"
@@ -230,14 +230,14 @@
     {
       "name": "13-chmod-symbolic",
       "display_name": "13 · chmod: ramziy yozuv",
-      "description": "run.sh ni faqat egasi (siz) ishga tushira olsin: egaga x qoʻshing,",
+      "description": "run.sh ni faqat egasi (siz) ishga tushira olsin: egaga x qoʻshing, guruh va boshqalarga x bermang. Qolgan ruxsatlar oʻzgarmasin.",
       "difficulty": "easy",
       "section": "02.1 · Ruxsatlar va chmod",
       "flags": [
         {
           "flag": "CN{l2acc_chmod_symbolic}",
           "points": 50,
-          "description": "run.sh ni faqat egasi (siz) ishga tushira olsin: egaga x qoʻshing,",
+          "description": "run.sh ni faqat egasi (siz) ishga tushira olsin: egaga x qoʻshing, guruh va boshqalarga x bermang. Qolgan ruxsatlar oʻzgarmasin.",
           "hints": [
             "chmod u+x run.sh"
           ]
@@ -265,14 +265,14 @@
     {
       "name": "15-no-read",
       "display_name": "15 · Oʻqib boʻlmaydigan fayl",
-      "description": "locked.txt sizga tegishli, lekin uning ruxsatlari 000: hech kim oʻqiy",
+      "description": "locked.txt sizga tegishli, lekin uning ruxsatlari 000: hech kim oʻqiy olmaydi. Fayl egasi esa har doim ruxsatlarni oʻzgartira oladi.",
       "difficulty": "easy",
       "section": "02.1 · Ruxsatlar va chmod",
       "flags": [
         {
           "flag": "CN{l2acc_no_read}",
           "points": 50,
-          "description": "locked.txt sizga tegishli, lekin uning ruxsatlari 000: hech kim oʻqiy",
+          "description": "locked.txt sizga tegishli, lekin uning ruxsatlari 000: hech kim oʻqiy olmaydi. Fayl egasi esa har doim ruxsatlarni oʻzgartira oladi.",
           "hints": [
             "chmod u+r locked.txt"
           ]
@@ -282,14 +282,14 @@
     {
       "name": "16-dir-exec",
       "display_name": "16 · Papkadagi x ruxsati",
-      "description": "vault/ papkasidagi fayl nomlarini ls bilan koʻra olasiz, lekin ularni",
+      "description": "vault/ papkasidagi fayl nomlarini ls bilan koʻra olasiz, lekin ularni oʻqiy olmaysiz va cd bilan kira olmaysiz. Papkada r bor, x yoʻq.",
       "difficulty": "medium",
       "section": "02.1 · Ruxsatlar va chmod",
       "flags": [
         {
           "flag": "CN{l2acc_dir_exec}",
           "points": 100,
-          "description": "vault/ papkasidagi fayl nomlarini ls bilan koʻra olasiz, lekin ularni",
+          "description": "vault/ papkasidagi fayl nomlarini ls bilan koʻra olasiz, lekin ularni oʻqiy olmaysiz va cd bilan kira olmaysiz. Papkada r bor, x yoʻq.",
           "hints": [
             "ls -ld vault",
             "chmod u+x vault"
@@ -300,14 +300,14 @@
     {
       "name": "17-umask",
       "display_name": "17 · umask",
-      "description": "umask yangi fayllardan qaysi ruxsatlar olib tashlanishini belgilaydi.",
+      "description": "umask yangi fayllardan qaysi ruxsatlar olib tashlanishini belgilaydi. Odatda 0022: yangi fayllar 644 boʻladi.",
       "difficulty": "hard",
       "section": "02.1 · Ruxsatlar va chmod",
       "flags": [
         {
           "flag": "CN{l2acc_umask}",
           "points": 150,
-          "description": "umask yangi fayllardan qaysi ruxsatlar olib tashlanishini belgilaydi.",
+          "description": "umask yangi fayllardan qaysi ruxsatlar olib tashlanishini belgilaydi. Odatda 0022: yangi fayllar 644 boʻladi.",
           "hints": [
             "666 - 600 = 066, 777 - 700 = 077",
             "echo 'umask 077' >> ~/.bashrc"
@@ -318,14 +318,14 @@
     {
       "name": "18-find-writable",
       "display_name": "18 · Yoza oladigan joylar",
-      "description": "/opt/radar-app root ga tegishli va sizga faqat oʻqish uchun ochiq.",
+      "description": "/opt/radar-app root ga tegishli va sizga faqat oʻqish uchun ochiq. Lekin admin bitta ichki papkani tasodifan hamma yoza oladigan qilib qoʻygan. Bunday joylar imtiyozni oshirishda birinchi tekshiriladi.",
       "difficulty": "medium",
       "section": "02.1 · Ruxsatlar va chmod",
       "flags": [
         {
           "flag": "CN{l2acc_find_writable}",
           "points": 100,
-          "description": "/opt/radar-app root ga tegishli va sizga faqat oʻqish uchun ochiq.",
+          "description": "/opt/radar-app root ga tegishli va sizga faqat oʻqish uchun ochiq. Lekin admin bitta ichki papkani tasodifan hamma yoza oladigan qilib qoʻygan. Bunday joylar imtiyozni oshirishda birinchi tekshiriladi.",
           "hints": [
             "find /opt/radar-app -writable 2>/dev/null"
           ]
@@ -349,14 +349,14 @@
     {
       "name": "20-find-suid",
       "display_name": "20 · setuid fayllarni topish",
-      "description": "setuid biti qoʻyilgan dastur egasining huquqi bilan ishlaydi. passwd,",
+      "description": "setuid biti qoʻyilgan dastur egasining huquqi bilan ishlaydi. passwd, sudo kabi standartlaridan tashqari, tizimda bitta notanish setuid fayl bor.",
       "difficulty": "medium",
       "section": "02.2 · setuid, setgid, sticky bit",
       "flags": [
         {
           "flag": "CN{l2acc_find_suid}",
           "points": 100,
-          "description": "setuid biti qoʻyilgan dastur egasining huquqi bilan ishlaydi. passwd,",
+          "description": "setuid biti qoʻyilgan dastur egasining huquqi bilan ishlaydi. passwd, sudo kabi standartlaridan tashqari, tizimda bitta notanish setuid fayl bor.",
           "hints": [
             "find / -perm -4000 -type f 2>/dev/null"
           ]
@@ -366,14 +366,14 @@
     {
       "name": "21-suid-effect",
       "display_name": "21 · setuid amalda",
-      "description": "/home/vaultkeeper/diary faqat vaultkeeper ga ochiq. Siz uni cat bilan",
+      "description": "/home/vaultkeeper/diary faqat vaultkeeper ga ochiq. Siz uni cat bilan oʻqiy olmaysiz.",
       "difficulty": "medium",
       "section": "02.2 · setuid, setgid, sticky bit",
       "flags": [
         {
           "flag": "CN{l2acc_suid_effect}",
           "points": 100,
-          "description": "/home/vaultkeeper/diary faqat vaultkeeper ga ochiq. Siz uni cat bilan",
+          "description": "/home/vaultkeeper/diary faqat vaultkeeper ga ochiq. Siz uni cat bilan oʻqiy olmaysiz.",
           "hints": [
             "ls -l read-diary",
             "./read-diary"
@@ -384,14 +384,14 @@
     {
       "name": "22-setgid-dir",
       "display_name": "22 · Papkada setgid",
-      "description": "team/ papkasi jamoaviy ish uchun. Unda yaratilgan har bir yangi fayl",
+      "description": "team/ papkasi jamoaviy ish uchun. Unda yaratilgan har bir yangi fayl yaratuvchining emas, papkaning guruhini olishi kerak.",
       "difficulty": "medium",
       "section": "02.2 · setuid, setgid, sticky bit",
       "flags": [
         {
           "flag": "CN{l2acc_setgid_dir}",
           "points": 100,
-          "description": "team/ papkasi jamoaviy ish uchun. Unda yaratilgan har bir yangi fayl",
+          "description": "team/ papkasi jamoaviy ish uchun. Unda yaratilgan har bir yangi fayl yaratuvchining emas, papkaning guruhini olishi kerak.",
           "hints": [
             "chmod g+s team",
             "ls -ld team da guruh x oʻrnida s chiqadi."
@@ -402,14 +402,14 @@
     {
       "name": "23-sticky",
       "display_name": "23 · Sticky bit",
-      "description": "drop/ hamma fayl tashlab keta oladigan umumiy papka boʻlishi kerak",
+      "description": "drop/ hamma fayl tashlab keta oladigan umumiy papka boʻlishi kerak (hamma uchun rwx), lekin hech kim boshqalarning faylini oʻchira olmasin. /tmp aynan shunday ishlaydi.",
       "difficulty": "medium",
       "section": "02.2 · setuid, setgid, sticky bit",
       "flags": [
         {
           "flag": "CN{l2acc_sticky}",
           "points": 100,
-          "description": "drop/ hamma fayl tashlab keta oladigan umumiy papka boʻlishi kerak",
+          "description": "drop/ hamma fayl tashlab keta oladigan umumiy papka boʻlishi kerak (hamma uchun rwx), lekin hech kim boshqalarning faylini oʻchira olmasin. /tmp aynan shunday ishlaydi.",
           "hints": [
             "ls -ld /tmp",
             "chmod 1777 drop"

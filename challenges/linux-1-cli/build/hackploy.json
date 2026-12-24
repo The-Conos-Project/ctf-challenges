@@ -24,28 +24,28 @@
     {
       "name": "01-linux-history",
       "display_name": "01 · Linux tarixi",
-      "description": "Linux qayerdan paydo boʻlgan? Darsdagi tarixni eslang va ./ask savollariga",
+      "description": "Linux qayerdan paydo boʻlgan? Darsdagi tarixni eslang va ./ask savollariga javob bering. Javoblar bitta soʻz yoki ism.",
       "difficulty": "easy",
       "section": "01 · Linuxga kirish",
       "flags": [
         {
           "flag": "CN{l1cli_linux_history}",
           "points": 50,
-          "description": "Linux qayerdan paydo boʻlgan? Darsdagi tarixni eslang va ./ask savollariga"
+          "description": "Linux qayerdan paydo boʻlgan? Darsdagi tarixni eslang va ./ask savollariga javob bering. Javoblar bitta soʻz yoki ism."
         }
       ]
     },
     {
       "name": "02-where-am-i",
       "display_name": "02 · Men qayerdaman?",
-      "description": "tunnels/ ichida koʻp papka bor. Ulardan birida \"you-are-here\" degan fayl",
+      "description": "tunnels/ ichida koʻp papka bor. Ulardan birida \"you-are-here\" degan fayl yotibdi. Oʻsha papkaga cd bilan kiring.",
       "difficulty": "easy",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_where_am_i}",
           "points": 50,
-          "description": "tunnels/ ichida koʻp papka bor. Ulardan birida \"you-are-here\" degan fayl",
+          "description": "tunnels/ ichida koʻp papka bor. Ulardan birida \"you-are-here\" degan fayl yotibdi. Oʻsha papkaga cd bilan kiring.",
           "hints": [
             "cd bilan papkalarga kiring, ls bilan qarang.",
             "Kerakli papkada pwd ni ishga tushiring."
@@ -56,14 +56,14 @@
     {
       "name": "03-dot-slash",
       "display_name": "03 · Dasturni ./ bilan ishga tushirish",
-      "description": "Bu papkada \"opener\" degan dastur bor. Uni shunchaki \"opener\" deb yozsangiz,",
+      "description": "Bu papkada \"opener\" degan dastur bor. Uni shunchaki \"opener\" deb yozsangiz, qobiq topa olmaydi, chunki Linux joriy papkani PATH da qidirmaydi.",
       "difficulty": "easy",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_dot_slash}",
           "points": 50,
-          "description": "Bu papkada \"opener\" degan dastur bor. Uni shunchaki \"opener\" deb yozsangiz,",
+          "description": "Bu papkada \"opener\" degan dastur bor. Uni shunchaki \"opener\" deb yozsangiz, qobiq topa olmaydi, chunki Linux joriy papkani PATH da qidirmaydi.",
           "hints": [
             "Joriy papkadagi dastur oldiga ./ qoʻyiladi."
           ]
@@ -87,14 +87,14 @@
     {
       "name": "05-relative-path",
       "display_name": "05 · Nisbiy yoʻl",
-      "description": "cd start/a/b/c ga kiring va u yerdagi NOTE ni oʻqing. Unda faylga nisbiy",
+      "description": "cd start/a/b/c ga kiring va u yerdagi NOTE ni oʻqing. Unda faylga nisbiy yoʻl yozilgan. Oʻsha yoʻlni aynan c papkasidan turib ishlating.",
       "difficulty": "medium",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_relative_path}",
           "points": 100,
-          "description": "cd start/a/b/c ga kiring va u yerdagi NOTE ni oʻqing. Unda faylga nisbiy",
+          "description": "cd start/a/b/c ga kiring va u yerdagi NOTE ni oʻqing. Unda faylga nisbiy yoʻl yozilgan. Oʻsha yoʻlni aynan c papkasidan turib ishlating.",
           "hints": [
             "../.. ikki daraja yuqori degani."
           ]
@@ -104,28 +104,28 @@
     {
       "name": "06-path-math",
       "display_name": "06 · Yoʻllarni hisoblash",
-      "description": "Kompyutersiz, faqat oʻylab hisoblang: berilgan nisbiy yoʻl qaysi mutlaq",
+      "description": "Kompyutersiz, faqat oʻylab hisoblang: berilgan nisbiy yoʻl qaysi mutlaq yoʻlga olib boradi? Javobni / bilan boshlab yozing.",
       "difficulty": "medium",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_path_math}",
           "points": 100,
-          "description": "Kompyutersiz, faqat oʻylab hisoblang: berilgan nisbiy yoʻl qaysi mutlaq"
+          "description": "Kompyutersiz, faqat oʻylab hisoblang: berilgan nisbiy yoʻl qaysi mutlaq yoʻlga olib boradi? Javobni / bilan boshlab yozing."
         }
       ]
     },
     {
       "name": "07-hidden-files",
       "display_name": "07 · Yashirin fayllar",
-      "description": "Oddiy ls bu papkada faqat bitta faylni koʻrsatadi. Aslida bu yerda",
+      "description": "Oddiy ls bu papkada faqat bitta faylni koʻrsatadi. Aslida bu yerda nuqta bilan boshlanadigan yashirin narsalar ham bor.",
       "difficulty": "easy",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_hidden_files}",
           "points": 50,
-          "description": "Oddiy ls bu papkada faqat bitta faylni koʻrsatadi. Aslida bu yerda",
+          "description": "Oddiy ls bu papkada faqat bitta faylni koʻrsatadi. Aslida bu yerda nuqta bilan boshlanadigan yashirin narsalar ham bor.",
           "hints": [
             "ls ga barcha fayllarni koʻrsatadigan variant bering."
           ]
@@ -135,14 +135,14 @@
     {
       "name": "08-long-listing",
       "display_name": "08 · Uzun roʻyxat: egasi",
-      "description": "files/ ichida 30 ta fayl bor. Ularning hammasi sizga (user) tegishli,",
+      "description": "files/ ichida 30 ta fayl bor. Ularning hammasi sizga (user) tegishli, faqat bittasi root ga tegishli.",
       "difficulty": "easy",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_long_listing}",
           "points": 50,
-          "description": "files/ ichida 30 ta fayl bor. Ularning hammasi sizga (user) tegishli,",
+          "description": "files/ ichida 30 ta fayl bor. Ularning hammasi sizga (user) tegishli, faqat bittasi root ga tegishli.",
           "hints": [
             "ls -l har bir faylning egasini koʻrsatadi."
           ]
@@ -152,14 +152,14 @@
     {
       "name": "09-sizes",
       "display_name": "09 · Eng katta fayl",
-      "description": "logs/ ichidagi fayllardan eng kattasini toping va uni oʻqing.",
+      "description": "logs/ ichidagi fayllardan eng kattasini toping va uni oʻqing. Kalit soʻz oʻsha faylning birinchi qatorida.",
       "difficulty": "medium",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_sizes}",
           "points": 100,
-          "description": "logs/ ichidagi fayllardan eng kattasini toping va uni oʻqing.",
+          "description": "logs/ ichidagi fayllardan eng kattasini toping va uni oʻqing. Kalit soʻz oʻsha faylning birinchi qatorida.",
           "hints": [
             "ls -lhS"
           ]
@@ -169,14 +169,14 @@
     {
       "name": "10-newest-file",
       "display_name": "10 · Eng yangi fayl",
-      "description": "inbox/ ichida 20 ta xat bor. Eng oxirgi oʻzgartirilganini oʻqing:",
+      "description": "inbox/ ichida 20 ta xat bor. Eng oxirgi oʻzgartirilganini oʻqing: kalit soʻz oʻsha yerda.",
       "difficulty": "medium",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_newest_file}",
           "points": 100,
-          "description": "inbox/ ichida 20 ta xat bor. Eng oxirgi oʻzgartirilganini oʻqing:",
+          "description": "inbox/ ichida 20 ta xat bor. Eng oxirgi oʻzgartirilganini oʻqing: kalit soʻz oʻsha yerda.",
           "hints": [
             "ls -lt eng yangisini birinchi qoʻyadi."
           ]
@@ -203,28 +203,28 @@
     {
       "name": "12-cat-parts",
       "display_name": "12 · Boʻlaklarni birlashtirish",
-      "description": "Kalit soʻz uch boʻlakka boʻlingan: part1, part2, part3. cat bir nechta",
+      "description": "Kalit soʻz uch boʻlakka boʻlingan: part1, part2, part3. cat bir nechta faylni ketma-ket chiqara oladi. Uchalasini birga chiqaring va boʻlaklarni qoʻshib yozing (boʻshliqsiz).",
       "difficulty": "easy",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_cat_parts}",
           "points": 50,
-          "description": "Kalit soʻz uch boʻlakka boʻlingan: part1, part2, part3. cat bir nechta"
+          "description": "Kalit soʻz uch boʻlakka boʻlingan: part1, part2, part3. cat bir nechta faylni ketma-ket chiqara oladi. Uchalasini birga chiqaring va boʻlaklarni qoʻshib yozing (boʻshliqsiz)."
         }
       ]
     },
     {
       "name": "13-head-start",
       "display_name": "13 · Fayl boshi",
-      "description": "big.log da 5000 qator bor. Kalit soʻz 3-qatorda. Butun faylni ekranga",
+      "description": "big.log da 5000 qator bor. Kalit soʻz 3-qatorda. Butun faylni ekranga toʻkmasdan faqat boshini koʻring.",
       "difficulty": "easy",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_head_start}",
           "points": 50,
-          "description": "big.log da 5000 qator bor. Kalit soʻz 3-qatorda. Butun faylni ekranga",
+          "description": "big.log da 5000 qator bor. Kalit soʻz 3-qatorda. Butun faylni ekranga toʻkmasdan faqat boshini koʻring.",
           "hints": [
             "head -n 5 big.log"
           ]
@@ -268,14 +268,14 @@
     {
       "name": "16-less-search",
       "display_name": "16 · less ichida qidirish",
-      "description": "manual.txt ni less bilan oching. Qayerdadir \"MARKER\" soʻzi bor, kalit",
+      "description": "manual.txt ni less bilan oching. Qayerdadir \"MARKER\" soʻzi bor, kalit soʻz uning yonida.",
       "difficulty": "medium",
       "section": "02 · Buyruqlar qatori asoslari",
       "flags": [
         {
           "flag": "CN{l1cli_less_search}",
           "points": 100,
-          "description": "manual.txt ni less bilan oching. Qayerdadir \"MARKER\" soʻzi bor, kalit",
+          "description": "manual.txt ni less bilan oching. Qayerdadir \"MARKER\" soʻzi bor, kalit soʻz uning yonida.",
           "hints": [
             "less manual.txt, keyin /MARKER va Enter."
           ]
@@ -285,14 +285,14 @@
     {
       "name": "17-man-sections",
       "display_name": "17 · Man sahifa boʻlimlari",
-      "description": "Tizimda \"cnlab\" uchun ikkita qoʻllanma sahifasi bor: biri buyruq haqida",
+      "description": "Tizimda \"cnlab\" uchun ikkita qoʻllanma sahifasi bor: biri buyruq haqida (1-boʻlim), ikkinchisi uning sozlama fayli haqida (5-boʻlim).",
       "difficulty": "medium",
       "section": "03 · Qoʻllanmalar va yordam",
       "flags": [
         {
           "flag": "CN{l1cli_man_sections}",
           "points": 100,
-          "description": "Tizimda \"cnlab\" uchun ikkita qoʻllanma sahifasi bor: biri buyruq haqida",
+          "description": "Tizimda \"cnlab\" uchun ikkita qoʻllanma sahifasi bor: biri buyruq haqida (1-boʻlim), ikkinchisi uning sozlama fayli haqida (5-boʻlim).",
           "hints": [
             "man 5 cnlab"
           ]
@@ -302,14 +302,14 @@
     {
       "name": "18-man-k",
       "display_name": "18 · Kalit soʻz boʻyicha qoʻllanma qidirish",
-      "description": "Tizimda nomini bilmaydigan bitta buyruqning qoʻllanmasi bor. Faqat",
+      "description": "Tizimda nomini bilmaydigan bitta buyruqning qoʻllanmasi bor. Faqat tavsifida \"xazina\" (treasure) soʻzi borligi maʼlum.",
       "difficulty": "medium",
       "section": "03 · Qoʻllanmalar va yordam",
       "flags": [
         {
           "flag": "CN{l1cli_man_k}",
           "points": 100,
-          "description": "Tizimda nomini bilmaydigan bitta buyruqning qoʻllanmasi bor. Faqat",
+          "description": "Tizimda nomini bilmaydigan bitta buyruqning qoʻllanmasi bor. Faqat tavsifida \"xazina\" (treasure) soʻzi borligi maʼlum.",
           "hints": [
             "man -k treasure",
             "Topilgan sahifani man <nom> bilan oching."
@@ -320,14 +320,14 @@
     {
       "name": "19-help-flag",
       "display_name": "19 · --help orqali yashirin variant",
-      "description": "lab-tool buyrugʻi oddiy ishga tushirilsa, hech narsa demaydi. Uning",
+      "description": "lab-tool buyrugʻi oddiy ishga tushirilsa, hech narsa demaydi. Uning qanday variantlari borligini --help yoki -h bilan bilib oling, keyin kerakli variant bilan ishga tushiring.",
       "difficulty": "easy",
       "section": "03 · Qoʻllanmalar va yordam",
       "flags": [
         {
           "flag": "CN{l1cli_help_flag}",
           "points": 50,
-          "description": "lab-tool buyrugʻi oddiy ishga tushirilsa, hech narsa demaydi. Uning",
+          "description": "lab-tool buyrugʻi oddiy ishga tushirilsa, hech narsa demaydi. Uning qanday variantlari borligini --help yoki -h bilan bilib oling, keyin kerakli variant bilan ishga tushiring.",
           "hints": [
             "lab-tool --help"
           ]
@@ -337,14 +337,14 @@
     {
       "name": "20-man-quiz",
       "display_name": "20 · Qoʻllanmalar testi",
-      "description": "Man sahifalari va yordam haqida savollar. Kerak boʻlsa, boshqa terminalda",
+      "description": "Man sahifalari va yordam haqida savollar. Kerak boʻlsa, boshqa terminalda man man ni oching.",
       "difficulty": "easy",
       "section": "03 · Qoʻllanmalar va yordam",
       "flags": [
         {
           "flag": "CN{l1cli_man_quiz}",
           "points": 50,
-          "description": "Man sahifalari va yordam haqida savollar. Kerak boʻlsa, boshqa terminalda"
+          "description": "Man sahifalari va yordam haqida savollar. Kerak boʻlsa, boshqa terminalda man man ni oching."
         }
       ]
     }

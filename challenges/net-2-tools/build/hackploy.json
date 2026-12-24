@@ -40,14 +40,14 @@
     {
       "name": "02-etc-hosts",
       "display_name": "02 · /etc/hosts",
-      "description": "vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir",
+      "description": "vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir yechiladi: /etc/hosts DNS dan oldin tekshiriladi.",
       "difficulty": "easy",
       "section": "04 · Nomlarni yechish",
       "flags": [
         {
           "flag": "CN{net2_etc_hosts}",
           "points": 50,
-          "description": "vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir",
+          "description": "vault.radar.lab nomi DNS da yoʻq, lekin bu kompyuterda u baribir yechiladi: /etc/hosts DNS dan oldin tekshiriladi.",
           "hints": [
             "cat /etc/hosts",
             "getent hosts vault.radar.lab"
@@ -72,14 +72,14 @@
     {
       "name": "04-ss-listen",
       "display_name": "04 · Kim tinglayapti?",
-      "description": "Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti.",
+      "description": "Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti. Ulardan biri 40000 dan yuqori portda yashiringan.",
       "difficulty": "medium",
       "section": "02 · Faol ulanishlar",
       "flags": [
         {
           "flag": "CN{net2_ss_listen}",
           "points": 100,
-          "description": "Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti.",
+          "description": "Labda bir nechta xizmat 127.0.0.1 da TCP portlarni tinglayapti. Ulardan biri 40000 dan yuqori portda yashiringan.",
           "hints": [
             "ss -tln",
             "nc 127.0.0.1 <port>"
@@ -90,14 +90,14 @@
     {
       "name": "05-banner",
       "display_name": "05 · Xizmat banneri",
-      "description": "Koʻp xizmatlar ulanishingiz bilanoq oʻzini tanishtiradi (banner).",
+      "description": "Koʻp xizmatlar ulanishingiz bilanoq oʻzini tanishtiradi (banner). 127.0.0.1 dagi 2323-portga ulaning.",
       "difficulty": "easy",
       "section": "02 · Faol ulanishlar",
       "flags": [
         {
           "flag": "CN{net2_banner}",
           "points": 50,
-          "description": "Koʻp xizmatlar ulanishingiz bilanoq oʻzini tanishtiradi (banner).",
+          "description": "Koʻp xizmatlar ulanishingiz bilanoq oʻzini tanishtiradi (banner). 127.0.0.1 dagi 2323-portga ulaning.",
           "hints": [
             "nc 127.0.0.1 2323"
           ]
@@ -140,14 +140,14 @@
     {
       "name": "08-sshpass",
       "display_name": "08 · sshpass: bitta buyruq",
-      "description": "Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga",
+      "description": "Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga uzatadi (faqat oʻquv maqsadida: haqiqiy hayotda kalit ishlating).",
       "difficulty": "medium",
       "section": "05 · SSH va SCP",
       "flags": [
         {
           "flag": "CN{net2_sshpass}",
           "points": 100,
-          "description": "Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga",
+          "description": "Skriptlarda parolni qoʻlda kiritib boʻlmaydi. sshpass parolni SSH ga uzatadi (faqat oʻquv maqsadida: haqiqiy hayotda kalit ishlating).",
           "hints": [
             "sshpass -p 'Analyst2026!' ssh -o StrictHostKeyChecking=accept-new analyst@localhost 'hostname; whoami' > remote.txt"
           ]
@@ -157,14 +157,14 @@
     {
       "name": "09-ssh-key",
       "display_name": "09 · SSH kaliti bilan kirish",
-      "description": "keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul",
+      "description": "keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul qiladi. Yopiq kalit shu papkada: id_keyuser",
       "difficulty": "medium",
       "section": "05 · SSH va SCP",
       "flags": [
         {
           "flag": "CN{net2_ssh_key}",
           "points": 100,
-          "description": "keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul",
+          "description": "keyuser hisobiga parol bilan kirib boʻlmaydi: u faqat kalitni qabul qiladi. Yopiq kalit shu papkada: id_keyuser",
           "hints": [
             "ssh -i id_keyuser keyuser@localhost",
             "chmod 600 id_keyuser"
@@ -175,14 +175,14 @@
     {
       "name": "10-scp",
       "display_name": "10 · scp bilan fayl olish",
-      "description": "analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu",
+      "description": "analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu papkaga q3.csv nomi bilan nusxalang. (Fayl faqat analyst ga ochiq: cp ishlamaydi.)",
       "difficulty": "medium",
       "section": "05 · SSH va SCP",
       "flags": [
         {
           "flag": "CN{net2_scp}",
           "points": 100,
-          "description": "analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu",
+          "description": "analyst ning uy papkasida reports/q3.csv bor. Uni scp bilan shu papkaga q3.csv nomi bilan nusxalang. (Fayl faqat analyst ga ochiq: cp ishlamaydi.)",
           "hints": [
             "scp analyst@localhost:reports/q3.csv ."
           ]
@@ -206,14 +206,14 @@
     {
       "name": "12-nc-udp",
       "display_name": "12 · UDP soʻrov",
-      "description": "127.0.0.1 dagi 5005-UDP portda xizmat bor. U \"ping\" xabarini olsa,",
+      "description": "127.0.0.1 dagi 5005-UDP portda xizmat bor. U \"ping\" xabarini olsa, javob qaytaradi. UDP da ulanish yoʻq: nc ga -u bering va javobni kutish uchun -w 1.",
       "difficulty": "medium",
       "section": "06 · Netcat",
       "flags": [
         {
           "flag": "CN{net2_nc_udp}",
           "points": 100,
-          "description": "127.0.0.1 dagi 5005-UDP portda xizmat bor. U \"ping\" xabarini olsa,",
+          "description": "127.0.0.1 dagi 5005-UDP portda xizmat bor. U \"ping\" xabarini olsa, javob qaytaradi. UDP da ulanish yoʻq: nc ga -u bering va javobni kutish uchun -w 1.",
           "hints": [
             "echo ping | nc -u -w1 127.0.0.1 5005"
           ]
@@ -223,14 +223,14 @@
     {
       "name": "13-nc-receive",
       "display_name": "13 · nc bilan fayl qabul qilish",
-      "description": "127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi.",
+      "description": "127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi. Uni ekranga emas, faylga yozing, keyin arxivni oching.",
       "difficulty": "medium",
       "section": "06 · Netcat",
       "flags": [
         {
           "flag": "CN{net2_nc_receive}",
           "points": 100,
-          "description": "127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi.",
+          "description": "127.0.0.1:9100 ga ulangan har kimga xizmat .tar.gz arxiv yuboradi. Uni ekranga emas, faylga yozing, keyin arxivni oching.",
           "hints": [
             "nc 127.0.0.1 9100 > got.tgz",
             "tar -xzf got.tgz"
@@ -241,14 +241,14 @@
     {
       "name": "14-nc-send",
       "display_name": "14 · nc bilan fayl yuborish",
-      "description": "127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz,",
+      "description": "127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz, saqlab oladi. Shu papkadagi report.txt ni unga yuboring.",
       "difficulty": "medium",
       "section": "06 · Netcat",
       "flags": [
         {
           "flag": "CN{net2_nc_send}",
           "points": 100,
-          "description": "127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz,",
+          "description": "127.0.0.1:9200 da qabul qiluvchi xizmat turibdi: ulanib nima yuborsangiz, saqlab oladi. Shu papkadagi report.txt ni unga yuboring.",
           "hints": [
             "nc -q 1 127.0.0.1 9200 < report.txt",
             "yoki: nc -N 127.0.0.1 9200 < report.txt"
@@ -259,14 +259,14 @@
     {
       "name": "15-nc-listen",
       "display_name": "15 · Kelayotgan ulanishni kutish",
-      "description": "Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada",
+      "description": "Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada 127.0.0.1:4444 ga ulanib, xabar qoldirmoqchi boʻladi. Hozir u yerda hech kim tinglamayapti.",
       "difficulty": "hard",
       "section": "06 · Netcat",
       "flags": [
         {
           "flag": "CN{net2_nc_listen}",
           "points": 150,
-          "description": "Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada",
+          "description": "Bu safar siz server boʻlasiz. Labdagi bir dastur har 3 soniyada 127.0.0.1:4444 ga ulanib, xabar qoldirmoqchi boʻladi. Hozir u yerda hech kim tinglamayapti.",
           "hints": [
             "nc -lvnp 4444",
             "-l tinglash, -v batafsil, -n DNS siz, -p port"
@@ -291,14 +291,14 @@
     {
       "name": "17-socat-unix",
       "display_name": "17 · socat: Unix soket",
-      "description": "Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi:",
+      "description": "Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi: /run/lab/radar.sock (ls -l da birinchi belgi s). nc unga ulana olmaydi, socat esa deyarli har qanday ikki \"manzil\"ni ulay oladi.",
       "difficulty": "hard",
       "section": "07 · Socat",
       "flags": [
         {
           "flag": "CN{net2_socat_unix}",
           "points": 150,
-          "description": "Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi:",
+          "description": "Radar boshqaruv xizmati TCP portda emas, Unix soketda tinglaydi: /run/lab/radar.sock (ls -l da birinchi belgi s). nc unga ulana olmaydi, socat esa deyarli har qanday ikki \"manzil\"ni ulay oladi.",
           "hints": [
             "socat - UNIX-CONNECT:/run/lab/radar.sock"
           ]
@@ -308,14 +308,14 @@
     {
       "name": "18-socat-forward",
       "display_name": "18 · socat: port uzatish",
-      "description": "Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP",
+      "description": "Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP portga chiqaring: socat bilan 127.0.0.1:7777 ni tinglang va har bir ulanishni /run/lab/radar.sock ga uzating. socat fonda ishlab tursin, keyin ./verify ni ishga tushiring.",
       "difficulty": "hard",
       "section": "07 · Socat",
       "flags": [
         {
           "flag": "CN{net2_socat_forward}",
           "points": 150,
-          "description": "Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP",
+          "description": "Unix soketdagi xizmatni boshqa vositalar ham ishlatishi uchun uni TCP portga chiqaring: socat bilan 127.0.0.1:7777 ni tinglang va har bir ulanishni /run/lab/radar.sock ga uzating. socat fonda ishlab tursin, keyin ./verify ni ishga tushiring.",
           "hints": [
             "socat TCP-LISTEN:7777,bind=127.0.0.1,fork,reuseaddr UNIX-CONNECT:/run/lab/radar.sock &"
           ]

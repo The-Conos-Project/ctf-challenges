@@ -27,14 +27,14 @@
     {
       "name": "01-redirect-out",
       "display_name": "01 · > bilan faylga yozish",
-      "description": "ls /etc buyrugʻining chiqishini ekranga emas, etc-list.txt fayliga",
+      "description": "ls /etc buyrugʻining chiqishini ekranga emas, etc-list.txt fayliga yozing.",
       "difficulty": "easy",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_redirect_out}",
           "points": 50,
-          "description": "ls /etc buyrugʻining chiqishini ekranga emas, etc-list.txt fayliga",
+          "description": "ls /etc buyrugʻining chiqishini ekranga emas, etc-list.txt fayliga yozing.",
           "hints": [
             "ls /etc > etc-list.txt"
           ]
@@ -61,14 +61,14 @@
     {
       "name": "03-stdin",
       "display_name": "03 · < bilan kirish berish",
-      "description": "decoder dasturi fayl nomini argument sifatida qabul qilmaydi: u faqat",
+      "description": "decoder dasturi fayl nomini argument sifatida qabul qilmaydi: u faqat standart kirishdan (stdin) oʻqiydi. message.txt ni unga < bilan bering.",
       "difficulty": "easy",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_stdin}",
           "points": 50,
-          "description": "decoder dasturi fayl nomini argument sifatida qabul qilmaydi: u faqat",
+          "description": "decoder dasturi fayl nomini argument sifatida qabul qilmaydi: u faqat standart kirishdan (stdin) oʻqiydi. message.txt ni unga < bilan bering.",
           "hints": [
             "./decoder < message.txt"
           ]
@@ -78,14 +78,14 @@
     {
       "name": "04-devnull",
       "display_name": "04 · Shovqinni /dev/null ga",
-      "description": "noisy dasturi ekranni minglab xato xabarlari bilan toʻldiradi. Ular",
+      "description": "noisy dasturi ekranni minglab xato xabarlari bilan toʻldiradi. Ular orasida standart chiqishga (stdout) yozilgan bitta foydali qator bor.",
       "difficulty": "easy",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_devnull}",
           "points": 50,
-          "description": "noisy dasturi ekranni minglab xato xabarlari bilan toʻldiradi. Ular",
+          "description": "noisy dasturi ekranni minglab xato xabarlari bilan toʻldiradi. Ular orasida standart chiqishga (stdout) yozilgan bitta foydali qator bor.",
           "hints": [
             "./noisy 2>/dev/null"
           ]
@@ -112,14 +112,14 @@
     {
       "name": "06-merge-streams",
       "display_name": "06 · Ikkala oqim bitta faylga",
-      "description": "Endi scan ning hamma chiqishini (natija ham, xato ham) all.log ga",
+      "description": "Endi scan ning hamma chiqishini (natija ham, xato ham) all.log ga yozing. 2>&1 stderr ni stdout ketayotgan joyga yuboradi.",
       "difficulty": "medium",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_merge_streams}",
           "points": 100,
-          "description": "Endi scan ning hamma chiqishini (natija ham, xato ham) all.log ga",
+          "description": "Endi scan ning hamma chiqishini (natija ham, xato ham) all.log ga yozing. 2>&1 stderr ni stdout ketayotgan joyga yuboradi.",
           "hints": [
             "./scan > all.log 2>&1",
             "Tartib muhim: avval > fayl, keyin 2>&1."
@@ -130,14 +130,14 @@
     {
       "name": "07-tee",
       "display_name": "07 · tee: ham ekranga, ham faylga",
-      "description": "status dasturining chiqishini ekranda koʻring va bir vaqtning oʻzida",
+      "description": "status dasturining chiqishini ekranda koʻring va bir vaqtning oʻzida today.txt ga yozing hamda history.log oxiriga qoʻshing.",
       "difficulty": "medium",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_tee}",
           "points": 100,
-          "description": "status dasturining chiqishini ekranda koʻring va bir vaqtning oʻzida",
+          "description": "status dasturining chiqishini ekranda koʻring va bir vaqtning oʻzida today.txt ga yozing hamda history.log oxiriga qoʻshing.",
           "hints": [
             "./status | tee today.txt | tee -a history.log",
             "tee -a qoʻshadi."
@@ -148,14 +148,14 @@
     {
       "name": "08-pipe-count",
       "display_name": "08 · Quvur: sanash",
-      "description": "users.txt da foydalanuvchilar roʻyxati bor (passwd formatida). Ulardan",
+      "description": "users.txt da foydalanuvchilar roʻyxati bor (passwd formatida). Ulardan nechtasining qobigʻi /bin/bash?",
       "difficulty": "easy",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_pipe_count}",
           "points": 50,
-          "description": "users.txt da foydalanuvchilar roʻyxati bor (passwd formatida). Ulardan",
+          "description": "users.txt da foydalanuvchilar roʻyxati bor (passwd formatida). Ulardan nechtasining qobigʻi /bin/bash?",
           "hints": [
             "grep '/bin/bash$' users.txt | wc -l"
           ]
@@ -165,14 +165,14 @@
     {
       "name": "09-top-ip",
       "display_name": "09 · Eng faol IP manzil",
-      "description": "access.log veb server jurnali. Har bir qator IP manzil bilan boshlanadi.",
+      "description": "access.log veb server jurnali. Har bir qator IP manzil bilan boshlanadi. Qaysi IP eng koʻp soʻrov yuborgan?",
       "difficulty": "hard",
       "section": "07 · Quvurlar va yoʻnaltirish",
       "flags": [
         {
           "flag": "CN{l1text_top_ip}",
           "points": 150,
-          "description": "access.log veb server jurnali. Har bir qator IP manzil bilan boshlanadi.",
+          "description": "access.log veb server jurnali. Har bir qator IP manzil bilan boshlanadi. Qaysi IP eng koʻp soʻrov yuborgan?",
           "hints": [
             "cut -d' ' -f1 access.log | sort | uniq -c | sort -nr | head"
           ]
@@ -182,14 +182,14 @@
     {
       "name": "10-grep-basic",
       "display_name": "10 · grep: soʻz boʻyicha",
-      "description": "dump.txt da 20000 qator bor. Faqat bittasida \"password\" soʻzi uchraydi.",
+      "description": "dump.txt da 20000 qator bor. Faqat bittasida \"password\" soʻzi uchraydi. Kalit soʻz shu qatorda \"password:\" dan keyin.",
       "difficulty": "easy",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_grep_basic}",
           "points": 50,
-          "description": "dump.txt da 20000 qator bor. Faqat bittasida \"password\" soʻzi uchraydi.",
+          "description": "dump.txt da 20000 qator bor. Faqat bittasida \"password\" soʻzi uchraydi. Kalit soʻz shu qatorda \"password:\" dan keyin.",
           "hints": [
             "grep password dump.txt"
           ]
@@ -199,14 +199,14 @@
     {
       "name": "11-grep-i",
       "display_name": "11 · grep -i: katta-kichik harf",
-      "description": "env.dump da \"apikey\" qidirsangiz, hech narsa topilmaydi: kimdir uni",
+      "description": "env.dump da \"apikey\" qidirsangiz, hech narsa topilmaydi: kimdir uni gʻalati yozgan (masalan ApIkEy). Katta-kichik harfga qaramasdan qidiring.",
       "difficulty": "easy",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_grep_i}",
           "points": 50,
-          "description": "env.dump da \"apikey\" qidirsangiz, hech narsa topilmaydi: kimdir uni",
+          "description": "env.dump da \"apikey\" qidirsangiz, hech narsa topilmaydi: kimdir uni gʻalati yozgan (masalan ApIkEy). Katta-kichik harfga qaramasdan qidiring.",
           "hints": [
             "grep -i apikey env.dump"
           ]
@@ -216,14 +216,14 @@
     {
       "name": "12-grep-v",
       "display_name": "12 · grep -v: teskari tanlash",
-      "description": "health.log ning 5000 qatoridan hammasida \"status=OK\" bor, faqat",
+      "description": "health.log ning 5000 qatoridan hammasida \"status=OK\" bor, faqat bittasidan tashqari. Oʻsha qatorni toping.",
       "difficulty": "easy",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_grep_v}",
           "points": 50,
-          "description": "health.log ning 5000 qatoridan hammasida \"status=OK\" bor, faqat",
+          "description": "health.log ning 5000 qatoridan hammasida \"status=OK\" bor, faqat bittasidan tashqari. Oʻsha qatorni toping.",
           "hints": [
             "grep -v status=OK health.log"
           ]
@@ -233,14 +233,14 @@
     {
       "name": "13-grep-r",
       "display_name": "13 · grep -r: papkalar boʻylab",
-      "description": "src/ da loyihaning manba kodi bor. Dasturchi qayerdadir maxfiy kalitni",
+      "description": "src/ da loyihaning manba kodi bor. Dasturchi qayerdadir maxfiy kalitni kod ichiga yozib qoldirgan: qatorda \"SECRET_KEY\" bor.",
       "difficulty": "medium",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_grep_r}",
           "points": 100,
-          "description": "src/ da loyihaning manba kodi bor. Dasturchi qayerdadir maxfiy kalitni",
+          "description": "src/ da loyihaning manba kodi bor. Dasturchi qayerdadir maxfiy kalitni kod ichiga yozib qoldirgan: qatorda \"SECRET_KEY\" bor.",
           "hints": [
             "grep -rn SECRET_KEY src/"
           ]
@@ -250,14 +250,14 @@
     {
       "name": "14-grep-n",
       "display_name": "14 · grep -n: qator raqami",
-      "description": "kernel.log da bitta FATAL xato bor. U nechanchi qatorda?",
+      "description": "kernel.log da bitta FATAL xato bor. U nechanchi qatorda? Kalit soʻz: qator raqami.",
       "difficulty": "easy",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_grep_n}",
           "points": 50,
-          "description": "kernel.log da bitta FATAL xato bor. U nechanchi qatorda?",
+          "description": "kernel.log da bitta FATAL xato bor. U nechanchi qatorda? Kalit soʻz: qator raqami.",
           "hints": [
             "grep -n FATAL kernel.log"
           ]
@@ -267,14 +267,14 @@
     {
       "name": "15-regex-email",
       "display_name": "15 · Regex: elektron pochta",
-      "description": "leak.txt da tartibsiz matn va yuzlab elektron pochta manzillari bor.",
+      "description": "leak.txt da tartibsiz matn va yuzlab elektron pochta manzillari bor. Faqat bittasi conos.uz domenida.",
       "difficulty": "medium",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_regex_email}",
           "points": 100,
-          "description": "leak.txt da tartibsiz matn va yuzlab elektron pochta manzillari bor.",
+          "description": "leak.txt da tartibsiz matn va yuzlab elektron pochta manzillari bor. Faqat bittasi conos.uz domenida.",
           "hints": [
             "grep -Eo '[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\\\.[a-z]{2,}' leak.txt",
             "| grep '@conos\\\\.uz$'"
@@ -285,14 +285,14 @@
     {
       "name": "16-regex-anchor",
       "display_name": "16 · Regex: ^ va $",
-      "description": "codes.txt da 3000 qator bor. Kerakli qator butunlay quyidagi",
+      "description": "codes.txt da 3000 qator bor. Kerakli qator butunlay quyidagi koʻrinishda: uchta katta harf, chiziqcha, toʻrtta raqam. Boshida ham, oxirida ham boshqa belgi yoʻq.",
       "difficulty": "hard",
       "section": "08.1 · grep va muntazam ifodalar",
       "flags": [
         {
           "flag": "CN{l1text_regex_anchor}",
           "points": 150,
-          "description": "codes.txt da 3000 qator bor. Kerakli qator butunlay quyidagi",
+          "description": "codes.txt da 3000 qator bor. Kerakli qator butunlay quyidagi koʻrinishda: uchta katta harf, chiziqcha, toʻrtta raqam. Boshida ham, oxirida ham boshqa belgi yoʻq.",
           "hints": [
             "grep -E '^[A-Z]{3}-[0-9]{4}$' codes.txt"
           ]
@@ -302,14 +302,14 @@
     {
       "name": "17-cut-csv",
       "display_name": "17 · cut: CSV ustuni",
-      "description": "staff.csv: ism,boʻlim,maosh,pochta. \"Security\" boʻlimida faqat bitta",
+      "description": "staff.csv: ism,boʻlim,maosh,pochta. \"Security\" boʻlimida faqat bitta xodim bor. Kalit soʻz: uning pochtasi.",
       "difficulty": "medium",
       "section": "08.2 · cut, awk, sed, tr",
       "flags": [
         {
           "flag": "CN{l1text_cut_csv}",
           "points": 100,
-          "description": "staff.csv: ism,boʻlim,maosh,pochta. \"Security\" boʻlimida faqat bitta",
+          "description": "staff.csv: ism,boʻlim,maosh,pochta. \"Security\" boʻlimida faqat bitta xodim bor. Kalit soʻz: uning pochtasi.",
           "hints": [
             "grep ',Security,' staff.csv | cut -d, -f4"
           ]
@@ -319,14 +319,14 @@
     {
       "name": "18-awk-sum",
       "display_name": "18 · awk: ustun yigʻindisi",
-      "description": "sales.txt da har qatorda: sana, mahsulot, summa. Barcha summalar",
+      "description": "sales.txt da har qatorda: sana, mahsulot, summa. Barcha summalar yigʻindisi qancha? Kalit soʻz: son.",
       "difficulty": "medium",
       "section": "08.2 · cut, awk, sed, tr",
       "flags": [
         {
           "flag": "CN{l1text_awk_sum}",
           "points": 100,
-          "description": "sales.txt da har qatorda: sana, mahsulot, summa. Barcha summalar",
+          "description": "sales.txt da har qatorda: sana, mahsulot, summa. Barcha summalar yigʻindisi qancha? Kalit soʻz: son.",
           "hints": [
             "awk '{s += $3} END {print s}' sales.txt"
           ]
@@ -336,14 +336,14 @@
     {
       "name": "19-awk-filter",
       "display_name": "19 · awk: shart boʻyicha",
-      "description": "passwd.copy /etc/passwd formatida (ajratkich \":\"). UID si 1000 dan",
+      "description": "passwd.copy /etc/passwd formatida (ajratkich \":\"). UID si 1000 dan katta yoki teng VA qobigʻi /bin/zsh boʻlgan yagona foydalanuvchi kim?",
       "difficulty": "hard",
       "section": "08.2 · cut, awk, sed, tr",
       "flags": [
         {
           "flag": "CN{l1text_awk_filter}",
           "points": 150,
-          "description": "passwd.copy /etc/passwd formatida (ajratkich \":\"). UID si 1000 dan",
+          "description": "passwd.copy /etc/passwd formatida (ajratkich \":\"). UID si 1000 dan katta yoki teng VA qobigʻi /bin/zsh boʻlgan yagona foydalanuvchi kim?",
           "hints": [
             "awk -F: '$3 >= 1000 && $7 == \"/bin/zsh\" {print $1}' passwd.copy"
           ]
@@ -353,14 +353,14 @@
     {
       "name": "20-sed-replace",
       "display_name": "20 · sed: almashtirish",
-      "description": "links.txt dagi barcha \"http://\" larni \"https://\" ga almashtiring.",
+      "description": "links.txt dagi barcha \"http://\" larni \"https://\" ga almashtiring. Faylning oʻzini oʻzgartiring (sed -i). Bir qatorda bir nechta havola boʻlishi mumkin.",
       "difficulty": "medium",
       "section": "08.2 · cut, awk, sed, tr",
       "flags": [
         {
           "flag": "CN{l1text_sed_replace}",
           "points": 100,
-          "description": "links.txt dagi barcha \"http://\" larni \"https://\" ga almashtiring.",
+          "description": "links.txt dagi barcha \"http://\" larni \"https://\" ga almashtiring. Faylning oʻzini oʻzgartiring (sed -i). Bir qatorda bir nechta havola boʻlishi mumkin.",
           "hints": [
             "sed -i 's|http://|https://|g' links.txt",
             "g bayrogʻisiz har qatorda faqat birinchisi almashadi."
@@ -371,14 +371,14 @@
     {
       "name": "21-sed-delete",
       "display_name": "21 · sed: izohlarni olib tashlash",
-      "description": "app.conf da izohlar (# bilan boshlanadigan qatorlar) va boʻsh qatorlar",
+      "description": "app.conf da izohlar (# bilan boshlanadigan qatorlar) va boʻsh qatorlar koʻp. Ularni fayldan olib tashlang, faqat sozlama qatorlari qolsin.",
       "difficulty": "hard",
       "section": "08.2 · cut, awk, sed, tr",
       "flags": [
         {
           "flag": "CN{l1text_sed_delete}",
           "points": 150,
-          "description": "app.conf da izohlar (# bilan boshlanadigan qatorlar) va boʻsh qatorlar",
+          "description": "app.conf da izohlar (# bilan boshlanadigan qatorlar) va boʻsh qatorlar koʻp. Ularni fayldan olib tashlang, faqat sozlama qatorlari qolsin.",
           "hints": [
             "sed -i '/^#/d; /^$/d' app.conf",
             "Boʻsh joy bilan boshlanadigan izohlar ham bor: /^[[:space:]]*#/d"
@@ -389,14 +389,14 @@
     {
       "name": "22-tr-rot13",
       "display_name": "22 · tr: ROT13",
-      "description": "note.txt ROT13 bilan shifrlangan: har bir harf alifboda 13 ta oldinga",
+      "description": "note.txt ROT13 bilan shifrlangan: har bir harf alifboda 13 ta oldinga surilgan. tr ikki belgi toʻplamini bir-biriga almashtiradi.",
       "difficulty": "medium",
       "section": "08.2 · cut, awk, sed, tr",
       "flags": [
         {
           "flag": "CN{l1text_tr_rot13}",
           "points": 100,
-          "description": "note.txt ROT13 bilan shifrlangan: har bir harf alifboda 13 ta oldinga",
+          "description": "note.txt ROT13 bilan shifrlangan: har bir harf alifboda 13 ta oldinga surilgan. tr ikki belgi toʻplamini bir-biriga almashtiradi.",
           "hints": [
             "tr 'A-Za-z' 'N-ZA-Mn-za-m' < note.txt"
           ]
@@ -406,14 +406,14 @@
     {
       "name": "23-uniq-u",
       "display_name": "23 · Yagona qator",
-      "description": "tokens.txt dagi har bir qator ikki marta uchraydi, faqat bittasi bir",
+      "description": "tokens.txt dagi har bir qator ikki marta uchraydi, faqat bittasi bir marta. Oʻsha qatorni toping.",
       "difficulty": "medium",
       "section": "08.3 · Saralash va solishtirish",
       "flags": [
         {
           "flag": "CN{l1text_uniq_u}",
           "points": 100,
-          "description": "tokens.txt dagi har bir qator ikki marta uchraydi, faqat bittasi bir",
+          "description": "tokens.txt dagi har bir qator ikki marta uchraydi, faqat bittasi bir marta. Oʻsha qatorni toping.",
           "hints": [
             "sort tokens.txt | uniq -u"
           ]
@@ -423,14 +423,14 @@
     {
       "name": "24-comm",
       "display_name": "24 · comm: yangi foydalanuvchi",
-      "description": "users-monday.txt va users-friday.txt tizimdagi foydalanuvchilar",
+      "description": "users-monday.txt va users-friday.txt tizimdagi foydalanuvchilar roʻyxati (saralangan). Hafta davomida bitta yangi foydalanuvchi paydo boʻlgan. Kim?",
       "difficulty": "medium",
       "section": "08.3 · Saralash va solishtirish",
       "flags": [
         {
           "flag": "CN{l1text_comm}",
           "points": 100,
-          "description": "users-monday.txt va users-friday.txt tizimdagi foydalanuvchilar",
+          "description": "users-monday.txt va users-friday.txt tizimdagi foydalanuvchilar roʻyxati (saralangan). Hafta davomida bitta yangi foydalanuvchi paydo boʻlgan. Kim?",
           "hints": [
             "comm -13 users-monday.txt users-friday.txt"
           ]
@@ -440,14 +440,14 @@
     {
       "name": "25-diff",
       "display_name": "25 · diff: nima oʻzgardi?",
-      "description": "sshd_config.old va sshd_config.new deyarli bir xil. Kimdir bitta qatorni",
+      "description": "sshd_config.old va sshd_config.new deyarli bir xil. Kimdir bitta qatorni oʻzgartirgan. Kalit soʻz: yangi fayldagi oʻzgargan qatorning qiymati (ListenAddress dan keyingi qism).",
       "difficulty": "medium",
       "section": "08.3 · Saralash va solishtirish",
       "flags": [
         {
           "flag": "CN{l1text_diff}",
           "points": 100,
-          "description": "sshd_config.old va sshd_config.new deyarli bir xil. Kimdir bitta qatorni",
+          "description": "sshd_config.old va sshd_config.new deyarli bir xil. Kimdir bitta qatorni oʻzgartirgan. Kalit soʻz: yangi fayldagi oʻzgargan qatorning qiymati (ListenAddress dan keyingi qism).",
           "hints": [
             "diff sshd_config.old sshd_config.new"
           ]

@@ -27,14 +27,14 @@
     {
       "name": "01-curl-get",
       "display_name": "01 · curl bilan sahifa olish",
-      "description": "Labda veb server ishlayapti: http://127.0.0.1:8080",
+      "description": "Labda veb server ishlayapti: http://127.0.0.1:8080 Brauzer yoʻq, lekin curl bor. Bosh sahifani oling.",
       "difficulty": "easy",
       "section": "08.1 · curl asoslari",
       "flags": [
         {
           "flag": "CN{net3_curl_get}",
           "points": 50,
-          "description": "Labda veb server ishlayapti: http://127.0.0.1:8080",
+          "description": "Labda veb server ishlayapti: http://127.0.0.1:8080 Brauzer yoʻq, lekin curl bor. Bosh sahifani oling.",
           "hints": [
             "curl http://127.0.0.1:8080/"
           ]
@@ -44,14 +44,14 @@
     {
       "name": "02-robots",
       "display_name": "02 · robots.txt",
-      "description": "robots.txt qidiruv botlariga qaysi sahifalarni koʻrsatmaslikni aytadi.",
+      "description": "robots.txt qidiruv botlariga qaysi sahifalarni koʻrsatmaslikni aytadi. Lekin u hammaga ochiq, shuning uchun yashirin yoʻllarni ham ochib qoʻyishi mumkin. Oʻsha yoʻlni oching.",
       "difficulty": "easy",
       "section": "08.1 · curl asoslari",
       "flags": [
         {
           "flag": "CN{net3_robots}",
           "points": 50,
-          "description": "robots.txt qidiruv botlariga qaysi sahifalarni koʻrsatmaslikni aytadi.",
+          "description": "robots.txt qidiruv botlariga qaysi sahifalarni koʻrsatmaslikni aytadi. Lekin u hammaga ochiq, shuning uchun yashirin yoʻllarni ham ochib qoʻyishi mumkin. Oʻsha yoʻlni oching.",
           "hints": [
             "curl http://127.0.0.1:8080/robots.txt"
           ]
@@ -61,14 +61,14 @@
     {
       "name": "03-response-headers",
       "display_name": "03 · Javob sarlavhalari",
-      "description": "http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob",
+      "description": "http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob sarlavhalaridan birida. curl ga sarlavhalarni koʻrsatishni ayting.",
       "difficulty": "easy",
       "section": "08.1 · curl asoslari",
       "flags": [
         {
           "flag": "CN{net3_response_headers}",
           "points": 50,
-          "description": "http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob",
+          "description": "http://127.0.0.1:8080/headers sahifasining tanasida hech narsa yoʻq. Kalit soʻz javob sarlavhalaridan birida. curl ga sarlavhalarni koʻrsatishni ayting.",
           "hints": [
             "curl -i http://127.0.0.1:8080/headers",
             "yoki curl -I (faqat sarlavhalar)"
@@ -79,14 +79,14 @@
     {
       "name": "04-json",
       "display_name": "04 · JSON API",
-      "description": "http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va",
+      "description": "http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va ishlamayotgan (ok: false) tugunning note maydonini toping.",
       "difficulty": "medium",
       "section": "08.1 · curl asoslari",
       "flags": [
         {
           "flag": "CN{net3_json}",
           "points": 100,
-          "description": "http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va",
+          "description": "http://127.0.0.1:8080/api/status JSON qaytaradi. Uni chiroyli formatlab oʻqing va ishlamayotgan (ok: false) tugunning note maydonini toping.",
           "hints": [
             "curl -s http://127.0.0.1:8080/api/status | python3 -m json.tool"
           ]
@@ -96,14 +96,14 @@
     {
       "name": "05-methods",
       "display_name": "05 · HTTP metodlari",
-      "description": "http://127.0.0.1:8080/resource GET ga \"boshqa metod kerak\" deb javob beradi. HTTP da",
+      "description": "http://127.0.0.1:8080/resource GET ga \"boshqa metod kerak\" deb javob beradi. HTTP da GET va POST dan tashqari PUT, DELETE, PATCH kabi metodlar bor. Resursni oʻchiradigan metodni curl -X bilan yuboring.",
       "difficulty": "medium",
       "section": "08.1 · curl asoslari",
       "flags": [
         {
           "flag": "CN{net3_methods}",
           "points": 100,
-          "description": "http://127.0.0.1:8080/resource GET ga \"boshqa metod kerak\" deb javob beradi. HTTP da",
+          "description": "http://127.0.0.1:8080/resource GET ga \"boshqa metod kerak\" deb javob beradi. HTTP da GET va POST dan tashqari PUT, DELETE, PATCH kabi metodlar bor. Resursni oʻchiradigan metodni curl -X bilan yuboring.",
           "hints": [
             "curl -X DELETE http://127.0.0.1:8080/resource"
           ]
@@ -113,14 +113,14 @@
     {
       "name": "06-custom-header",
       "display_name": "06 · Soʻrov sarlavhasi",
-      "description": "http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token:",
+      "description": "http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token: radar-123. Sarlavhani curl -H bilan yuboring.",
       "difficulty": "medium",
       "section": "08.2 · Sarlavhalar, formalar, cookie",
       "flags": [
         {
           "flag": "CN{net3_custom_header}",
           "points": 100,
-          "description": "http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token:",
+          "description": "http://127.0.0.1:8080/api/key faqat X-Lab-Token sarlavhasi bilan ishlaydi. Token: radar-123. Sarlavhani curl -H bilan yuboring.",
           "hints": [
             "curl -H 'X-Lab-Token: radar-123' http://127.0.0.1:8080/api/key"
           ]
@@ -130,14 +130,14 @@
     {
       "name": "07-user-agent",
       "display_name": "07 · User-Agent",
-      "description": "http://127.0.0.1:8080/bot faqat RadarBot/1.0 ga javob beradi. Server buni User-Agent",
+      "description": "http://127.0.0.1:8080/bot faqat RadarBot/1.0 ga javob beradi. Server buni User-Agent sarlavhasidan biladi, uni esa mijoz istagancha oʻzgartira oladi.",
       "difficulty": "medium",
       "section": "08.2 · Sarlavhalar, formalar, cookie",
       "flags": [
         {
           "flag": "CN{net3_user_agent}",
           "points": 100,
-          "description": "http://127.0.0.1:8080/bot faqat RadarBot/1.0 ga javob beradi. Server buni User-Agent",
+          "description": "http://127.0.0.1:8080/bot faqat RadarBot/1.0 ga javob beradi. Server buni User-Agent sarlavhasidan biladi, uni esa mijoz istagancha oʻzgartira oladi.",
           "hints": [
             "curl -A 'RadarBot/1.0' http://127.0.0.1:8080/bot"
           ]
@@ -147,14 +147,14 @@
     {
       "name": "08-post-form",
       "display_name": "08 · POST bilan forma yuborish",
-      "description": "http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar:",
+      "description": "http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar: username = student password = lab2026",
       "difficulty": "medium",
       "section": "08.2 · Sarlavhalar, formalar, cookie",
       "flags": [
         {
           "flag": "CN{net3_post_form}",
           "points": 100,
-          "description": "http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar:",
+          "description": "http://127.0.0.1:8080/login login formasini POST orqali qabul qiladi. Maydonlar: username = student password = lab2026",
           "hints": [
             "curl -d 'username=student&password=lab2026' http://127.0.0.1:8080/login"
           ]
@@ -164,14 +164,14 @@
     {
       "name": "09-cookies",
       "display_name": "09 · Cookie va sessiya",
-      "description": "http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish:",
+      "description": "http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish: http://127.0.0.1:8080/session-login ga yuqoridagi login va parolni POST qiling. Server javobda cookie beradi. Keyingi soʻrovda shu cookie ni qaytarib yuborish kerak.",
       "difficulty": "hard",
       "section": "08.2 · Sarlavhalar, formalar, cookie",
       "flags": [
         {
           "flag": "CN{net3_cookies}",
           "points": 150,
-          "description": "http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish:",
+          "description": "http://127.0.0.1:8080/panel ga faqat tizimga kirganlar kira oladi. Kirish: http://127.0.0.1:8080/session-login ga yuqoridagi login va parolni POST qiling. Server javobda cookie beradi. Keyingi soʻrovda shu cookie ni qaytarib yuborish kerak.",
           "hints": [
             "curl -c jar.txt -d 'username=student&password=lab2026' http://127.0.0.1:8080/session-login",
             "curl -b jar.txt http://127.0.0.1:8080/panel"
@@ -182,14 +182,14 @@
     {
       "name": "10-redirects",
       "display_name": "10 · Yoʻnaltirishlar",
-      "description": "http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi,",
+      "description": "http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi, u esa yana boshqasiga. curl odatda yoʻnaltirishga ergashmaydi.",
       "difficulty": "easy",
       "section": "08.2 · Sarlavhalar, formalar, cookie",
       "flags": [
         {
           "flag": "CN{net3_redirects}",
           "points": 50,
-          "description": "http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi,",
+          "description": "http://127.0.0.1:8080/go hech narsa koʻrsatmaydi: u sizni boshqa manzilga yoʻnaltiradi, u esa yana boshqasiga. curl odatda yoʻnaltirishga ergashmaydi.",
           "hints": [
             "curl -L http://127.0.0.1:8080/go",
             "curl -i bilan Location sarlavhasini koʻring."
@@ -217,14 +217,14 @@
     {
       "name": "12-wget-file",
       "display_name": "12 · wget bilan yuklab olish",
-      "description": "http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling.",
+      "description": "http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling. Fayl nomi data.csv boʻlsin.",
       "difficulty": "easy",
       "section": "08.3 · wget",
       "flags": [
         {
           "flag": "CN{net3_wget_file}",
           "points": 50,
-          "description": "http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling.",
+          "description": "http://127.0.0.1:8080/files/data.csv ni wget bilan shu papkaga yuklab oling. Fayl nomi data.csv boʻlsin.",
           "hints": [
             "wget http://127.0.0.1:8080/files/data.csv"
           ]
@@ -234,14 +234,14 @@
     {
       "name": "13-wget-output",
       "display_name": "13 · Boshqa nom bilan saqlash",
-      "description": "Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi",
+      "description": "Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi yoʻq: curl -o va wget -O ikkalasi ham nom beradi.",
       "difficulty": "easy",
       "section": "08.3 · wget",
       "flags": [
         {
           "flag": "CN{net3_wget_output}",
           "points": 50,
-          "description": "Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi",
+          "description": "Oʻsha faylni endi servers.csv nomi bilan saqlang. curl yoki wget, farqi yoʻq: curl -o va wget -O ikkalasi ham nom beradi.",
           "hints": [
             "curl -o servers.csv http://127.0.0.1:8080/files/data.csv",
             "wget -O servers.csv http://127.0.0.1:8080/files/data.csv"
@@ -252,14 +252,14 @@
     {
       "name": "14-wget-mirror",
       "display_name": "14 · Saytni nusxalash",
-      "description": "http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga",
+      "description": "http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga havolalar ketadi. wget ni rekursiv rejimda ishlatib, saytni shu papkaga nusxalang. Yuqori papkalarga chiqmasin (-np).",
       "difficulty": "medium",
       "section": "08.3 · wget",
       "flags": [
         {
           "flag": "CN{net3_wget_mirror}",
           "points": 100,
-          "description": "http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga",
+          "description": "http://127.0.0.1:8080/site/ da kichik sayt bor: index.html dan boshqa sahifalarga havolalar ketadi. wget ni rekursiv rejimda ishlatib, saytni shu papkaga nusxalang. Yuqori papkalarga chiqmasin (-np).",
           "hints": [
             "wget -r -np http://127.0.0.1:8080/site/"
           ]
@@ -283,14 +283,14 @@
     {
       "name": "16-dig-a",
       "display_name": "16 · dig: A yozuvi",
-      "description": "Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi.",
+      "description": "Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi. web.radar.lab ning IPv4 manzilini dig bilan oʻsha serverdan soʻrang.",
       "difficulty": "easy",
       "section": "09 · DNS",
       "flags": [
         {
           "flag": "CN{net3_dig_a}",
           "points": 50,
-          "description": "Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi.",
+          "description": "Labda 127.0.0.1 da DNS server ishlayapti. U radar.lab zonasini biladi. web.radar.lab ning IPv4 manzilini dig bilan oʻsha serverdan soʻrang.",
           "hints": [
             "dig @127.0.0.1 web.radar.lab",
             "dig @127.0.0.1 +short web.radar.lab"
@@ -301,14 +301,14 @@
     {
       "name": "17-dig-txt",
       "display_name": "17 · dig: TXT yozuvi",
-      "description": "key.radar.lab da TXT yozuv bor. TXT da istalgan matn saqlanadi (SPF,",
+      "description": "key.radar.lab da TXT yozuv bor. TXT da istalgan matn saqlanadi (SPF, domen tasdiqlash kodlari...). Uni soʻrang.",
       "difficulty": "easy",
       "section": "09 · DNS",
       "flags": [
         {
           "flag": "CN{net3_dig_txt}",
           "points": 50,
-          "description": "key.radar.lab da TXT yozuv bor. TXT da istalgan matn saqlanadi (SPF,",
+          "description": "key.radar.lab da TXT yozuv bor. TXT da istalgan matn saqlanadi (SPF, domen tasdiqlash kodlari...). Uni soʻrang.",
           "hints": [
             "dig @127.0.0.1 key.radar.lab TXT +short"
           ]
@@ -318,14 +318,14 @@
     {
       "name": "18-dig-mx",
       "display_name": "18 · dig: MX yozuvi",
-      "description": "radar.lab domeniga xatlar qaysi serverga boradi? Buni MX yozuvi aytadi.",
+      "description": "radar.lab domeniga xatlar qaysi serverga boradi? Buni MX yozuvi aytadi. Kalit soʻz: pochta serverining nomi (oxiridagi nuqtasiz).",
       "difficulty": "medium",
       "section": "09 · DNS",
       "flags": [
         {
           "flag": "CN{net3_dig_mx}",
           "points": 100,
-          "description": "radar.lab domeniga xatlar qaysi serverga boradi? Buni MX yozuvi aytadi.",
+          "description": "radar.lab domeniga xatlar qaysi serverga boradi? Buni MX yozuvi aytadi. Kalit soʻz: pochta serverining nomi (oxiridagi nuqtasiz).",
           "hints": [
             "dig @127.0.0.1 radar.lab MX"
           ]
@@ -335,14 +335,14 @@
     {
       "name": "19-dig-cname",
       "display_name": "19 · CNAME: taxallus",
-      "description": "www.radar.lab oʻzining IP manziliga ega emas: u boshqa nomning",
+      "description": "www.radar.lab oʻzining IP manziliga ega emas: u boshqa nomning taxallusi (CNAME). Kalit soʻz: u ishora qiladigan asosiy nom (nuqtasiz).",
       "difficulty": "medium",
       "section": "09 · DNS",
       "flags": [
         {
           "flag": "CN{net3_dig_cname}",
           "points": 100,
-          "description": "www.radar.lab oʻzining IP manziliga ega emas: u boshqa nomning",
+          "description": "www.radar.lab oʻzining IP manziliga ega emas: u boshqa nomning taxallusi (CNAME). Kalit soʻz: u ishora qiladigan asosiy nom (nuqtasiz).",
           "hints": [
             "dig @127.0.0.1 www.radar.lab",
             "host -t CNAME www.radar.lab 127.0.0.1"
@@ -353,14 +353,14 @@
     {
       "name": "20-dig-ptr",
       "display_name": "20 · Teskari soʻrov",
-      "description": "Jurnalda 10.50.0.99 manzili uchraydi. Bu qaysi xost? IP dan nomni",
+      "description": "Jurnalda 10.50.0.99 manzili uchraydi. Bu qaysi xost? IP dan nomni topish teskari (PTR) soʻrov deyiladi.",
       "difficulty": "medium",
       "section": "09 · DNS",
       "flags": [
         {
           "flag": "CN{net3_dig_ptr}",
           "points": 100,
-          "description": "Jurnalda 10.50.0.99 manzili uchraydi. Bu qaysi xost? IP dan nomni",
+          "description": "Jurnalda 10.50.0.99 manzili uchraydi. Bu qaysi xost? IP dan nomni topish teskari (PTR) soʻrov deyiladi.",
           "hints": [
             "dig @127.0.0.1 -x 10.50.0.99 +short",
             "nslookup 10.50.0.99 127.0.0.1"
@@ -385,14 +385,14 @@
     {
       "name": "22-ftp-anon",
       "display_name": "22 · Anonim FTP",
-      "description": "127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat",
+      "description": "127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat beradi: foydalanuvchi \"anonymous\", parol istalgan.",
       "difficulty": "medium",
       "section": "10 · FTP",
       "flags": [
         {
           "flag": "CN{net3_ftp_anon}",
           "points": 100,
-          "description": "127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat",
+          "description": "127.0.0.1 ning 2121-portida FTP server bor va u anonim kirishga ruxsat beradi: foydalanuvchi \"anonymous\", parol istalgan.",
           "hints": [
             "ftp 127.0.0.1 2121",
             "Name: anonymous",
@@ -404,14 +404,14 @@
     {
       "name": "23-ftp-get",
       "display_name": "23 · FTP: hisob bilan kirish",
-      "description": "Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni",
+      "description": "Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni yuklab oling.",
       "difficulty": "medium",
       "section": "10 · FTP",
       "flags": [
         {
           "flag": "CN{net3_ftp_get}",
           "points": 100,
-          "description": "Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni",
+          "description": "Endi ftpuser hisobi bilan kiring (parol: ftp2026) va secret.txt ni yuklab oling.",
           "hints": [
             "ftp -n 127.0.0.1 2121",
             "user ftpuser ftp2026",
@@ -423,14 +423,14 @@
     {
       "name": "24-ftp-put",
       "display_name": "24 · FTP: fayl yuklash",
-      "description": "Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga",
+      "description": "Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga yuklang (put). Matnli fayl, lekin baribir ikkilik (binary) rejimda yuborish xavfsizroq.",
       "difficulty": "hard",
       "section": "10 · FTP",
       "flags": [
         {
           "flag": "CN{net3_ftp_put}",
           "points": 150,
-          "description": "Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga",
+          "description": "Shu papkadagi weekly.txt ni ftpuser hisobining incoming/ papkasiga yuklang (put). Matnli fayl, lekin baribir ikkilik (binary) rejimda yuborish xavfsizroq.",
           "hints": [
             "ftp -n 127.0.0.1 2121",
             "user ftpuser ftp2026",

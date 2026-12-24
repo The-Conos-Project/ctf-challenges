@@ -318,11 +318,17 @@ def gen_dockerfile(pack: dict) -> str:
     ''').replace("__EXTRA__", extra_run)
 
 
+def first_paragraph(readme: str) -> str:
+    """The README's first paragraph on one line (READMEs are hard-wrapped)."""
+    para = textwrap.dedent(readme).strip().split("\n\n")[0]
+    return " ".join(line.strip() for line in para.splitlines())
+
+
 def gen_manifest(pack: dict, stations: list[dict]) -> dict:
     chs = []
     for i, st in enumerate(stations, 1):
         sid = station_id(i, st)
-        desc = st.get("desc") or textwrap.dedent(st["readme"]).strip().split("\n")[0]
+        desc = st.get("desc") or first_paragraph(st["readme"])
         flag_obj: dict = {"flag": flag_for(pack, st), "points": st.get("points") or POINTS[st["difficulty"]], "description": desc}
         if st.get("hints"):
             flag_obj["hints"] = st["hints"]
